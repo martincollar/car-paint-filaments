@@ -7,17 +7,17 @@
     "ditzler": "40521",
     "paint_ref": "40521",
     "rgb": [
-      43,
+      42,
       67,
-      73
+      72
     ],
-    "hex": "#2B4349",
+    "hex": "#2A4348",
     "poly": true,
     "source_url": "https://www.autocolorlibrary.com/pages/1951-hudson",
     "source_file": "sources/1951-hudson-pg01.jpg",
     "source_pos": [
-      165,
-      240
+      149,
+      232
     ],
     "confidence": "measured_from_card"
   },
@@ -29,17 +29,17 @@
     "ditzler": "40522",
     "paint_ref": "40522",
     "rgb": [
-      53,
-      94,
-      99
+      51,
+      91,
+      96
     ],
-    "hex": "#355E63",
+    "hex": "#335B60",
     "poly": true,
     "source_url": "https://www.autocolorlibrary.com/pages/1951-hudson",
     "source_file": "sources/1951-hudson-pg01.jpg",
     "source_pos": [
-      165,
-      315
+      151,
+      301
     ],
     "confidence": "measured_from_card"
   },
@@ -53,15 +53,15 @@
     "rgb": [
       91,
       92,
-      92
+      91
     ],
-    "hex": "#5B5C5C",
+    "hex": "#5B5C5B",
     "poly": true,
     "source_url": "https://www.autocolorlibrary.com/pages/1951-hudson",
     "source_file": "sources/1951-hudson-pg01.jpg",
     "source_pos": [
-      505,
-      240
+      529,
+      235
     ],
     "confidence": "measured_from_card"
   },
@@ -73,17 +73,17 @@
     "ditzler": "41061",
     "paint_ref": "41061",
     "rgb": [
-      58,
-      82,
-      60
+      56,
+      80,
+      58
     ],
-    "hex": "#3A523C",
+    "hex": "#38503A",
     "poly": true,
     "source_url": "https://www.autocolorlibrary.com/pages/1951-hudson",
     "source_file": "sources/1951-hudson-pg01.jpg",
     "source_pos": [
-      505,
-      315
+      527,
+      302
     ],
     "confidence": "measured_from_card"
   },
@@ -95,17 +95,17 @@
     "ditzler": "41060",
     "paint_ref": "41060",
     "rgb": [
-      41,
-      53,
-      42
+      31,
+      44,
+      34
     ],
-    "hex": "#29352A",
+    "hex": "#1F2C22",
     "poly": true,
     "source_url": "https://www.autocolorlibrary.com/pages/1951-hudson",
     "source_file": "sources/1951-hudson-pg01.jpg",
     "source_pos": [
-      505,
-      390
+      528,
+      370
     ],
     "confidence": "measured_from_card"
   },
@@ -293,17 +293,17 @@
     "ditzler": "80600",
     "paint_ref": "80600",
     "rgb": [
-      232,
-      221,
+      231,
+      220,
       174
     ],
-    "hex": "#E8DDAE",
+    "hex": "#E7DCAE",
     "poly": false,
     "source_url": "https://www.autocolorlibrary.com/pages/1953-hudson",
     "source_file": "sources/1953-hudson-pg01.jpg",
     "source_pos": [
       185,
-      76
+      89
     ],
     "confidence": "measured_from_card"
   },
@@ -315,17 +315,17 @@
     "ditzler": "41298",
     "paint_ref": "41298",
     "rgb": [
-      121,
+      120,
       163,
-      151
+      150
     ],
-    "hex": "#79A397",
+    "hex": "#78A396",
     "poly": false,
     "source_url": "https://www.autocolorlibrary.com/pages/1953-hudson",
     "source_file": "sources/1953-hudson-pg01.jpg",
     "source_pos": [
-      420,
-      76
+      464,
+      91
     ],
     "confidence": "measured_from_card"
   },
@@ -667,17 +667,17 @@
     "ditzler": "70453",
     "paint_ref": "70453",
     "rgb": [
-      110,
+      111,
       38,
       32
     ],
-    "hex": "#6E2620",
+    "hex": "#6F2620",
     "poly": false,
     "source_url": "https://www.autocolorlibrary.com/pages/1954-hudson",
     "source_file": "sources/1954-hudson-pg01.jpg",
     "source_pos": [
-      185,
-      505
+      184,
+      487
     ],
     "confidence": "measured_from_card"
   },
@@ -909,17 +909,17 @@
     "ditzler": "8108",
     "paint_ref": "8108",
     "rgb": [
-      243,
-      229,
-      195
+      242,
+      227,
+      194
     ],
-    "hex": "#F3E5C3",
+    "hex": "#F2E3C2",
     "poly": false,
     "source_url": "https://www.autocolorlibrary.com/pages/1956-hudson",
     "source_file": "sources/1956-hudson-pg01.jpg",
     "source_pos": [
-      185,
-      77
+      180,
+      91
     ],
     "confidence": "measured_from_card"
   },
@@ -932,16 +932,16 @@
     "paint_ref": "70642",
     "rgb": [
       181,
-      33,
-      19
+      31,
+      18
     ],
-    "hex": "#B52113",
+    "hex": "#B51F12",
     "poly": false,
     "source_url": "https://www.autocolorlibrary.com/pages/1956-hudson",
     "source_file": "sources/1956-hudson-pg01.jpg",
     "source_pos": [
-      420,
-      77
+      463,
+      91
     ],
     "confidence": "measured_from_card"
   },
@@ -1107,16 +1107,16 @@
     "ditzler": "70641",
     "paint_ref": "70641",
     "rgb": [
-      215,
+      216,
       73,
-      79
+      80
     ],
-    "hex": "#D7494F",
+    "hex": "#D84950",
     "poly": false,
     "source_url": "https://www.autocolorlibrary.com/pages/1956-hudson",
     "source_file": "sources/1956-hudson-pg01.jpg",
     "source_pos": [
-      420,
+      467,
       420
     ],
     "confidence": "measured_from_card"
@@ -1174,16 +1174,16 @@
     "paint_ref": "70711",
     "rgb": [
       189,
-      34,
+      33,
       24
     ],
-    "hex": "#BD2218",
+    "hex": "#BD2118",
     "poly": false,
     "source_url": "https://www.autocolorlibrary.com/pages/1957-hudson",
     "source_file": "sources/1957-hudson-pg01.jpg",
     "source_pos": [
-      420,
-      76
+      467,
+      84
     ],
     "confidence": "measured_from_card"
   },

@@ -7,8 +7,8 @@
       "card_file": "1951-hudson-pg01.jpg",
       "swatches": [
         {
-          "cx": 165,
-          "cy": 240,
+          "cx": 149,
+          "cy": 232,
           "name": "Oriental Green Poly",
           "year": 1951,
           "car_code": "P-25",
@@ -16,8 +16,8 @@
           "poly": true
         },
         {
-          "cx": 165,
-          "cy": 315,
+          "cx": 151,
+          "cy": 301,
           "name": "Peacock Green Poly",
           "year": 1951,
           "car_code": "S-26",
@@ -25,8 +25,8 @@
           "poly": true
         },
         {
-          "cx": 505,
-          "cy": 240,
+          "cx": 529,
+          "cy": 235,
           "name": "Newport Gray Poly",
           "year": 1951,
           "car_code": "Q-61",
@@ -34,8 +34,8 @@
           "poly": true
         },
         {
-          "cx": 505,
-          "cy": 315,
+          "cx": 527,
+          "cy": 302,
           "name": "Jefferson Green Poly",
           "year": 1951,
           "car_code": "S-62",
@@ -43,8 +43,8 @@
           "poly": true
         },
         {
-          "cx": 505,
-          "cy": 390,
+          "cx": 528,
+          "cy": 370,
           "name": "Naples Green Poly",
           "year": 1951,
           "car_code": "P-63",
@@ -135,7 +135,7 @@
       "swatches": [
         {
           "cx": 185,
-          "cy": 76,
+          "cy": 89,
           "name": "Honey Cream",
           "year": 1953,
           "car_code": "N-135",
@@ -143,8 +143,8 @@
           "poly": false
         },
         {
-          "cx": 420,
-          "cy": 76,
+          "cx": 464,
+          "cy": 91,
           "name": "Robin's Egg Green",
           "year": 1953,
           "car_code": "CC-134",
@@ -292,8 +292,8 @@
           "poly": false
         },
         {
-          "cx": 185,
-          "cy": 505,
+          "cx": 184,
+          "cy": 487,
           "name": "Roman Bronze",
           "year": 1954,
           "car_code": "H-165",
@@ -401,8 +401,8 @@
       "card_file": "1956-hudson-pg01.jpg",
       "swatches": [
         {
-          "cx": 185,
-          "cy": 77,
+          "cx": 180,
+          "cy": 91,
           "name": "Frost White",
           "year": 1956,
           "car_code": "P-72",
@@ -410,8 +410,8 @@
           "poly": false
         },
         {
-          "cx": 420,
-          "cy": 77,
+          "cx": 463,
+          "cy": 91,
           "name": "Grenadier Red",
           "year": 1956,
           "car_code": "P-78",
@@ -482,7 +482,7 @@
           "poly": false
         },
         {
-          "cx": 420,
+          "cx": 467,
           "cy": 420,
           "name": "Ballerina Red",
           "year": 1956,
@@ -514,8 +514,8 @@
           "poly": false
         },
         {
-          "cx": 420,
-          "cy": 76,
+          "cx": 467,
+          "cy": 84,
           "name": "Mardi Gras Red",
           "year": 1957,
           "car_code": "P-90",
