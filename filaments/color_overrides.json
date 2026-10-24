@@ -114,5 +114,13 @@
   "filament-aurapol-pla-lilac-lily-1-75-mm-1-kg": {
     "hex": "#C0B7C1",
     "note": "Aurapol photo: pastel winding (saturation ~0.09) loses to the black spool and labels even with the brand's min_chroma hint. Hex = median of the lit half of a crop of the winding."
+  },
+  "filament-azurefilm-pla-pastelove-mentolova-1-75-mm-1-kg": {
+    "hex": "#B9DECB",
+    "note": "Photo has a saturated flat backdrop that filament_rgb() measured instead of the filament; hex = median of a crop of the lit winding."
+  },
+  "filament-azurefilm-pla-pastelove-ruzova-ice-cream-1-75-mm-1-kg": {
+    "hex": "#D7ABA5",
+    "note": "Photo has a saturated flat backdrop that filament_rgb() measured instead of the filament; hex = median of a crop of the lit winding."
   }
 }

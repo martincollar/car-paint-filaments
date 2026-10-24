@@ -3631,8 +3631,7 @@
     ],
     "hex": "#D2CFC6",
     "pixel_count": 112129,
-    "confidence": "measured_dominant_hue",
-    "previous_hex": "#767C93"
+    "confidence": "measured_dominant_hue"
   },
   {
     "slug": "filament-sunlu-pla-marble-lesni-zelena-1-75mm-1kg",
@@ -3655,8 +3654,7 @@
     ],
     "hex": "#CACECB",
     "pixel_count": 114937,
-    "confidence": "measured_dominant_hue",
-    "previous_hex": "#767C93"
+    "confidence": "measured_dominant_hue"
   },
   {
     "slug": "filament-sunlu-pla-marble-oreo-1-75mm-1kg",
@@ -3679,8 +3677,7 @@
     ],
     "hex": "#C7C3C2",
     "pixel_count": 117685,
-    "confidence": "measured_dominant_hue",
-    "previous_hex": "#767C93"
+    "confidence": "measured_dominant_hue"
   },
   {
     "slug": "filament-sunlu-pla-marble-popelovy-beton-1-75mm-1kg",
@@ -3703,8 +3700,7 @@
     ],
     "hex": "#6C6C6C",
     "pixel_count": 119780,
-    "confidence": "measured_dominant_hue",
-    "previous_hex": "#767C93"
+    "confidence": "measured_dominant_hue"
   },
   {
     "slug": "filament-sunlu-pla-marble-stinova-boure-1-75mm-1kg",
@@ -3727,8 +3723,7 @@
     ],
     "hex": "#C8CBCC",
     "pixel_count": 110269,
-    "confidence": "measured_dominant_hue",
-    "previous_hex": "#767C93"
+    "confidence": "measured_dominant_hue"
   },
   {
     "slug": "easy-petg-black",
@@ -46563,13 +46558,15 @@
     "last_ok": "2026-10-24",
     "library": "cz",
     "rgb": [
-      250,
-      225,
-      158
+      185,
+      222,
+      203
     ],
-    "hex": "#FAE19E",
+    "hex": "#B9DECB",
     "pixel_count": 620335,
-    "confidence": "measured_dominant_hue"
+    "confidence": "manual_override",
+    "measured_hex": "#FAE19E",
+    "previous_hex": "#FAE19E"
   },
   {
     "slug": "filament-azurefilm-pla-pastelove-modra-baby-1-75-mm-1-kg",
@@ -46609,13 +46606,15 @@
     "last_ok": "2026-10-24",
     "library": "cz",
     "rgb": [
-      134,
-      222,
-      236
+      215,
+      171,
+      165
     ],
-    "hex": "#86DEEC",
+    "hex": "#D7ABA5",
     "pixel_count": 624158,
-    "confidence": "measured_dominant_hue"
+    "confidence": "manual_override",
+    "measured_hex": "#86DEEC",
+    "previous_hex": "#86DEEC"
   },
   {
     "slug": "filament-azurefilm-pla-perletove-cervena-1-75-mm-1-kg",
@@ -54416,8 +54415,7 @@
     ],
     "hex": "#DFDFDB",
     "pixel_count": 419169,
-    "confidence": "measured_dominant_hue",
-    "previous_hex": "#F8F3C4"
+    "confidence": "measured_dominant_hue"
   },
   {
     "slug": "filament-professional-lab-pla-nova-ruzova-1-75-mm-1-kg",
