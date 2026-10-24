@@ -1,14 +1,13 @@
 #!/usr/bin/env bash
-# Fetch the whole filament catalog from every supported shop.
-# This re-downloads product pages and photos (slow, hits each site).
-# After this, run `scripts/rebuild.sh <car>` to re-measure.
+# Fetch the filament catalog from every shop in shops/*.yaml (polite: robots.txt,
+# Crawl-delay, HTTP cache — known pages are re-read only after `refresh_days`).
+# Extra args go to src/fetch_all.py, e.g. --shop hubacek3d, --dry-run, --refresh.
+# Exits non-zero when a shop failed or tripped the shrink guard (see filaments/data/fetch_report.json).
+# After this, review `git diff filaments/data/catalog.lock.json` and run `scripts/rebuild.sh <car>`.
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PY="${PY:-$HERE/.venv/bin/python}"
 [ -x "$PY" ] || PY="${PY_FALLBACK:-$HOME/.venvs/hudson/bin/python}"
 
-for script in fetch_filaments.py fetch_more_filaments.py fetch_neutral.py fetch_aurapol.py fetch_fillamentum.py fetch_filament_pm.py fetch_na3d.py; do
-  echo "→ $script"
-  "$PY" "$HERE/src/$script" || echo "   (continued despite error)"
-done
-echo "✓ all shops done — now run scripts/rebuild.sh <car>"
+"$PY" "$HERE/src/fetch_all.py" "$@"
+echo "✓ all shops done — review: git diff filaments/data/catalog.lock.json — then run scripts/rebuild.sh <car>"

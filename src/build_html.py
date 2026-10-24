@@ -329,6 +329,8 @@ h1 {{
 .shop-tag.shop-fillamentum {{ background: color-mix(in srgb, #6b3fa0 15%, transparent); color: #6b3fa0; }}
 .shop-tag.shop-filamentpm {{ background: color-mix(in srgb, #2d7f3f 15%, transparent); color: #2d7f3f; }}
 .shop-tag.shop-na3d {{ background: color-mix(in srgb, #0066a3 15%, transparent); color: #0066a3; }}
+.shop-tag.shop-hubacek3d {{ background: color-mix(in srgb, #8a5a2b 15%, transparent); color: #8a5a2b; }}
+.shop-tag.shop-3dfox {{ background: color-mix(in srgb, #c4561a 15%, transparent); color: #c4561a; }}
 /* ===== Year section header — mid-century "DAL card" styling ===== */
 h2.year-head {{
   display: flex; align-items: center; gap: 14px;

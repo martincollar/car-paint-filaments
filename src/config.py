@@ -28,6 +28,12 @@ FILAMENTS_SOURCES = ROOT / "filaments" / "sources"
 FILAMENTS_DATA    = ROOT / "filaments" / "data"
 FILAMENTS_JSON    = FILAMENTS_DATA / "filaments.json"
 FILAMENT_COLOR_OVERRIDES = ROOT / "filaments" / "color_overrides.json"
+FILAMENTS_CACHE   = ROOT / "filaments" / ".cache"          # HTTP cache, not versioned
+CATALOG_LOCK      = FILAMENTS_DATA / "catalog.lock.json"   # discovered product URLs per shop
+FETCH_REPORT      = FILAMENTS_DATA / "fetch_report.json"   # last fetch health per shop
+
+SHOPS_DIR         = ROOT / "shops"                          # one <shop>.yaml per e-shop
+SHOP_DEFAULTS     = SHOPS_DIR / "_defaults.yaml"            # rules shared by every shop
 
 CARS_DIR = ROOT / "cars"
 

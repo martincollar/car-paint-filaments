@@ -2,8 +2,12 @@
 
 Reads all raw shop fetches in `filaments/data/filaments_raw*.json`, measures each
 image with `color_tools.filament_rgb()` **unless the raw record already has rgb/hex**
-(FilamentColors.xyz gives pre-measured hex via API), deduplicates by (library, url)
+(FilamentColors.xyz gives pre-measured hex via API), deduplicates by (library, url, slug)
 and writes a single `filaments/data/filaments.json`.
+
+Finishes banned in `shops/_defaults.yaml` (`exclude_finishes`: transparent, natural,
+silk) are dropped here too — fetch_all.py already skips them, this also covers the
+intl library and any hand-made raw file.
 
 Manual colors from `filaments/color_overrides.json` ({slug: {hex, note}}) win over
 the measurement; the measured value is kept as `measured_hex` for comparison.
@@ -17,8 +21,8 @@ Usage:
 import json, sys, glob
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from color_tools import filament_rgb, rgb_to_hex, rgb_to_lab
-import config
+from color_tools import filament_rgb, rgb_to_hex, rgb_to_lab, delta_e_2000
+import config, shoplib
 
 # filament_rgb() can't measure white/black filaments: white pixels are dropped as studio
 # background and near-black ones as shadow, so the median lands on the spool or box.
@@ -51,6 +55,20 @@ def apply_override(rec, ov):
     rec.pop("error", None)
     return rec
 
+_HINTS = None
+
+def measure_hints(brand):
+    """filament_rgb() options for this brand from shops/_defaults.yaml `measure_hints`."""
+    global _HINTS
+    if _HINTS is None:
+        import re
+        _HINTS = [(re.compile(rx, re.I), opts) for rx, opts in (shoplib.load_defaults().get("measure_hints") or {}).items()]
+    out = {}
+    for rx, opts in _HINTS:
+        if rx.search(brand or ""):
+            out.update(opts)
+    return out
+
 def measure_record(r):
     rec = dict(r)
     # Default library tag — Czech-shop fetchers predate the field
@@ -64,7 +82,7 @@ def measure_record(r):
         return rec
     path = config.FILAMENTS_SOURCES / r["local_image"]
     try:
-        rgb, npx = filament_rgb(path)
+        rgb, npx = filament_rgb(path, name=r.get("color_name"), **measure_hints(r.get("brand")))
         rec["rgb"] = list(rgb)
         rec["hex"] = rgb_to_hex(rgb)
         rec["pixel_count"] = npx
@@ -75,13 +93,27 @@ def measure_record(r):
 
 def main():
     raws = sorted(glob.glob(str(config.FILAMENTS_DATA / "filaments_raw*.json")))
-    all_rows = []
+    all_rows, banned = [], {}
     for p in raws:
         rows = json.loads(Path(p).read_text(encoding="utf-8"))
+        kept = []
         for r in rows:
-            r.setdefault("shop", "Smart3D")
-        all_rows.extend(rows)
-        print(f"loaded {len(rows):5d} from {Path(p).name}")
+            r.setdefault("shop", "?")
+            finish = shoplib.excluded_finish(r.get("slug"), r.get("color_name"), r.get("title"), r.get("url"))
+            if finish:
+                banned[finish] = banned.get(finish, 0) + 1
+                continue
+            kept.append(r)
+        all_rows.extend(kept)
+        print(f"loaded {len(kept):5d} from {Path(p).name}  ({len(rows) - len(kept)} banned finish)")
+    print(f"dropped banned finishes: {banned or 'none'}")
+
+    # Previous measurement, so a changed colour can be reviewed (review_sheet.py "Changed")
+    prev = {}
+    if config.FILAMENTS_JSON.exists():
+        for r in json.loads(config.FILAMENTS_JSON.read_text(encoding="utf-8")):
+            if r.get("rgb"):
+                prev[(r.get("library", "cz"), r.get("url"), r.get("slug"))] = r
 
     measured = [measure_record(r) for r in all_rows]
 
@@ -95,14 +127,22 @@ def main():
     for slug in sorted(set(overrides) - used):
         print(f"  ! override for unknown slug: {slug}")
 
-    # Dedup by (library, url): keep first (earliest raw file wins)
+    # Dedup by (library, url, slug): keep first (earliest raw file wins).
+    # Slug is part of the key because one page can carry many colours (Na3D).
     seen = set(); dedup = []
     for r in measured:
-        key = (r.get("library", "cz"), r.get("url"))
+        key = (r.get("library", "cz"), r.get("url"), r.get("slug"))
         if key[1] and key in seen: continue
         if key[1]: seen.add(key)
         dedup.append(r)
 
+    changed = 0
+    for r in dedup:
+        old = prev.get((r.get("library", "cz"), r.get("url"), r.get("slug")))
+        if old and r.get("rgb") and delta_e_2000(old["rgb"], r["rgb"]) >= 3:
+            r["previous_hex"] = old["hex"]
+            changed += 1
+    print(f"{changed} colours changed by ΔE ≥ 3 since the last run (see review_sheet.py)")
     for r in dedup:
         why = suspicious_neutral(r)
         if why:

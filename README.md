@@ -19,8 +19,8 @@ scripts/rebuild.sh doppler
 # Rebuild only matches + HTML (after a filaments.json tweak or a styling change)
 scripts/rebuild_html_only.sh doppler
 
-# Re-fetch the whole filament catalog from every supported shop (slow, hits each site)
-scripts/fetch_all_shops.sh
+# Fetch the filament catalog from every shop in shops/*.yaml (sitemap discovery, cached)
+scripts/fetch_all_shops.sh            # --shop <key>, --dry-run, --refresh, --force
 ```
 
 ## Folder layout
@@ -32,7 +32,9 @@ car-paint-filaments/
 ├── scripts/                  # thin shell runners
 │   ├── rebuild.sh <car>              # full pipeline
 │   ├── rebuild_html_only.sh <car>    # matches + HTML only
-│   └── fetch_all_shops.sh            # re-download every filament
+│   └── fetch_all_shops.sh            # fetch every shop (src/fetch_all.py)
+├── shops/                    # one <shop>.yaml per e-shop + _defaults.yaml (shared rules, banned finishes)
+├── tests/                    # unit tests for src/shoplib.py
 ├── src/                      # all Python code
 │   ├── config.py                     # central paths; every script imports this
 │   ├── color_tools.py                # _load, median_rgb, filament_rgb, delta_e_2000
@@ -41,15 +43,17 @@ car-paint-filaments/
 │   ├── compute_matches.py            # top-K PLA/PETG per car color → matches.json
 │   ├── prepare_thumbnails.py         # base64 swatches + product photos → thumbnails.json
 │   ├── build_html.py                 # final HTML page → cars/<car>/output/<car>.html
-│   ├── fetch_filaments.py            # Smart3D core
-│   ├── fetch_more_filaments.py       # Smart3D extras (blue + green categories)
-│   ├── fetch_neutral.py              # Prusament + Smart3D neutrals
-│   └── fetch_aurapol.py              # Aurapol direct catalog
+│   ├── fetch_all.py                  # every shop: sitemap → rules → product pages → raw JSON
+│   ├── shoplib.py                    # polite HTTP, robots.txt, cache, sitemap, JSON-LD/microdata, rules
+│   ├── adapters/                     # upgates/shoptet/generic (sitemap+HTML), shopify, manual (pins)
+│   └── fetch_filamentcolors.py       # intl library (FilamentColors.xyz API)
 ├── filaments/                # SHARED across all cars
 │   ├── sources/              # product photos (png/jpg/webp) downloaded from shop CDNs
 │   └── data/
 │       ├── filaments.json              # measured filaments (brand, material, color, rgb, hex, shop, url, stock; no prices)
-│       └── filaments_raw_*.json        # per-shop raw fetches
+│       ├── filaments_raw_*.json        # per-shop raw fetches
+│       ├── catalog.lock.json           # accepted / rejected products per shop (review its git diff)
+│       └── fetch_report.json           # last fetch health per shop
 └── cars/
     └── <car_name>/           # per car
         ├── car.json                     # display name, year span, tagline, source URL template
@@ -70,8 +74,8 @@ Every script takes `--car <name>` and defaults to `doppler` (overridable with `C
 ## Scripts, in order
 
 1. **`measure_car.py --car <name>`** — reads `cars/<name>/card_layout.json` (card images + per-swatch cx/cy coordinates) and writes `cars/<name>/data/car_colors.json`.
-2. **`fetch_*.py`** (one per shop) — download product pages and photos into `filaments/sources/` and write `filaments/data/filaments_raw_<shop>.json`.
-3. **`measure_filaments.py`** — scans every `filaments_raw*.json`, measures each image with `color_tools.filament_rgb()`, deduplicates by URL, writes the single `filaments/data/filaments.json`.
+2. **`fetch_all.py`** — for each `shops/<shop>.yaml`: discover products from the sitemap (or Shopify JSON / pins), filter them by rules, read each product page, download photos into `filaments/sources/` and write `filaments/data/filaments_raw_<shop>.json`. Transparent, natural and silk filaments are never included.
+3. **`measure_filaments.py`** — scans every `filaments_raw*.json`, drops banned finishes, measures each image with `color_tools.filament_rgb()`, deduplicates by (library, URL, slug), writes the single `filaments/data/filaments.json`.
 4. **`compute_matches.py --car <name>`** — top-5 PLA + top-5 PETG per car color via ΔE2000.
 5. **`prepare_thumbnails.py --car <name>`** — base64 JPEGs for the HTML (car swatches cropped from the cards + product photos resized to 100px, white-composited over transparency).
 6. **`build_html.py --car <name>`** — final HTML. Reads `car.json` for title, tagline, subtitle etc., so the same code works for any car.
