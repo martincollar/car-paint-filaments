@@ -7,3 +7,4 @@ __pycache__/
 /tmp/
 filaments/sources/
 filaments/.cache/
+/_site/

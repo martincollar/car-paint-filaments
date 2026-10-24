@@ -1,8 +1,9 @@
 {
   "name": "doppler",
   "display": "Doppler",
+  "publish": true,
   "script_tagline": "Fins, Chrome & Flakes",
-  "subtitle_source": "mid-century Hudson & Nash-Hudson Ditzler cards (1951-1957)",
+  "subtitle_source": "mid-century factory color cards (1951-1957)",
   "years": [1951, 1952, 1953, 1954, 1955, 1956, 1957],
   "card_source_url": "https://www.autocolorlibrary.com/pages/{year}-hudson",
   "card_image_url_pattern": "https://cdn.shopify.com/s/files/1/0271/7931/9375/files/{year}-hudson-pg{page:02d}.jpg",

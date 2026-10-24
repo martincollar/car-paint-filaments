@@ -3,7 +3,8 @@
 Usage:
     python build_html.py [--car <name>]
 """
-import argparse, json, sys, html as html_mod
+import argparse, json, re, sys, html as html_mod
+from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import config
@@ -49,12 +50,9 @@ total_count = sum(len(v) for v in by_year.values())
 def esc(s): return html_mod.escape(str(s))
 
 def hudson_block(h):
-    tkey = f"{h['year']}-{h['name']}"
-    tsrc = car_thumbs.get(tkey, "")
-    thumb = f'<img class="src-thumb" src="{tsrc}" alt="color card sample">' if tsrc else ""
     poly = ' <span class="chip">metallic</span>' if h.get("poly") else ""
     return f"""
-      <div class="hudson">
+      <div class="paint">
         <div class="swatch big" style="background:{h['hex']}"></div>
         <div class="meta">
           <div class="name">{esc(h['name'])}{poly}</div>
@@ -64,7 +62,6 @@ def hudson_block(h):
             · ref. {esc(h['ditzler'])}
           </div>
           <div class="hex">{h['hex']} <span class="rgb">RGB {h['rgb'][0]},{h['rgb'][1]},{h['rgb'][2]}</span></div>
-          {thumb}
         </div>
       </div>
     """
@@ -72,6 +69,23 @@ def hudson_block(h):
 def shop_tag(shop):
     sl = (shop or "?").lower()
     return f'<span class="shop-tag shop-{sl}">{esc(shop or "?")}</span>'
+
+# Shop links in the published page must not carry anyone's affiliate or tracking
+# codes (FilamentColors.xyz buy links do). Shortener links hide the code in the
+# redirect, so they fall back to the swatch page on FilamentColors.xyz.
+SHORTENERS = {"amzn.to", "collabs.shop", "bit.ly", "geni.us", "shrsl.com", "tinyurl.com"}
+TRACKING_PARAMS = re.compile(r"^(utm_.*|aff.*|a_aid|a_bid|ref|ref_|tag|ascsubtag|linkcode|linkid|camp|creative|creativeasin|ie"
+                             r"|sca_ref|srsltid|gclid|fbclid|mc_.*|_pos|_psq|_ss|_v|_sid|variant_tracking)$", re.I)
+
+def clean_url(c):
+    url = c.get("url") or ""
+    parts = urlsplit(url)
+    if parts.hostname in SHORTENERS:
+        return f"https://filamentcolors.xyz/swatch/{c['slug']}/"
+    path = re.sub(r"/ref=[^/]*", "", parts.path)          # amazon /ref=… path segments
+    query = urlencode([(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True)
+                       if not TRACKING_PARAMS.match(k)])
+    return urlunsplit((parts.scheme, parts.netloc, path, query, ""))
 
 def filament_row(c, is_primary=False):
     cls = de_class(c["delta_e"])
@@ -90,7 +104,7 @@ def filament_row(c, is_primary=False):
             <span class="de {cls}">ΔE {c['delta_e']:.1f}</span>
             {shop_tag(c.get('shop'))}
           </div>
-          <a class="shop" href="{esc(c['url'])}" target="_blank" rel="noopener">Open ↗</a>
+          <a class="shop" href="{esc(clean_url(c))}" target="_blank" rel="noopener">Open ↗</a>
           {thumb}
         </div>
       </div>
@@ -102,7 +116,7 @@ def filament_row(c, is_primary=False):
         <span class="hex">{c['hex']}</span>
         <span class="de {cls}">ΔE {c['delta_e']:.1f}</span>
         {shop_tag(c.get('shop'))}
-        <a class="shop-arrow" href="{esc(c['url'])}" target="_blank" rel="noopener">↗</a>
+        <a class="shop-arrow" href="{esc(clean_url(c))}" target="_blank" rel="noopener">↗</a>
       </div>
     """
 
@@ -132,7 +146,7 @@ for year in sorted(by_year.keys(), reverse=True):
     for m in by_year[year]:
         rows.append(f"""
         <article class="row">
-          <div class="col hudson-col">{hudson_block(m)}</div>
+          <div class="col paint-col">{hudson_block(m)}</div>
           <div class="col pla-col">{filament_column(m['pla'], 'PLA')}</div>
           <div class="col petg-col">{filament_column(m['petg'], 'PETG')}</div>
         </article>
@@ -160,7 +174,7 @@ html_doc = f"""<title>{esc(DISPLAY)} · {_year_range}{_title_suffix}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
-/* Mid-century reproduction of a Ditzler color-chip card.
+/* Mid-century reproduction of a factory color-chip card.
    Cream paper ground, bottle-teal + sunburst-orange + mustard accents, slab serif display. */
 :root {{
   --bg: #fefaeb;
@@ -371,33 +385,28 @@ h2.year-head {{
   text-transform: uppercase; color: var(--muted); margin: 0 0 6px 2px;
 }}
 
-/* ===== Hudson block — mimics a paint-chip card ===== */
-.hudson {{ display: flex; gap: 12px; align-items: flex-start; min-width: 0; }}
-.hudson .swatch.big {{
+/* ===== Paint block — mimics a paint-chip card ===== */
+.paint {{ display: flex; gap: 12px; align-items: flex-start; min-width: 0; }}
+.paint .swatch.big {{
   width: 88px; height: 88px; flex-shrink: 0;
   border: 2px solid var(--bg-paper);
   outline: 1px solid var(--rule);
   box-shadow: 3px 3px 0 var(--rule-soft);
   border-radius: 2px;
 }}
-.hudson .meta {{ min-width: 0; flex: 1; }}
-.hudson .name {{
+.paint .meta {{ min-width: 0; flex: 1; }}
+.paint .name {{
   font-family: var(--font-display); font-weight: 400;
   font-size: 1.05rem; line-height: 1.2; color: var(--fg);
   letter-spacing: 0.005em;
 }}
-.hudson .sub {{
+.paint .sub {{
   font-family: var(--font-mono); font-size: 0.72rem;
   color: var(--muted); margin-top: 3px; letter-spacing: 0.02em;
 }}
-.hudson .year {{ color: var(--orange-deep); font-weight: 600; }}
-.hudson .hex {{ font-family: var(--font-mono); font-size: 0.78rem; margin-top: 4px; }}
-.hudson .rgb {{ color: var(--muted); font-size: 0.7rem; margin-left: 4px; }}
-.src-thumb {{
-  display: block; margin-top: 6px; width: 100%; max-width: 180px;
-  border: 1px solid var(--rule); border-radius: 2px;
-  filter: sepia(0.08);
-}}
+.paint .year {{ color: var(--orange-deep); font-weight: 600; }}
+.paint .hex {{ font-family: var(--font-mono); font-size: 0.78rem; margin-top: 4px; }}
+.paint .rgb {{ color: var(--muted); font-size: 0.7rem; margin-left: 4px; }}
 
 .chip {{
   display: inline-block; padding: 1px 7px; border-radius: 999px;
@@ -470,7 +479,7 @@ h2.year-head {{
 /* ===== Phones: the colour name gets the full line, the rest wraps below it ===== */
 @media (max-width: 600px) {{
   .paper {{ padding: 20px 14px; }}
-  .hudson .swatch.big {{ width: 64px; height: 64px; }}
+  .paint .swatch.big {{ width: 64px; height: 64px; }}
   .filament.primary {{ grid-template-columns: 40px minmax(0, 1fr); gap: 10px; }}
   .filament.primary .swatch.mini {{ width: 40px; height: 40px; }}
   .filament.alt {{ display: flex; flex-wrap: wrap; align-items: center; gap: 4px 7px; }}
@@ -499,15 +508,15 @@ h2.year-head {{
 .notes li {{ margin-bottom: 4px; }}
 .notes a {{ color: var(--orange-deep); font-weight: 600; }}
 /* ===== Footer ===== */
-footer.ditzler-footer {{
+footer.card-footer {{
   margin-top: 20px; padding-top: 18px;
   border-top: 3px double var(--rule); text-align: center;
 }}
-footer.ditzler-footer .brand {{
+footer.card-footer .brand {{
   font-family: var(--font-display); font-size: 1.1rem;
   color: var(--teal-deep); letter-spacing: 0.08em;
 }}
-footer.ditzler-footer .sub {{
+footer.card-footer .sub {{
   font-family: var(--font-mono); font-size: 0.72rem;
   color: var(--muted); letter-spacing: 0.14em;
   text-transform: uppercase; margin-top: 4px;
@@ -561,8 +570,7 @@ img {{ max-width: 100%; }}
 <section class="notes">
   <h3>Measurement notes</h3>
   <ul>
-    <li><strong>Factory colors</strong> are median-sampled from scanned mid-century color cards
-      (<a href="https://www.autocolorlibrary.com/" target="_blank" rel="noopener">autocolorlibrary.com</a>).
+    <li><strong>Factory colors</strong> are median-sampled from scanned mid-century color cards.
       The cards are 70+ years old; values are exact pixel reads from the scan, not original lab specs,
       and may have shifted with age. Color names printed on the cards are kept for reference only.
     </li>
@@ -580,7 +588,7 @@ img {{ max-width: 100%; }}
   </ul>
 </section>
 
-<footer class="ditzler-footer">
+<footer class="card-footer">
   <div class="brand">JUKEBOX MOTORWORKS · PASTEL &amp; CHROME DIVISION</div>
   <div class="sub">A hand-mixed catalog for the {esc(DISPLAY)} · Printed in the garage · 2026</div>
 </footer>

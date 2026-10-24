@@ -16,6 +16,9 @@ scripts/rebuild.sh <car_name>              # defaults to doppler
 # HTML-only rebuild (after a filaments.json tweak, build_html.py styling, or car.json edit)
 scripts/rebuild_html_only.sh <car_name>
 
+# Publish: commit cars/<car>/output and push; .github/workflows/pages.yml deploys (asks first: it pushes)
+scripts/publish.sh <car_name>
+
 # Fetch the filament catalog from every shop in shops/*.yaml (polite + cached; first run is slow)
 scripts/fetch_all_shops.sh                 # extra args: --shop <key>, --dry-run, --refresh, --force
 
@@ -57,6 +60,8 @@ Current shops (`shops/*.yaml`): Smart3D, Aurapol, Hubacek3D (upgates); 3DFox (sh
 **Two libraries, side by side.** Every filament record carries a `library` field — `"cz"` for the Czech shop pool (`shops/*.yaml`), `"intl"` for FilamentColors.xyz. `compute_matches.py`, `prepare_thumbnails.py` and `build_html.py` all take `--library cz|intl` and write side-by-side artifacts: `cars/<car>/data/matches_<lib>.json`, `thumbnails_<lib>.json`, and `output/<car>.html` (cz, kept legacy name) vs `output/<car>-intl.html`. `scripts/rebuild.sh` runs both. The intl library (`fetch_filamentcolors.py`) is special — it hits a REST API (`/api/swatch/`) and keeps the hex that the API already carries, skipping `filament_rgb()` measurement entirely. `measure_filaments.py` recognises records that already have `rgb+hex` and leaves them untouched. The two libraries never mix in a single HTML; the eventual plan is one JS-driven page with a filter, which is why they share the same `filaments.json` but stay partitioned downstream.
 
 ## Non-obvious details
+
+**Publishing: build locally, CI only deploys.** This repo is the single source and the GitHub Pages site (`https://martincollar.github.io/car-paint-filaments/<car>/`, private repo). `filaments/sources/` is gitignored, so CI cannot rebuild: HTML is built locally and committed in `cars/<car>/output/`. On push, `.github/workflows/pages.yml` runs `scripts/build_site.sh`, which copies each car with `"publish": true` in `car.json` to `_site/<car>/index.html` (+ `intl.html`) and writes a root index from `display`/`script_tagline`. `box_review.html` is never published. The old `doppler-paints` repo is only a redirect.
 
 **`color_tools._load()` must composite transparent PNGs over white before converting to RGB.** PIL's `.convert("RGB")` on a palette PNG with a `transparency` entry returns the first palette color (often green or black), not the actually rendered pixel. Several e-shops ship photos in this format. Any new image-reading code must go through `_load()`, not call `Image.open(...).convert("RGB")` directly.
 

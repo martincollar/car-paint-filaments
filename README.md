@@ -4,7 +4,7 @@ Match factory car paint colors (scanned Ditzler-style color cards) to 3D-print f
 
 ## Current cars
 
-- **doppler** — Hudson & Nash-Hudson 1951-1957, 65 factory colors matched against ~170 PLA/PETG filaments from Smart3D, Prusa3D, 3DJake and Aurapol. Output: [`cars/doppler/output/doppler.html`](cars/doppler/output/doppler.html).
+- **doppler** — Hudson & Nash-Hudson 1951-1957, 65 factory colors matched against ~170 PLA/PETG filaments from Smart3D, Prusa3D, 3DJake and Aurapol. Output: [`cars/doppler/output/doppler.html`](cars/doppler/output/doppler.html), live at https://martincollar.github.io/car-paint-filaments/doppler/.
 
 ## Quick start
 
@@ -32,7 +32,9 @@ car-paint-filaments/
 ├── scripts/                  # thin shell runners
 │   ├── rebuild.sh <car>              # full pipeline
 │   ├── rebuild_html_only.sh <car>    # matches + HTML only
-│   └── fetch_all_shops.sh            # fetch every shop (src/fetch_all.py)
+│   ├── fetch_all_shops.sh            # fetch every shop (src/fetch_all.py)
+│   ├── build_site.sh                 # assemble _site/ for GitHub Pages from committed outputs
+│   └── publish.sh <car>              # commit output + push → Pages workflow deploys
 ├── shops/                    # one <shop>.yaml per e-shop + _defaults.yaml (shared rules, banned finishes)
 ├── tests/                    # unit tests for src/shoplib.py
 ├── src/                      # all Python code
@@ -56,7 +58,7 @@ car-paint-filaments/
 │       └── fetch_report.json           # last fetch health per shop
 └── cars/
     └── <car_name>/           # per car
-        ├── car.json                     # display name, year span, tagline, source URL template
+        ├── car.json                     # display name, year span, tagline, source URL template, "publish" flag
         ├── card_layout.json             # list of cards + per-swatch pixel coords
         ├── sources/                     # scanned color cards (jpg/png)
         ├── data/
@@ -70,6 +72,18 @@ car-paint-filaments/
 **Design rule:** `filaments/` is shared across cars (one filament catalog serves every car). `cars/<name>/` holds everything specific to one paint source.
 
 Every script takes `--car <name>` and defaults to `doppler` (overridable with `CAR=foo python ...`).
+
+## Publishing
+
+Pages are built locally (the filament photos are gitignored, so CI can't rebuild) and committed in `cars/<car>/output/`. On push to `main`, `.github/workflows/pages.yml` runs `scripts/build_site.sh` and deploys to GitHub Pages:
+
+- `https://martincollar.github.io/car-paint-filaments/<car>/`: `<car>.html` (CZ shops)
+- `https://martincollar.github.io/car-paint-filaments/<car>/intl.html`: `<car>-intl.html`
+- root: index of all cars with `"publish": true` in `car.json`
+
+```bash
+scripts/rebuild_html_only.sh doppler && scripts/publish.sh doppler
+```
 
 ## Scripts, in order
 

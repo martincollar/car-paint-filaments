@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
-/* Mid-century reproduction of a Ditzler color-chip card.
+/* Mid-century reproduction of a factory color-chip card.
    Cream paper ground, bottle-teal + sunburst-orange + mustard accents, slab serif display. */
 :root {
   --bg: #fefaeb;
@@ -214,33 +214,28 @@ h2.year-head {
   text-transform: uppercase; color: var(--muted); margin: 0 0 6px 2px;
 }
 
-/* ===== Hudson block — mimics a paint-chip card ===== */
-.hudson { display: flex; gap: 12px; align-items: flex-start; min-width: 0; }
-.hudson .swatch.big {
+/* ===== Paint block — mimics a paint-chip card ===== */
+.paint { display: flex; gap: 12px; align-items: flex-start; min-width: 0; }
+.paint .swatch.big {
   width: 88px; height: 88px; flex-shrink: 0;
   border: 2px solid var(--bg-paper);
   outline: 1px solid var(--rule);
   box-shadow: 3px 3px 0 var(--rule-soft);
   border-radius: 2px;
 }
-.hudson .meta { min-width: 0; flex: 1; }
-.hudson .name {
+.paint .meta { min-width: 0; flex: 1; }
+.paint .name {
   font-family: var(--font-display); font-weight: 400;
   font-size: 1.05rem; line-height: 1.2; color: var(--fg);
   letter-spacing: 0.005em;
 }
-.hudson .sub {
+.paint .sub {
   font-family: var(--font-mono); font-size: 0.72rem;
   color: var(--muted); margin-top: 3px; letter-spacing: 0.02em;
 }
-.hudson .year { color: var(--orange-deep); font-weight: 600; }
-.hudson .hex { font-family: var(--font-mono); font-size: 0.78rem; margin-top: 4px; }
-.hudson .rgb { color: var(--muted); font-size: 0.7rem; margin-left: 4px; }
-.src-thumb {
-  display: block; margin-top: 6px; width: 100%; max-width: 180px;
-  border: 1px solid var(--rule); border-radius: 2px;
-  filter: sepia(0.08);
-}
+.paint .year { color: var(--orange-deep); font-weight: 600; }
+.paint .hex { font-family: var(--font-mono); font-size: 0.78rem; margin-top: 4px; }
+.paint .rgb { color: var(--muted); font-size: 0.7rem; margin-left: 4px; }
 
 .chip {
   display: inline-block; padding: 1px 7px; border-radius: 999px;
@@ -313,7 +308,7 @@ h2.year-head {
 /* ===== Phones: the colour name gets the full line, the rest wraps below it ===== */
 @media (max-width: 600px) {
   .paper { padding: 20px 14px; }
-  .hudson .swatch.big { width: 64px; height: 64px; }
+  .paint .swatch.big { width: 64px; height: 64px; }
   .filament.primary { grid-template-columns: 40px minmax(0, 1fr); gap: 10px; }
   .filament.primary .swatch.mini { width: 40px; height: 40px; }
   .filament.alt { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 7px; }
@@ -342,15 +337,15 @@ h2.year-head {
 .notes li { margin-bottom: 4px; }
 .notes a { color: var(--orange-deep); font-weight: 600; }
 /* ===== Footer ===== */
-footer.ditzler-footer {
+footer.card-footer {
   margin-top: 20px; padding-top: 18px;
   border-top: 3px double var(--rule); text-align: center;
 }
-footer.ditzler-footer .brand {
+footer.card-footer .brand {
   font-family: var(--font-display); font-size: 1.1rem;
   color: var(--teal-deep); letter-spacing: 0.08em;
 }
-footer.ditzler-footer .sub {
+footer.card-footer .sub {
   font-family: var(--font-mono); font-size: 0.72rem;
   color: var(--muted); letter-spacing: 0.14em;
   text-transform: uppercase; margin-top: 4px;
@@ -376,7 +371,7 @@ img { max-width: 100%; }
   <h1>Doppler</h1>
   <span class="script">Fins, Chrome &amp; Flakes</span>
   <p class="subtitle">
-    All <b>65 period-correct factory lacquers</b> from mid-century Hudson &amp; Nash-Hudson Ditzler cards (1951-1957) that you can finish the Doppler with,
+    All <b>65 period-correct factory lacquers</b> from mid-century factory color cards (1951-1957) that you can finish the Doppler with,
     read as median pixels from scanned mid-century color cards and matched against
     <b>1658 PLA and PETG filaments</b> from Czech e-shops (3DFox, 3DJake, Aurapol, FilamentPM, Fillamentum, Hubacek3D, Na3D, Prusa3D, Smart3D).
     Color distances measured in CIELAB using ΔE2000.
@@ -413,8 +408,8 @@ img { max-width: 100%; }
         <span class="year-tagline">Model Year</span>
       </h2>
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#B3E1C5"></div>
         <div class="meta">
           <div class="name">Bermuda Green</div>
@@ -424,7 +419,6 @@ img { max-width: 100%; }
             · ref. 41696
           </div>
           <div class="hex">#B3E1C5 <span class="rgb">RGB 179,225,197</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAuAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACEQAQACAQUAAwEBAAAAAAAAAAABESESMUFRYQKBkeHw/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAEDBf/EABYRAQEBAAAAAAAAAAAAAAAAAAARAf/aAAwDAQACEQMRAD8A639z+lz3P6cnDBx1uf8ASX5CANai2FBq9kmYlMmEFvP8L6TlFFssnKZvYGrLZvIDWotN6AatNSFAur2Vv1kBrURPrJigamUv1ACpDAEq6ppOQ4kAo2PoDE7ECglZKWsAJWTHRytAlHC0ihwRAQgTEx8r1RXSoqiUUtFAilVuu8YBnKxCKBSLuIJYtQC4i1Kz8ZTTPiom5SWao6BpEgvARqztOUmQixhbjLFrYRqoS0vaL3LxM9BFsSywWxCwVbZmSwasvKRmS8gpZaXiwXkLsBaDMyIr/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -533,8 +527,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#BD2118"></div>
         <div class="meta">
           <div class="name">Mardi Gras Red</div>
@@ -544,7 +538,6 @@ img { max-width: 100%; }
             · ref. 70711
           </div>
           <div class="hex">#BD2118 <span class="rgb">RGB 189,33,24</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAtAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAQACBv/EACIQAAMAAgIDAAIDAAAAAAAAAAABESExUWECEkGBkSJx8f/EABkBAQEBAQEBAAAAAAAAAAAAAAABAgMGB//EABcRAQEBAQAAAAAAAAAAAAAAAAABESH/2gAMAwEAAhEDEQA/AOJbywotumfweafWWqF6AcFFSvQfUVhF054K9Bb0VKaeSoWlQGgFK6C6bOCrKAEaba5FdozW/pN2V2FRpvL4M0guyhpezu2F2WaZU+wvyb+6CFJwWCuTSacfwEqrHUT9kmjUZpTUnLIfFXJFRl7A1sDk0CEigA1wX4IC/wBgMHb3DSgi7LfQDAglPwBnkjURkCLXwSTgEAkBFrsp2Ov8AN9IoNV+lcFRJcsf5KvXwFDaSezTNCwrWQvUhCprLYXAvxzsIc2kF7NPxfq3d9A16rdABsMsvbWAJ4+Glkkn5LZr1woylo1gm2afiELxJWLOyNNRN/ODCz0TY1C32gJK9DK0qTYClXwH7FP2+JFw1FehlYLKXwYqj3gqW1wSV1guBIfVzfejKaa0/wBhcaS4FYefhnxb+YHLy2Vixq1aIszZCsV//9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -653,8 +646,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#A1D0DA"></div>
         <div class="meta">
           <div class="name">Glacier Blue</div>
@@ -664,7 +657,6 @@ img { max-width: 100%; }
             · ref. 11548
           </div>
           <div class="hex">#A1D0DA <span class="rgb">RGB 161,208,218</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAuAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAkEAEAAgEEAQQDAQAAAAAAAAAAAREhEjFBYVECkdHwgaHh8f/EABcBAQEBAQAAAAAAAAAAAAAAAAABBAX/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/APTr7SZsS+m5w1tb6YWJBrVJbCg1Zq3TkBqy2TALezWpi/ZbieKBY9RaIDVloAX1BqEtRqzVUs5UF1GpMnINXMpaUIFhXYsXGbuNpSVRA4BeYUMUZXgsE915ks5AOEpQX4Q8AFr+E5N0FIACUN1UMeTgsAtUWAMgIJIosWOYtxM7CIEJvJaDVolzKgpe7NgLZaVjg+7A1aWzqjwTPUA2MalibBrIxdcNRc/6Clsaoaz4j3WCls16sfK1P2VRbLZz4/a5r+itWWkRMrFoLGZCImxYR//Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -746,8 +738,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#F6E2A3"></div>
         <div class="meta">
           <div class="name">Mojave Yellow</div>
@@ -757,7 +749,6 @@ img { max-width: 100%; }
             · ref. 80861
           </div>
           <div class="hex">#F6E2A3 <span class="rgb">RGB 246,226,163</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAhEAEAAgEEAgMBAAAAAAAAAAAAAREhAgQxcSMzQWGBkf/EABgBAQEBAQEAAAAAAAAAAAAAAAABAgUG/8QAGREBAAMBAQAAAAAAAAAAAAAAAAEDMTIC/9oADAMBAAIRAxEAPwD3LcR59fcubruI8+vuXKnmrOpdDzgdYKVhUJUAk/pRQCpxyoJRSlAUigIKA6biPPr/AFzp03Hv19y523Z1KRiUFpLCreTnjlJqYTEccg1a3lmy8Ava3Ns39l4yDXSWmfgvGQaGbLBrAzYDruPfr7lzBuzqU84iAyoSADAAjYAE8ggKCgAD/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -866,8 +857,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#3F7BAD"></div>
         <div class="meta">
           <div class="name">Lagoon Blue</div>
@@ -877,7 +868,6 @@ img { max-width: 100%; }
             · ref. 11549
           </div>
           <div class="hex">#3F7BAD <span class="rgb">RGB 63,123,173</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAtAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECBf/EACAQAQEBAAIDAAIDAAAAAAAAAAARARIhMUFRYXGBkbH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQb/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDm0qb50zWoZhqpcZX+gXli5uMgNUrOFBqnL8sgNVOSH+A1ySp/J5BqlZMBrkcu0AWryZT6DVW4zQGqnSFEaomArG72LvtkFKAAICiLQPZ6KgKqUAVACgAFVAANAoYYCmEzqb67AXL4DAE3zqab539oC+kACxKsIBioAqAgqCdfAUzNpiinYgBRO/p39EaQKClRYoKAKGaA/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -986,8 +976,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#EFB397"></div>
         <div class="meta">
           <div class="name">Sierra Peach</div>
@@ -997,7 +987,6 @@ img { max-width: 100%; }
             · ref. 70710
           </div>
           <div class="hex">#EFB397 <span class="rgb">RGB 239,179,151</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAGQABAQEBAQEAAAAAAAAAAAAAAAECBQQH/8QAJxABAAIAAwcEAwAAAAAAAAAAAAERAgUhAxIxNWGBsSVBUXEyctH/xAAZAQEAAwEBAAAAAAAAAAAAAAAAAQIDBQb/xAAYEQEAAwEAAAAAAAAAAAAAAAAAAQIyA//aAAwDAQACEQMRAD8A+u57zXafrhvpo53D2dHPObY/isNddHO7uNfUvQccQi30RbVakBZYLa8GfkuQavUtmywXekvXhKWoIsJMYt7SYiI4xWs/xQUSwHRzuPVNp9YfDmujnc+rbSOmHw5619Sx44hksktVqWkL2T8RLSWlrQgCywX3O6ancSszpoeWbL1BRN4B0s75ttPrD4eAFr6ljyxDMoCrREkAVAAaAGQBKnuAAAh//9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -1106,8 +1095,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#3A1520"></div>
         <div class="meta">
           <div class="name">Plum Poly <span class="chip">metallic</span></div>
@@ -1117,7 +1106,6 @@ img { max-width: 100%; }
             · ref. 50462
           </div>
           <div class="hex">#3A1520 <span class="rgb">RGB 58,21,32</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAtAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACQQAAMAAgEEAgIDAAAAAAAAAAABESExQQISUWFxgSKRobHB/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAECBf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOKNx8C5XgnU+YMUjprX5QsIvgBV7uceC32Zq+Cp/jPIVax3Yngz9gC9zHe84IAHd6K+qpKa3SWeRb1AWuitsjYWc8gabYrMj1sDVeNfsV+CehYBa7Cdz87JPY+gLX9FT9mQEarC+SXmFAV/AG/oBWU1VVV4RNbpt9MXTlMyn6KyY8CIUmLogsRP0VdXa24OAIHC5LrkDNLRRWBSVUQXECjCwy4uhxoCfwMsqviiPfkKVY4JpvA0tsuuWwIIONCbAcgXDY49hApM48FQFQAAmXmIiLIyQIlyP8L21EmgGxyVoPpAlKt7JwVIA0mA0EqAF4rL2okxaFUaYSEwFHBI5sSCYoCDIEAUf0Se9CAOfQEFYQyWCFiyEPALNAD/2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -1208,8 +1196,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#726054"></div>
         <div class="meta">
           <div class="name">Cinnamon Bronze Poly <span class="chip">metallic</span></div>
@@ -1219,7 +1207,6 @@ img { max-width: 100%; }
             · ref. 21303
           </div>
           <div class="hex">#726054 <span class="rgb">RGB 114,96,84</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAGQABAQEBAQEAAAAAAAAAAAAAAAECBQME/8QANRAAAgECAwUDCgcBAAAAAAAAAAERITECQVEDBmFxgQUSMgQzNkKRobGywdEWJCY0UnJ08P/EABYBAQEBAAAAAAAAAAAAAAAAAAABBP/EABcRAQEBAQAAAAAAAAAAAAAAAAAxAQL/2gAMAwEAAhEDEQA/APm3r9L+2aP97tuXjZyFtGk1LpW52N7F+se2ax+d23zs4zUOxkasjXfd5pOpe9idark7HnETR/Q1LWGId6cQq97VsrxJWhwYlOHkRqtLIDSxpJw5lDvP2GZpZRm9QsXUCq8xBW8SV56kmvDTgVJN1coDM0phhlroVRlX4hL3gJtVp8CO8JzkVqLtIndaxRcCzqgGpijQA7O9dN8+2liV/LNr8z+5x3ETF89Ts73YV+NO2uHlm0+Jx2ur1KmRlJakh6qj1Lef+RapqtIniFZla+8Z3o11NuhIU86ASU8Md3FKV5oyTPPjU24iV98jKxJTCacgKRIh9C3tWRE3hdQENzVGYibm7RCVUE3cCKnhRYo24X0CxQnrIu05yAzil5W9gNZ0tNgB2N7vTPtj/ZtPnOIvOpZABOYPNZFXm8TzkAKyb9VAAYvil1evQes+QAD+RdeQAFwZ8yrwAAMPif8AYPwrkABleanOQAB//9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -1319,8 +1306,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#3B808D"></div>
         <div class="meta">
           <div class="name">Berkshire Green</div>
@@ -1330,7 +1317,6 @@ img { max-width: 100%; }
             · ref. 41986
           </div>
           <div class="hex">#3B808D <span class="rgb">RGB 59,128,141</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAtAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECBf/EACEQAQEBAAICAgIDAAAAAAAAAAABESFBMWESUQJxIpHw/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAEFBv/EABYRAQEBAAAAAAAAAAAAAAAAAAARAf/aAAwDAQACEQMRAD8A5lu3im8p5TLK1XLLu/td/wBjKA3pvu/2wIN/I1gFb0+V+6wA1vst9sroLvHRqCjW8eU1AF3g1EEa01kFblTWQG9v3cT5MqIsoQFTxfBbUt2roiC6nEAAAKsuJoEAAAAA7AAFAOhAOhVAEBYEEXsOwGf0L+X8bZ9J5oBwdaluYsFNScluUKLWflnS2+kF0TefB8vQqiW8FuXwCibwShFtNWXc9M+CClqWk5iwNXTEswgoYYQXTMTpZU1F7CQQf//Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -1439,8 +1425,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#363A45"></div>
         <div class="meta">
           <div class="name">Gotham Gray Poly <span class="chip">metallic</span></div>
@@ -1450,7 +1436,6 @@ img { max-width: 100%; }
             · ref. 31403
           </div>
           <div class="hex">#363A45 <span class="rgb">RGB 54,58,69</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAEGAv/EADIQAAIBAwIEAwMNAAAAAAAAAAABESExQQJRBgdhcQOBkRJCoRcyNDdEZHR1sbLB8PH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAgED/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAIxAf/aAAwDAQACEQMRAD8AzHMdp8yuIdX3t9qLSjLNUtbJp+YrfylcQKPtmrPRGZlqyifQ6ziOpiGR262K7STC2btgoJ6ivtXtYJ3+BaxMgRSqNQJlvFYK/wDSeQFaShBppUq7BLtIa3APq4ZFKKnXFRFq9ugDbqR9ywlau5Go9ADbV6AqV7gDTcwofMbiD8brXpBmpg0fH79rmJxDVfTvE/WxnJJnAid4ZJcNFWp2pD+JF6lCQGqwVtbOCVWoDpKjSqSZ7kfoJnC/kCqmS3d7ZIobjclQLHaRv0ErYlmtgKi32JTzJP8AcgdNpYYJMRW6kAaLjn6weIPzHx/3Gc3AMnAWDrYA0casF91AATQR4AAP53mPdTzIAHWGcabAAdouNIAB4AAH/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -1559,8 +1544,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#122D42"></div>
         <div class="meta">
           <div class="name">Oregon Green</div>
@@ -1570,7 +1555,6 @@ img { max-width: 100%; }
             · ref. 41987
           </div>
           <div class="hex">#122D42 <span class="rgb">RGB 18,45,66</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAsAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACEQAQACAgICAwEBAAAAAAAAAAABESExAkFRYRKBkXHB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEF/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AON32X3tE7aLOW58LaWbBUub2ZQFLz/p0WB9gVkFuaTqwsFuao/Euy+kVRLO1RfOjtAD6hekLwCoSAp9gC3UhE3IDPZBOwCvaZDsAAAX9LiYxAIUAIqgI1ExWrZ/sALO/CAAAC9GfSbaiu5iwT+ovWj8BYzoI5TGsFgokSAno2RnjfjBM1yqBKgny9QvUSoKlza8YvjaCFLWFmKnYrIq8owDMCnHU4Aua2kNRxvjE+U5TXKqBFSJxqC8gBGYXnHxmo9SCdKJIL8kImydgtybS1jYLEzYROQH/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -1679,8 +1663,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#736E71"></div>
         <div class="meta">
           <div class="name">Rebel Silver Gray Poly <span class="chip">metallic</span></div>
@@ -1690,7 +1674,6 @@ img { max-width: 100%; }
             · ref. 31588
           </div>
           <div class="hex">#736E71 <span class="rgb">RGB 115,110,113</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwT/xAAwEAACAQMCBAMFCQAAAAAAAAAAAREhMUECUQRhcYEDEhQjMjOhsSIkNGJzkuHw8f/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABYRAQEBAAAAAAAAAAAAAAAAAAABMf/aAAwDAQACEQMRAD8A8vGtev4jDXi6/nqscMnbjfx3Euj9tqj9xwmrkTGljCqlUqlLCwZmFe5Jqpzco1T+si0pTdbCFv3GprsgK5TcX3yVqL9ieZNOE+b2Jdqf8ArcwWifJb1JCSwLJpwgCaUt3EwouOqnsRKgVaJqE1uHEEpFJT+qLFbUQEjkCu4COnFtrjPHUT7TVe/vHBu933O/Fan6vxqP4mp16nnlvluSYNJpOX5al+zMvJzTa73qPN8gOjitknZQJh7nNa96SVulF3A1KUXpf+SrVR5gxM6aPoJh7bso3MrF8FWqlNURnc5pubpzuit2ivR0A04lYfN3FZo0jCaik9CzP5uoGnF77QE4rWpluVjnUeZNLqBvzOVHecAxNIV+QA78S/vXjfq6/qzzvIBJgwTW3WoAF1Y6lXxUsAATTZFdgChqsFXWliQAJNWb05AAZfVFWOoAEXvAAD//2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -1799,8 +1782,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#6E724F"></div>
         <div class="meta">
           <div class="name">Avocado Poly <span class="chip">metallic</span></div>
@@ -1810,7 +1793,6 @@ img { max-width: 100%; }
             · ref. 41985
           </div>
           <div class="hex">#6E724F <span class="rgb">RGB 110,114,79</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAsAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAQACAwX/xAAoEAEAAgICAQMEAgMBAAAAAAABABEhMQJBURJhcSIygaGRwQNSsfH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDybN4auZOQhmn/AJiIjgxcPT4y3/MzFaXumq/cLMfuZxmiz+411dXA11fcbDlfftAFcF115gad/iArHYe2cQsOW8wwuHP6gIo7o8yG81IHcgUdl4xA19Ofj+faZujct9FniaaeO8Os/wBQDCdRyYp81DY4z+5Jfmu6qQN8snRnMjkZhSbP3ceroSA6ejMnl5t9ocjdlBuZbsQ11uUbOVljKnps0zBfq7/E0H0l5G6+ZA3f3NntK7LvEPSDYtPcjPKuJmAqt0K+fxDlx5bRzNaPtS/aTy6tqBlDjdXKVhQ9ylHMqzuL8WZzJfxbM1Whb6kGn08sxvj5KC5m3xfxLSLplGihwX3m5BXHdt3i2ZxeFXuJlxk9uoCvm0M1e5XZZ8l9+0ze/M1vUCRaw/zI+IVbvEfUdZgS0fU4JBTVuJL9OpYu9EC33dTRrFX5hYFdQbvFAQFVMOTO44dV+cQK9PvJRquNwHGnISq7zfKG8XR2+JVndsCelt/MgC7yVEvNVClMlm4Dpb2e0qCwM7yXBcxu8jAChOVVy1UluzV+ZYDJncvZcvtAQvKPvmUOPJV0soGc8X/VXuOHOMfDNbPEzVY9pBkeJpD4lW2jlcjiK2a1G9/MAU9GX+peorfq+MQF5DbNV9XzKK+3uTyBMhnuHJrke8UM9YuAKhvXvHDvL7SfNaahVcDLnEg0+latb8EvUO096JkzxyX3U6HH1f4jleV8EDAhjvqJk+277uP28vT1Kj1VVfEoPkien7j9QQEPJArkWhZjEDVVp9VRycstkxXe8TXFXhtPYYGijgq9YsgoNXRuZ40rgJKq23/5AWrKynZEBzuvGIFoqsKxnOIDR6Xuv9mThcWnUeIIqFif8mR+j/HQHq2EDVXyDXLxKXIrlxOnqUD/2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -1926,8 +1908,8 @@ img { max-width: 100%; }
         <span class="year-tagline">Model Year</span>
       </h2>
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#F2E3C2"></div>
         <div class="meta">
           <div class="name">Frost White</div>
@@ -1937,7 +1919,6 @@ img { max-width: 100%; }
             · ref. 8108
           </div>
           <div class="hex">#F2E3C2 <span class="rgb">RGB 242,227,194</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACEQAQACAgIBBQEAAAAAAAAAAAABERIhMUGBAkJRYZGx/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAEEBf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AO5TMyXKUvTkta3JlKeDnyC5fq5TVMwa+NguRbK7Bctlyn9NitWWzl9LAi5cGbPPVEg3lIzQBWihfwE0l74arUp1zsEqVoATYVHygGq42qlaBMVqfosq45AqdrUqnkEqhQEk9IAR2ADTPq7AEUAWUAAAGmQBr3AA/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -2046,8 +2027,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#B51F12"></div>
         <div class="meta">
           <div class="name">Grenadier Red</div>
@@ -2057,7 +2038,6 @@ img { max-width: 100%; }
             · ref. 70642
           </div>
           <div class="hex">#B51F12 <span class="rgb">RGB 181,31,18</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAsAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwb/xAAgEAEBAQABBAMBAQAAAAAAAAAAAREhAhIxYUFxgVGR/8QAGAEBAQEBAQAAAAAAAAAAAAAAAAECBgf/xAAWEQEBAQAAAAAAAAAAAAAAAAAAEQH/2gAMAwEAAhEDEQA/APCW+of5PxKn25vXqta2G+k30W6i1rTZWPsC63sl/h3b8sWmhWt5XXPVFrWm/jMq3lSrvs36Q+Qq79G5bv8AcTx1JfNCtd3slRCFXVxnJTwQrWzDjU24X2FXcvk1AVreKMwawsKnhajLBzTmeTDED5TeVvgFKgfIKVZ0/K2LEZkUs/iaqrkxMXyIIUBTTwFA0T4WfAqp+G3D9AML9kBc9ier5FxJVzkLxiIyCyaWYQTyC5wQRrtiycreFzE1JIXCdSXq4aTDJ9M1bfTO8+GdbwWJb6TuSK0Xwnd6S9VCtUvhm30ndcINUSVO70QaGZ1LpFXRNNINQZnV6Cwx/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -2166,8 +2146,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#96B162"></div>
         <div class="meta">
           <div class="name">Willow Green</div>
@@ -2177,7 +2157,6 @@ img { max-width: 100%; }
             · ref. 41868
           </div>
           <div class="hex">#96B162 <span class="rgb">RGB 150,177,98</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAuAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECBv/EACMQAQACAgICAgIDAAAAAAAAAAABESExEkFRYQJxgbGRocH/xAAYAQEBAQEBAAAAAAAAAAAAAAAAAQIEBv/EABcRAQEBAQAAAAAAAAAAAAAAAAABETH/2gAMAwEAAhEDEQA/AOlsufKTtHl3M1d5ImmTsVvkT8rYv0WDdytsWa6Bq/ZyZqdm8yDczjCTMokg1eDkzCgtrbJkF5HJnfSA3PyvKcryz9CjVl3ln6wZ8g1ZbK9A1ciCFTCf0TVHQGPJ+ivYACgn0uSjfYFqlewFDcWmZ7BYuZ9E/aVPlYBN5VUBMinjQMr0spaiawvSLGgMeVTNKB/gDNOp3tKpZ2TCifgxHQSBrJaTKTINWX9Mk7E1uJrCXnpmDUmxW7GbSJsG7MMmb2C2XflJumZxAN67Lnpi/FrGVGr8mPLM43+k5Re5/gG+y2OUWcoBu1uWOUS1cLhrUTmA+NfKcDNhr//Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -2277,8 +2256,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#343C3E"></div>
         <div class="meta">
           <div class="name">Boulevard Gray</div>
@@ -2288,7 +2267,6 @@ img { max-width: 100%; }
             · ref. 31331
           </div>
           <div class="hex">#343C3E <span class="rgb">RGB 52,60,62</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAdEAEAAgICAwAAAAAAAAAAAAAAARECMSFBYXGB/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAECA//EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwDzLLcszK57Yaci1+lJvQCooCXIApaALZfCWAtlodgszIgDeW2ZbyYARamNnoAAEla8wAFFBIIAAdFAAAOksgCAAAAACxEkAqyAIAAgAP/Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -2397,8 +2375,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#E2DE95"></div>
         <div class="meta">
           <div class="name">Crocus Yellow</div>
@@ -2408,7 +2386,6 @@ img { max-width: 100%; }
             · ref. 80737
           </div>
           <div class="hex">#E2DE95 <span class="rgb">RGB 226,222,149</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAsAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAhEAEBAQACAwEAAgMAAAAAAAAAAREhQQISMWEicTJRof/EABcBAQEBAQAAAAAAAAAAAAAAAAABBAb/xAAWEQEBAQAAAAAAAAAAAAAAAAAAEQH/2gAMAwEAAhEDEQA/APY1iXCRytallW3lk7QaNZ3lVK1qVJydzkKup2af2gBwmKip6/znnLZ5eMsmWyc/nZt7wlBrfz/qxnVBTeEKBv5C3egBD+y29IBnJJx9U6AzgBcGdMTCIq8hsAF1Nw3egXVZ1dnSIpiSroCKnai5DE3F3gAN5SeU8t/AaLykpv8AoANoAGgAvw63oEGsFwc0+FKimmoEC1PYqboRZV9kJFRrf039ZTCLG/Y9t7YxSEa39N4YWckIt8k9uyxnOAa96TzqfKKjc8l3rPrEXNBrxuzmZWtc/jSQa8tkvr/lnBOfqHSLG+xmfKLhH//Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -2517,8 +2494,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#78AEC8"></div>
         <div class="meta">
           <div class="name">Solitaire Blue</div>
@@ -2528,7 +2505,6 @@ img { max-width: 100%; }
             · ref. 11206
           </div>
           <div class="hex">#78AEC8 <span class="rgb">RGB 120,174,200</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwb/xAAkEAEAAgAFBAIDAAAAAAAAAAAAARECA2FxgSEiQbEjkTNCcv/EABgBAQEBAQEAAAAAAAAAAAAAAAACAQUG/8QAFxEBAQEBAAAAAAAAAAAAAAAAADECAf/aAAwDAQACEQMRAD8A9NiuJnebTrbWOO7FvPtmrt1+R5/tOOhegl6w3jGks3VoAVIHJYAWWABaSUC2JQDeZHfi3n2xX23mx8uLSZ9s0nMVqpEFLRXlSQOCtQCw8gBWpwB9BC1AIjVFglSKA3m/lzP7n25AzMVqi/sDUoAAvkAQAGoAAQAUAH//2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -2637,8 +2613,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#1D423B"></div>
         <div class="meta">
           <div class="name">Polo Green</div>
@@ -2648,7 +2624,6 @@ img { max-width: 100%; }
             · ref. 41867
           </div>
           <div class="hex">#1D423B <span class="rgb">RGB 29,66,59</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAuAMcDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACEQAQEBAQACAgMAAwAAAAAAAAARASExQQISUWFxIpHw/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAECBf/EABcRAQEBAQAAAAAAAAAAAAAAAAARASH/2gAMAwEAAhEDEQA/AOWbxazMK25LVSpSgtWs81BWqXOd77ZAav70u3yyega+3S9Q9fsFvS/1kBq6VkFW/wBW/lDgi3/qlQUXN4v2/bMAa+20+371lYiLd/OhmCqnoh6vpEQFQClCdFFQBUWcJoCeMqws+O5MBFT/AGsBBSdARSAgu8AQF9CEUAXPIZ5BUsycTfJ8pb+U3ggLuf5QnlRJBfZAQazKk6Cgb5FAzLsJ2AkWJxfAALAQXO7ElBBZ0iJxILncFhcCLCBwzyNfHL8gW4//2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -2757,8 +2732,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#182C4F"></div>
         <div class="meta">
           <div class="name">Pacific Blue</div>
@@ -2768,7 +2743,6 @@ img { max-width: 100%; }
             · ref. 11462
           </div>
           <div class="hex">#182C4F <span class="rgb">RGB 24,44,79</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACkQAQABAwMBBgcAAAAAAAAAAAABAhExIUFhUQMSE3GBoSMyM0KRsdH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQQF/8QAFxEBAQEBAAAAAAAAAAAAAAAAAAExAv/aAAwDAQACEQMRAD8A4/Tr2HZzHSP0kzK0W8GjPyxHsmnR15jAhsCh6hgAL8ABc5T3WQE/K6gJdS3KSB6h3trZAapn4NHlCLTE+BRptBMJMEP4RtoKAAEbhZIAhc4CI5BLFpWYACx0nksCXvvgWwBT9GnyhQOcKkAKkE+4BVAAWMAAs5BKCSCQgAD/2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -2877,8 +2851,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#8A4830"></div>
         <div class="meta">
           <div class="name">Golden Brown</div>
@@ -2888,7 +2862,6 @@ img { max-width: 100%; }
             · ref. 21221
           </div>
           <div class="hex">#8A4830 <span class="rgb">RGB 138,72,48</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAtAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECBv/EAB8QAQEBAAICAwEBAAAAAAAAAAABEQIhEkExUWFxIv/EABgBAQEBAQEAAAAAAAAAAAAAAAABAgUG/8QAFxEBAQEBAAAAAAAAAAAAAAAAABEBIf/aAAwDAQACEQMRAD8A5S4JRxXqF03Kzqyg1vVS8k0Bd03E1N0GtNZNBrTyrJoNampoDUpqANaayCtabjIFavLpN2MreohW7U3fxm229ilboyBUqLUEEVAXsOygixDsFCAAAAAKIACqDItgCCgEVFBZ8gDTN9Jh5e+0vL+jKieW/Zb17WCjN5ZJ8kvkC9LL30lyejZluINWZlzN+P4jXLlyvHhxt3jxn+Z9MiYB6W/G/QqCyeXer4foIL479JgILJ5b6xM/QVFxM6BSEmnHuALCJbgsaEnLq3voKvX/2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -2997,8 +2970,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#D84950"></div>
         <div class="meta">
           <div class="name">Ballerina Red</div>
@@ -3008,7 +2981,6 @@ img { max-width: 100%; }
             · ref. 70641
           </div>
           <div class="hex">#D84950 <span class="rgb">RGB 216,73,80</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAtAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAQACBP/EACEQAQACAQQCAwEAAAAAAAAAAAABESESMVFhAkFxgZGh/8QAGAEBAQEBAQAAAAAAAAAAAAAAAAECBQf/xAAXEQEBAQEAAAAAAAAAAAAAAAAAEQFh/9oADAMBAAIRAxEAPwDjuOFdqWXHeoNWL+B6WoGrWGbQrVjV2EB1K2TYGzbOEBvpY4C3UOIWOB6QNao4Nwwgav2r2nDKvYCWaV8gdWVYQH7S3SindV0Z3DKBFAERQKlWTlCihRQCilQJI0pByj7VRwAykgSKAV8I1CARBrtVkBpRQYZA8vLOxvpCRTANiwXtWrChsC44N9AjbOqOJ/TMxERNbgbXoXERsNWBWsKx+GIsIrGeUpwhNSRnxq9sKzRaOnO5nxqczYUXeQdOd/4PoKuypilcRvcipG6vCGs6/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -3117,8 +3089,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#64AB6F"></div>
         <div class="meta">
           <div class="name">Mint Green</div>
@@ -3128,7 +3100,6 @@ img { max-width: 100%; }
             · ref. 41819
           </div>
           <div class="hex">#64AB6F <span class="rgb">RGB 100,171,111</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAuAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECBf/EACEQAQADAAEEAgMAAAAAAAAAAAABESESMUFhgQJxUZGx/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAEFBv/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOlM6We0ZTm1stNBWrW2YAastnuAtzOfjTkiA1ySfkiA1a8mFBqyJQ0GrLZAXkcprqk/aAvItmAGuRdp9l4DUWEAM/a5PZO0GUIdDLTFwVSU9gLB6SJ0uN0ASwFQWAIAygItdQBT+pcUsAkbgpYIbeqSAEALAAJVpvdQRK8HQmQBLJrynXQW/KXBVlaBZfdKWMBQg/YpheZOJ7k6AWRKCi8qOTM9SIBvkRLNLXZRqPl5W5nqxfZq0FrWoZvC0RoI3AH/2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -3244,8 +3215,8 @@ img { max-width: 100%; }
         <span class="year-tagline">Model Year</span>
       </h2>
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#204C59"></div>
         <div class="meta">
           <div class="name">Caribbean Blue Green</div>
@@ -3255,7 +3226,6 @@ img { max-width: 100%; }
             · ref. 41161
           </div>
           <div class="hex">#204C59 <span class="rgb">RGB 32,76,89</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAArAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAnEAACAgICAQIGAwAAAAAAAAAAAREhAjFBYYFRcQMiIzJCkaHB4f/EABcBAQEBAQAAAAAAAAAAAAAAAAABBQL/xAAXEQEBAQEAAAAAAAAAAAAAAAAAEQEx/9oADAMBAAIRAxEAPwDzjWiWCQjQYhwqkhp2jNhVJYfQmH/gAqI2m9FnoBQhESRoCaYD1v8AgIAJZJLySB2TXJZDKJLTksyTkogCxDAC+hyBIFE2FpgA6VgPQIYjdEKyFRZ6E9BRyQKqp0HLcsk8SLieNAOAAEKAAVSSuJKS+NAUAACBaUsoAE0IkCgdE5CBST4KAkSSigECq2vcFxc4ywG3LN4YpqX6kRkngYv6chslB7EFe12MG5T7gpCGRqzo7xS7YxSeWUkHOxZ0WCl7rsjxSxnr1Cse5ah+tR/Y+J8qxgfhPKQEL4Isn1+jUb9wMxQs1EJfsj+1sIhSYNvJJmouSjPgQbhR5KsU3aLNHMGmoyXuVqvJErI2axU5wyvFIsKy9MF1g8ltSwR1nH//2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -3364,8 +3334,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#BD5243"></div>
         <div class="meta">
           <div class="name">Coral Red</div>
@@ -3375,7 +3345,6 @@ img { max-width: 100%; }
             · ref. 60178
           </div>
           <div class="hex">#BD5243 <span class="rgb">RGB 189,82,67</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECBf/EAB0QAQEBAAEFAQAAAAAAAAAAAAARAUEhMWGBkVH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQUG/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AOfvZPK73Rgu/AgBNTguHILEKQEUFAPh6Au3roAAQBvazwupygqFAENAAIBFQVD4e8Il8Cr1CgFz9C4A0mgIGggmAALgKsRQUEAVFBBAAf/Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -3484,8 +3453,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#951F1F"></div>
         <div class="meta">
           <div class="name">Rio Red</div>
@@ -3495,7 +3464,6 @@ img { max-width: 100%; }
             · ref. 70533
           </div>
           <div class="hex">#951F1F <span class="rgb">RGB 149,31,31</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAvAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACEQAQACAgIDAQADAAAAAAAAAAABESExQVECEmGBIpGh/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAEFB//EABYRAQEBAAAAAAAAAAAAAAAAAAARAf/aAAwDAQACEQMRAD8A5xtFOmS6EJUqIoBwBcrMVrpD+ghmqx2bnJZ2BclzgAW9Ym4+oSSENBvYECwAuQAOJihdoCzk+AALAJrPw51jiBLmqvEKLZaCKtifPqcA0IooEGroQyZX2vxjx9YxMzdZm4SYj/IFMgAsxr7CZE/AaxhCZkETWsqLEX5Vq52CfoAC8p1ACwEAib3hFoqYVYh2vrM5PWdoRmVX1noqhUF9VoE0XOVjx4KnoGeK4PjXrOcFT0hGVqVjxkqdghK1KxXr5fx/elJrORaKCJUpGJuMS1lMdAilAgLkqAIgWIAf/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -3604,8 +3572,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#ACE4C9"></div>
         <div class="meta">
           <div class="name">Bermuda Green</div>
@@ -3615,7 +3583,6 @@ img { max-width: 100%; }
             · ref. 41696
           </div>
           <div class="hex">#ACE4C9 <span class="rgb">RGB 172,228,201</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EAB4QAQEAAQUBAQEAAAAAAAAAAAARASExUWGBQQKR/8QAGAEBAQEBAQAAAAAAAAAAAAAAAAECAwX/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8A65nCXVrxPnxzjwxUpRkh9LdjpBZdkhcclx2CEC4AmEn54aQCE0PUBYE7AWosJ2saPCY5NUgyuhO005ICztPcIILUNcbs69g1MH9SZ1AW56KTBvtgFueRAG2QVpoBUZAREAQRQA5TIArQAyAD/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -3724,8 +3691,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#DDC85C"></div>
         <div class="meta">
           <div class="name">Sunburst Yellow</div>
@@ -3735,7 +3702,6 @@ img { max-width: 100%; }
             · ref. 80725
           </div>
           <div class="hex">#DDC85C <span class="rgb">RGB 221,200,92</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAuAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAiEAEAAgEEAgIDAAAAAAAAAAAAAREhEjFBUWGBE3ECA6H/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQUH/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEB/9oADAMBAAIRAxEAPwD0yuzTHAW57WuUhMzYBSoAZ6KkpfSCFSplQz0mT2pgkxgqpUVGazE2RN2tm1YBKndc7LyTE/0olSUtHoomBQEi1vwZKkDfgORNEOWqSRWVoEEmJGiwSCrhb8FzKhwmVIvsASdzAFhcFx0IXKXnYFGuUwi0AWlZu1ALCJBcpNzgxJvyIRgWMSJqrXlPbvP6ZreGfjrpFcjPbp8f0afog5+ym9BpzuDFFTTdYKBip3POzpovKaVHOp6j0U6aTSDmU3pyulKOQ6acmm4hajGUqe3TR9JpKM15KpqiijBDelai1HNW4zOE/HMTURGaESsjekTVf//Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -3844,8 +3810,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#B1CACB"></div>
         <div class="meta">
           <div class="name">Mist Blue</div>
@@ -3855,7 +3821,6 @@ img { max-width: 100%; }
             · ref. 11282
           </div>
           <div class="hex">#B1CACB <span class="rgb">RGB 177,202,203</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EAB8QAQABBQEBAAMAAAAAAAAAAAARASExQVFhEpHB0f/EABcBAQEBAQAAAAAAAAAAAAAAAAABAwT/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDplvCY2kbVs4SMm6s02tK52DSBwCc/xqfEunAW/hB9H6ESMr84svdkoEUvYsk0UCKBIDMJKeL+FVOtUoyuMAt+CTUnQC+pJIKTlmbVJ1ANyWYnN1sI0aSxNOoNDMgIgKqoAIlMgCmgBG+ABTa0AGGgRAAH/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -3964,8 +3929,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#122026"></div>
         <div class="meta">
           <div class="name">Island Green</div>
@@ -3975,7 +3940,6 @@ img { max-width: 100%; }
             · ref. 41685
           </div>
           <div class="hex">#122026 <span class="rgb">RGB 18,32,38</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAuAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAQACB//EACMQAAMAAgEEAwADAAAAAAAAAAABESExQQJhcYESUZFS0eH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQME/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEB/9oADAMBAAIRAxEAPwDh1wV8kixOTZzLIVlHDVxoApJx8FiQEkgHKC5EIA3H+hX9ukiQCnHVgrf7CDoLTYt/hXnlmeByA3GchfRZJ/oFZkm3/LIdhxzhASe+WTYXRMBseyToPgoA0qA86CFdWdwiipEgCJxsOSizBrgclkBUfkpszSTyBrCVyG8FSwBR7mh5LfgJEAlvAFQGYIKyvYKSDRcgMyU8fpMPQC72D1gtknHsCnsgH2ES2PIDwwFcOXsQIiaKE12FIWnM6CMclBxCmIVWYUGFACDgZihxlgPSTQ9K+WhfS0qwMQoMH45gBgDT6YgwmFUJCulu/SB4fYCLA9KtCYIlEJD8XKXxaV4BQ9F6JNMUqUHJDIUbAV4IknSJKa//2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -4084,8 +4048,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#E9E8CC"></div>
         <div class="meta">
           <div class="name">Snowberry White</div>
@@ -4095,7 +4059,6 @@ img { max-width: 100%; }
             · ref. 8017
           </div>
           <div class="hex">#E9E8CC <span class="rgb">RGB 233,232,204</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAdEAEAAwEAAwEBAAAAAAAAAAAAAREhMUFRYQKR/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAECBP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/APcjEuqaqKcDZkCR2bjPDUUCNfS4xIy9yZz4gtfxb+pGWTPQPerrMVTU1ngBmIW++1viCFYXvwsChbAcuRwJilpoI/S5rMS1MfKA3OCVxYQDfYAVixKHUF9pUrfSvoHUKWgSxa+gMSQDQrQAyAgqyADQIJ+vJAAqAAAD/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -4204,8 +4167,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#0F1525"></div>
         <div class="meta">
           <div class="name">Midshipman Blue</div>
@@ -4215,7 +4178,6 @@ img { max-width: 100%; }
             · ref. 11277
           </div>
           <div class="hex">#0F1525 <span class="rgb">RGB 15,21,37</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAtAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACEQAQACAgICAwEBAAAAAAAAAAABESExQWECElFxgZHR/8QAGAEBAQADAAAAAAAAAAAAAAAAAAECAwT/xAAWEQEBAQAAAAAAAAAAAAAAAAAAEQH/2gAMAwEAAhEDEQA/AOERUeOWecJS7l1RqLz+JeScJysRqvgmZtm1uuEirOtJnYii3PZfNpYgsS1mrthbBdyXOrn+pZYKX0z9qC2Wn9ALLQBr2niS5+WcdrE1OgWPLH6e1pfRXANxN4EjYm4JKNTDNMhJFwlAcBIBSLsA4PxUQMh9HIKlKAVNhkATpTgEkVeQZ1BG8k7I2BCyUoEZFiLmAoko1WEpSpaNUUFZLapAommqSsShUsvpQKHJ/hgKSXk5ALAACZqJk1XagZLLrIG+YWmbj4W4rSCkbT26Xxn28q0CwNR415fsBKP/2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -4324,8 +4286,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#A06A45"></div>
         <div class="meta">
           <div class="name">Palomino Brown</div>
@@ -4335,7 +4297,6 @@ img { max-width: 100%; }
             · ref. 21139
           </div>
           <div class="hex">#A06A45 <span class="rgb">RGB 160,106,69</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECBP/EAB0QAQABBAMBAAAAAAAAAAAAAAARASExQVFhgZH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQb/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AOQqqM+0UE4UsCbIsAAYwQaAEKB4RRcghtUAFgQawy1W6R2CeBHYBYsEAQbVNgC/EzkEIpK2NglFsWIAkWABQBAAOAAAATkABQBFAEAB/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -4451,8 +4412,8 @@ img { max-width: 100%; }
         <span class="year-tagline">Model Year</span>
       </h2>
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#1B2C3C"></div>
         <div class="meta">
           <div class="name">Beret Blue Poly <span class="chip">metallic</span></div>
@@ -4462,7 +4423,6 @@ img { max-width: 100%; }
             · ref. 11070
           </div>
           <div class="hex">#1B2C3C <span class="rgb">RGB 27,44,60</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAArAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAhEAADAQACAgMBAQEAAAAAAAAAAREhMUECUWFxgRJCkf/EABcBAQEBAQAAAAAAAAAAAAAAAAABBAL/xAAXEQEBAQEAAAAAAAAAAAAAAAAAEQEh/9oADAMBAAIRAxEAPwDx6KkcRHU4Hfs2MmrjERn8gBWohhiUtfopWsIpCd8igutJKOhLimay9ArWMlSwzPkaFutYWpdUxo6ugaqf2XDL+VBEu1pBqomXKT9FCNZMCW34M3BQrTyFmNmLsKvLOAlbUJEzKdlUNJ/jBVSVBVyAVy8m/wBJX2PJx8kbpRW7yM6J2WoBw/YAwA8aH9VEYSAovwBNAW/AuaIvZImgK+eYRbrKpFnAnZFFqEi+ywjpQSHVhYXhRPAjN+B02GnR2gp+Cv0PooQrEwReirFhBfHEAlgIMNEN+SVJNR0MgvCL4699EGRFTX+UQUAm/wCfkr5KURiYVBgZaSZf1FlptJeiDntfo0qlzB5Y89C4Io13Qv8ApeURcFBY9cJymuaamEIiT1ghojKJ/PfoSI0lhVyTpWZzpYhMKkoCpwsBtLkEV//Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -4571,8 +4531,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#7FB4A2"></div>
         <div class="meta">
           <div class="name">Palm Beach Green</div>
@@ -4582,7 +4542,6 @@ img { max-width: 100%; }
             · ref. 41470
           </div>
           <div class="hex">#7FB4A2 <span class="rgb">RGB 127,180,162</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECBv/EACEQAQACAQMEAwAAAAAAAAAAAAABEVESIXECMWGRQYGh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEF/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AOpmZSZnJM8ptAw11St2xvlbVGpk1Mr9gtmpk9oNWWz2Aas1MlQDWotkBqxKnIok/KG2DyilQbeQvCovstLAWy0KQUSeP0sFEjkUUS5wloNWIAvXt1AIRkucgqtMgIMgDcAAVGEBVFBBAAf/2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -4682,8 +4641,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#86B080"></div>
         <div class="meta">
           <div class="name">Spring Green</div>
@@ -4693,7 +4652,6 @@ img { max-width: 100%; }
             · ref. 41471
           </div>
           <div class="hex">#86B080 <span class="rgb">RGB 134,176,128</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAuAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECBv/EAB8QAQACAgIDAQEAAAAAAAAAAAABERIhUWECMUFxgf/EABYBAQEBAAAAAAAAAAAAAAAAAAABBf/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDpPvtQZbMLLCJ2BZYAfD9QBagpLksF1CE+UGUAUUTNihRQgLR6P6AXBFH8IBdcEQXREwBpahNAi1An0Bm5MpSbr2lyitZFpclyou+TfKXKXILNl6S5LkFtLN8rvkC0uA3QFl9n8Lr4BvkiSywWy0vovoFiVtm+i54BTSRMmQNfhbOU8LHl0DUCZARJjUJTcwYzXsGFWp5MZ5BBrHsx7QTSU1Pj2mJRKotaMb+iM2N49mIMFW1PjPRiqpP4R+LHiTFFENixCIk2lW1iY9qrKwtUAlbWI0TqACBaufYD/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -4793,8 +4751,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#4B1319"></div>
         <div class="meta">
           <div class="name">Royal Red</div>
@@ -4804,7 +4762,6 @@ img { max-width: 100%; }
             · ref. 70451
           </div>
           <div class="hex">#4B1319 <span class="rgb">RGB 75,19,25</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACIQAQACAgIBBAMAAAAAAAAAAAABESExAkFhIlFxgTKR0f/EABgBAQEBAQEAAAAAAAAAAAAAAAABAgQF/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAFB/9oADAMBAAIRAxEAPwDjkzmY8sz9HKfVLPu53vraWJjIoaLQFVm5LA+molm11oVq8ls+D5BqCvhLjOei6qgKgMYAa5bnwxbXLcsyrLM5VF/QEoqb3gVRE7BVRQS5XKfQC13ErEQyXMaBoQBvluWJBGcEAajXSdgKcvxZBUaQBWfdZART+gC9ACv/2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -4913,8 +4870,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#AFAAA3"></div>
         <div class="meta">
           <div class="name">St. Clair Gray</div>
@@ -4924,7 +4881,6 @@ img { max-width: 100%; }
             · ref. 31123
           </div>
           <div class="hex">#AFAAA3 <span class="rgb">RGB 175,170,163</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAtAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAQACAwb/xAAiEAADAAEEAgMBAQAAAAAAAAAAAREhAhIxYUFRInGBA6H/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQP/xAAVEQEBAAAAAAAAAAAAAAAAAAAAIf/aAAwDAQACEQMRAD8A9nc4K9k6Bi0NG5CFGA2jTMaFUCY0C4AS/A5JfYGk0uKHL9A54DIGm0VRmEA1Cp0ZyUYGsdEzOSKNA4FgrIEOAGEFUVKFAFT0QxkBiImYdCsqN4LBnJED+jyZhZRQlAuCoDgsBQbbA1ikjKcL9A0VMwAN1sq+zBWAbv2Dpmk2wNZJNmayA3kr2YyKTA1ufs0tThzsGgbWrsjKIgy8tQkdNkMvSo2UZvGCTHSk/wANL+d8/wCAZ5CGkg1KICmAazg09MXI7c8gY8wuBXyNLRU8hWCcOmy+QekDBTs09G3yFXoDMZT2bWncW3sDMReRnyhQAgwZ2W3sAgRi1GKAzBNQZlIUZVIUqyJR/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -5033,8 +4989,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#273427"></div>
         <div class="meta">
           <div class="name">Pasture Green Poly <span class="chip">metallic</span></div>
@@ -5044,7 +5000,6 @@ img { max-width: 100%; }
             · ref. 41469
           </div>
           <div class="hex">#273427 <span class="rgb">RGB 39,52,39</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAnEAACAgEDAwQCAwAAAAAAAAAAAREhMUFRYQISgSJxkdEyQ1Kh4f/EABcBAQEBAQAAAAAAAAAAAAAAAAABAwL/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8A8o6mn06HPu95NPWlBlu3EfZkxSXsTyV5biPj6D9luBJd8F1SkmQtwixzrA8ipVKGR5VrkCjwhh6QV24gCSv7rgndeobt3rQmgLOaWSR6s/REpLFcbAMOOQHNPMgDfU9lhnPyb6nn2kzQVNc1AmIqxCFc5YDumeB3MnGoTgCtia5HgjqaKLKLNO715M+Ct5hoFJjQT6uA3GZJsBpNuR3a8GMOLwXXAGpzsDMwAjr16nMAlVju6v5P5OgBEqP8mTcApDcIAOj9iDb9N6gAT/TSwAEOnJNwAIAAP//Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -5153,8 +5108,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#354B48"></div>
         <div class="meta">
           <div class="name">Pacific Blue Green</div>
@@ -5164,7 +5119,6 @@ img { max-width: 100%; }
             · ref. 41472
           </div>
           <div class="hex">#354B48 <span class="rgb">RGB 53,75,72</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAtAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAQACAwb/xAAiEAADAAEFAQACAwAAAAAAAAAAAREhAhIxQWFRInGBkfD/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQIE/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEh/9oADAMBAAIRAxEAPwDwHa+/QardLgaacbPCwgwaJyAZx8IGyoDfRvv9maWAHAr/AGDJBG0/RtOZUK6V/RTaUOdKgbbwZ47ChQNX0riVmaAG6VZmFmBGslTNKgbT/Rta2rnk40bigdN3pHO0gJvJbgfJIKaVCkwJhSKBFQKFAKlS7B8gaoUCAaNMkFNKgQDSTQDQNplUg3A9XQA2SYCBXJquQF+hAkyDsgjXbDIp7v4RrbhO8gcxht6Ylnlls9CuZGu34WmatUKMvgsrB0emLkF+Wsgx3wDRt6cW8ilX0Uc8gdNSnplEGZCNcYFqNL6BjIi1GkL0+gZhC1NUHbHyBjI3EgvDgyUDJJdi1NSX0YNAiNJZSBAS5I1t7pCj/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -5273,8 +5227,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#375872"></div>
         <div class="meta">
           <div class="name">Algerian Blue Poly <span class="chip">metallic</span></div>
@@ -5284,7 +5238,6 @@ img { max-width: 100%; }
             · ref. 11068
           </div>
           <div class="hex">#375872 <span class="rgb">RGB 55,88,114</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECBv/EAB8QAQACAgIDAQEAAAAAAAAAAAABERIhMWECQVFCgf/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgX/xAAWEQEBAQAAAAAAAAAAAAAAAAAAARH/2gAMAwEAAhEDEQA/AOO8pvukynjTMluo5LUeUmTFlqN5bTKLZtbsGso+JaX7AW1tiy+Abu0yZvtbUauNlsa3tf6DcSMfACZ5ZySa2ntFWy5QnjsFstAFtbZAa2M2uwxq0y6TYGFracpXZo1kM0A3LMAysPiAqigIACAAUPYLGQ/QLRAER//Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -5393,8 +5346,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#677883"></div>
         <div class="meta">
           <div class="name">Silver Blue</div>
@@ -5404,7 +5357,6 @@ img { max-width: 100%; }
             · ref. 11069
           </div>
           <div class="hex">#677883 <span class="rgb">RGB 103,120,131</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAtAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwT/xAAfEAEAAwACAgMBAAAAAAAAAAAAARESITFBYQJRcYH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQT/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDyzPIiW1Mi37W2T+orV0aZQG9GvbADcfLns1MSyA1s0woNXJqb7ZO/ANamDTPjo4oGtT9mmUBvRbFHXcg3pdMFg3pdOdlg6aGYASuSahPAqJMx7LJQF7T9BBS6SywW/VkT9p/BRZktlQW5OUKRVsu0AUtFBYmDiUAUpLpbAoqReAIgWAGZ6S25hJ+MdqjMo1mDMCsjWSkRmUboyDJLVFAxawufZn2CSWufZkVIFpK9gWnH21kzFgzUH43VFAzarkqhC5P0pYjgCIsKBX//2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -5513,8 +5465,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#ECDCB6"></div>
         <div class="meta">
           <div class="name">Coronation Cream</div>
@@ -5524,7 +5476,6 @@ img { max-width: 100%; }
             · ref. 80639
           </div>
           <div class="hex">#ECDCB6 <span class="rgb">RGB 236,220,182</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACAQAQACAgEFAQEAAAAAAAAAAAABESFRMRJBYYHRcZH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQQF/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AO2EzKWe3GbUmZm44teqUK4yBgvwUVqQLkAEtSoMYADGUsGoXDEyWDYxfkBvHeCoY3guQalLCp0AAAnsnMYSuADGCb4NQB/Cr5kwuNAbg6YWvAB0hE/oCz2QBElJAiqz3AoscqCDJoFg3CfQKHwsEGpAB//Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -5633,8 +5584,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#6F2620"></div>
         <div class="meta">
           <div class="name">Roman Bronze</div>
@@ -5644,7 +5595,6 @@ img { max-width: 100%; }
             · ref. 70453
           </div>
           <div class="hex">#6F2620 <span class="rgb">RGB 111,38,32</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAtAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACAQAQEBAAEFAAMBAAAAAAAAAAABESESMUFhgQJRcZH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQUG/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A5lylvC/RnOqTQ4pkA5XUzCirvBvtnVgLp9QlQXPOn+rUVDTb+0IC77NNiXLQNNggNT0fWVnYF3fJtQA6r+12otAl9gAm8mogLogCiHcFJ/UWAAUFm0sSdif0APpoAlXgBF49pwAfQBTdQ8AutS8My8KCzuJ9AS1Fs5TsAHdc9gmjUh0gyRrp9mAzeTy1hfx9gzBcMBBc9mAguHT5BAvdZBE8C4vSDI1YmAHxcMAgv4zuA//Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -5760,8 +5710,8 @@ img { max-width: 100%; }
         <span class="year-tagline">Model Year</span>
       </h2>
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#E7DCAE"></div>
         <div class="meta">
           <div class="name">Honey Cream</div>
@@ -5771,7 +5721,6 @@ img { max-width: 100%; }
             · ref. 80600
           </div>
           <div class="hex">#E7DCAE <span class="rgb">RGB 231,220,174</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAuAMgDASIAAhEBAxEB/8QAGQABAQEBAQEAAAAAAAAAAAAAAAEDAgQH/8QALBAAAgECBAUEAgIDAAAAAAAAAAERAgMSFCExBEFTkZJRYXGBIjMToSND0f/EABkBAQEBAQEBAAAAAAAAAAAAAAABAgMEBf/EABoRAQEBAAMBAAAAAAAAAAAAAAABEQIDMSH/2gAMAwEAAhEDEQA/APt965dtNYaqqZWnIzXE31ver8jri6vyW+xjiPjc7deutc1fj9tXcmavr/bWZ41roTGo2MbRtmb/AFa+5czf61fkY4hPwNqNszf53q/IZm/Ol2vyMpG2o2jXMX+rX5DMcRH7a/IyxKdkMRNqtczxHWr8hmL/AFq/IyxSJLtRquIvz+2vyLmL3Wr8jGUMUE2jbM3utX3GZvdWruZTOwkfVa5i/wBWvuMze6tfcyliRtRrmb3Vr7jM3+V2vyMdeYhsbRtmb3Vr7jM3urX3MYKi7RrmL/Wr7jMX+rX3MpRExtG2Yv6f5a+4MpA2q74lw1q3oefc34pUyv8AhhGuhvn6J9BJehcOhTmiQvQqS9PkbIn2B0Ifp/ZJfsWQGqCL/ZNHswHsH7MQNgCn1Kpgi3KtOYASo0RInmWAGgaZUAJJdBoSV8AUABTsTUohAFiASlgsGvEp/jprBhHI9XFJuumn29Tz4ecm+z0ctQJZpgh77kg5o4+hhRphRFRLhfAVxhRYRVTLOlRLgIzgqhM7VEt67DAmFc6CFB06Ug6dJCOGkVUo6wSdfxxGu4Vk0pLCjY7wzAVMzqQcQVJ8i4d/ZSIe86ATCMK9TqNCOmCiQnz+hHuXCoT9RgAnyDqGc8gEagu1LqeyBR//2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -5880,8 +5829,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#78A396"></div>
         <div class="meta">
           <div class="name">Robin&#x27;s Egg Green</div>
@@ -5891,7 +5840,6 @@ img { max-width: 100%; }
             · ref. 41298
           </div>
           <div class="hex">#78A396 <span class="rgb">RGB 120,163,150</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAArAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwX/xAAfEAADAAEEAwEAAAAAAAAAAAAAAREhAhIxQVFhgXH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQX/xAAWEQEBAQAAAAAAAAAAAAAAAAAAEQH/2gAMAwEAAhEDEQA/APZept8sUnCIishobiCgWXuhoiYbyBfos7M9gDV9ikJ9A1fSCc4MlyBoGbA2IjUI1klfgJu5EVpcEJuYoKuPA+EooFy+gSjcEX4L+ko3AVcgiYC4j4QT8Qsq8EgD9QwAAHYIAeGAAhSqkFArAF9BQdEYvoIpaTE4LjwFJRB8JAhCFgmAJ2VAcgPohNrCTA0gFQFVoiRW2mb2qPASsNLyRpdM2knob7RnS7yFZhYXViFS5AwGb4SKkrwEc/hV7NPCx5GnKChHCvCZluaV7AYFKsl1YeAjN9FQWXkqyn+lEBppbTOpzXEBIWGotl7JcEGfghrVjReyLKTKFYI9TprTl5ICBdeHpS7WQEr/2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -6000,8 +5948,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#314643"></div>
         <div class="meta">
           <div class="name">Blue Grass Green</div>
@@ -6011,7 +5959,6 @@ img { max-width: 100%; }
             · ref. 41297
           </div>
           <div class="hex">#314643 <span class="rgb">RGB 49,70,67</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAArAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAjEAADAAEDBAMBAQAAAAAAAAAAAREhAjFBElFhgUJxkQPR/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAECBP/EABcRAQEBAQAAAAAAAAAAAAAAAAARATH/2gAMAwEAAhEDEQA/APOG3ewk9mL04hVqu5px41z2Ccbt/TO4uQrWcGa09xSPLA11YJfLMj9AvNpamYueS0DVd3E2/wBMpmkwLnuyrwybogCMtJ7DQFbIQjebmAbQtuWnJKzNfc03m8gJh43JkZpeACWNn+j0Swq+wLwAAMbiFJAgBBAF8CgAZbyKVbMATIQNJANmKiwnIFoMl42CtVQy1RLmlCMzBUs5Lv4GUwJ6KicjHcCk9lpMBR1ATG4CKvoFU7gDLeSPVk08vT5Ye7+yUjN9isq2YQpIcEo+UBRKDaS6WZWdToglFKaaSSEEt2JXTWnH86JkHGaG21ODTS6W/IaSS8ialZpaa0aU0scUkyIMkrOjSwNSS0poDnkoZvSlNhBiwt8G+ldNgWlXYDGSHT5QNLrgGUgaAg//2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -6120,8 +6067,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#6E6E6C"></div>
         <div class="meta">
           <div class="name">Pearl Gray Poly <span class="chip">metallic</span></div>
@@ -6131,7 +6078,6 @@ img { max-width: 100%; }
             · ref. 31056
           </div>
           <div class="hex">#6E6E6C <span class="rgb">RGB 110,110,108</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECBf/EACQQAQACAQMEAgMBAAAAAAAAAAABESExUWECEkGBcbEiQpHh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AObFVE8MzP8AvKzpEVWGbitGYL3XvSfrxsmyflnZRqZtZlmLLBbO74LjZL4Bru11TuyhE43Bb2tbnZmzO4Fx7W4Svs05BcUHsBuqjP8AGfTcxOM5pjIHo0LlLiLxYLcYE9rYGNknHhYx4KsErBV3jC/S+gYmKnhcrEWdtAy1UNVwlAzgbrgBY0j4hOkEU61AGTYAOpABfBPkAIOkAXp8gAeQAf/Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -6240,8 +6186,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#9CA69B"></div>
         <div class="meta">
           <div class="name">Seal Gray</div>
@@ -6251,7 +6197,6 @@ img { max-width: 100%; }
             · ref. 31051
           </div>
           <div class="hex">#9CA69B <span class="rgb">RGB 156,166,155</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAqAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwb/xAAhEAACAQQDAQEBAQAAAAAAAAAAARECITFREkFhgXGRof/EABYBAQEBAAAAAAAAAAAAAAAAAAABA//EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwD0zakKIMulyOLM2bcohIBEWRN/0EKKASGQUfRAhhSff8FxfwXnJQ6yIWxLhwSSCx6I9JcAUhQEQrAhAPpUQvRQgAseAEwIWgQWqmGSEadSZlu5VLAy2yp7CAtAAEhFgbEAIKQdALaECAA6wLvQACBYvQgBbSI2iwSIATbBZIABSAClImWQHYCaYIOby+r9iBW4qYpuihEFj0NtKzMy9slGoYhmeT2zdN1e4Uh+CPUZqbVcJwJe2Wix6ipWMy9sjqfLLCNyJ/BRfNxW2q2k4QE2PoTcZYbc5AqRUZ5PbJye2BuL5H0xye2Tk9sDYbJL45ZOTlXeQNAkvbHJzlgaCyYVTnLJyq5Zf9A64dmDmqntgg//2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -6360,8 +6305,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#88AF82"></div>
         <div class="meta">
           <div class="name">Surf Green</div>
@@ -6371,7 +6316,6 @@ img { max-width: 100%; }
             · ref. 41300
           </div>
           <div class="hex">#88AF82 <span class="rgb">RGB 136,175,130</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwb/xAAfEAEAAgEEAwEAAAAAAAAAAAAAARESITFBYQJRcYH/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwD0M3ZlHMLMa9JTOZxlHJM9FfEoQ0LK+FAXC2UgLlptqZWlFCFrl0lKCZSZEwuOwJkFAOkwUszHpLhFKlKLMo7UKSltZkGang/FuCZBKhaj0WWgUujNrfYGOhitxELYJUBPlADM7gKHKcAAgAAAAAeLQAMggoAP/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -6471,8 +6415,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#283927"></div>
         <div class="meta">
           <div class="name">Meadow Green Poly <span class="chip">metallic</span></div>
@@ -6482,7 +6426,6 @@ img { max-width: 100%; }
             · ref. 41303
           </div>
           <div class="hex">#283927 <span class="rgb">RGB 40,57,39</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAsAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAQACAwf/xAAmEAADAAIBBAIBBQEAAAAAAAAAAREhMWECEkFRcZGhIoGxwdHw/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAEDBP/EABURAQEAAAAAAAAAAAAAAAAAAAAR/9oADAMBAAIRAxEAPwDydJyQu3VOkazlhvNMHOz2qP3AkdN9ueWZn6lnwAYRX1BfTPj2GPQEnrRXfAJxinn+QHXglnBWqoLlOoDVTaUWPJRY4MVqzx5hV2aQGsX5JO3LLEWdIrHPQDrzSiC/jgNv5AYkmFa4+ifnJJWcgGbIxJOueyw76W+QLLxS3nuJTzgamln7BS7FsF1McTYSrD1wClNp7IV0tTZFWsPbVcfJpS2Jsy8t7myrSIjbejOFTNeyTqz5cCHudsnsurqvAd2cF3dWqFWLorhaMtx5ZqYAnFx8MlFMphixloBxi2/gpyCV+SAV06j2L6as+wjan2WU3HjwBRc/6TsX4KFEueLoCudYn9j3LwshX/pAT5eReIwy85L4W+QHTx+C9VT9g/oW+GArtY2vf5ZlWFX7QCvm/OSLpRFBF/QY1DfV0pdTQRduvJBnJK5a8I3EtIe1NpsDlfWSy/B0W9bwzUz+4HJJpeIxaz8o3EwaxOQMTHoV0vefs6dXQk2l4MY7koBlTq2/sOzwbkYrpQGO32ymF7Onash0pfZRiTyOcYl8mmtA1+CDIT/ng3P4CAZW5B7bHdaHtUNNKauQMPp4ZJT9jp2qGEsrkooy3Rn8lKBL0RvpSTRER//Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -6598,8 +6541,8 @@ img { max-width: 100%; }
         <span class="year-tagline">Model Year</span>
       </h2>
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#93B583"></div>
         <div class="meta">
           <div class="name">Gulf Green</div>
@@ -6609,7 +6552,6 @@ img { max-width: 100%; }
             · ref. 41206
           </div>
           <div class="hex">#93B583 <span class="rgb">RGB 147,181,131</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAuAMgDASIAAhEBAxEB/8QAGgABAQEBAQEBAAAAAAAAAAAAAAECAwQFBv/EADQQAAIBAgMFBQQLAAAAAAAAAAABEQISAwQhMUFRYdEFBhNxgTKR0uEVMzRCUnJzgpKxwv/EABgBAQEAAwAAAAAAAAAAAAAAAAABAgQF/8QAGhEBAQADAQEAAAAAAAAAAAAAAAECERITUf/aAAwDAQACEQMRAD8A/Vqm7brvkW08ELmkZuZyWg3bO1Ilq4Iy6nsIqm2wNW08EW0lzWouYFtEcUZuYlgWOAhEuYkCxJLRcLgLHIQtxLtdRcAgsciSJAsE9CyhMgNCCAAerKiQy7WgNeghEmBcAgF6gDnqCwIAhFtNQ0N2wBAgQxAAAsAQjTNCAMwDUCAMwINWhpcwISGaiJgsPaBnUFKoAyUsCIAkNiClgCENeggDOqa8wa19QFhH9CDVjW8lShIIiWmwRyLDgqpbW4DMBo1DmC+HzA5wW034beko14FXFAcoKknuN+C1vRHhtb0BmEEpNOh7J5mWoClpI8jPi0rc/cc6s7g0bVW/T5gdrXxQjmeSrtbAW7F9y6mPprK/hxv4rqDT3xG0ukHiXauWdSptxddfZXU3T2hhNwlX7vmU5temNRM6QYpxb3CTnzg705fGr9mnD9a2v8jVXmucDzPQshnHqqMGP1X8J2o7GztalLAW/wCtfwl1VmGTwxoNm8+pR3eztf38un+Z9DrT3Yz1ThY+XXmqn0Gqvln8fHXEH3qO6HaNT+15Vfsr6gnLLxzf/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -6682,8 +6624,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#5F6C77"></div>
         <div class="meta">
           <div class="name">Southern Blue</div>
@@ -6693,7 +6635,6 @@ img { max-width: 100%; }
             · ref. 10813
           </div>
           <div class="hex">#5F6C77 <span class="rgb">RGB 95,108,119</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwX/xAAlEAEAAgECBQQDAAAAAAAAAAAAAREhQVExQmFxgQISkbEyQ8H/xAAWAQEBAQAAAAAAAAAAAAAAAAAAAQT/xAAWEQEBAQAAAAAAAAAAAAAAAAAAATH/2gAMAwEAAhEDEQA/APHu/TExUXfZm89Co+0w0TGdYxqtsyseFFo4s1Mamwi6EGhsCLZkBOJiDysxWoFwuzMpINUJfUBqsQk23Md8T/Wa+UmLWV8LRU7Kgy1U7mtAJS1haBmimspXwDPt6qtFAlTukxFtVxSgShqYAdJn8u8/bnzAkxWmQVBr9gAaIAKcoAAAboALIAP/2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -6802,8 +6743,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#283140"></div>
         <div class="meta">
           <div class="name">Broadway Blue</div>
@@ -6813,7 +6754,6 @@ img { max-width: 100%; }
             · ref. 10814
           </div>
           <div class="hex">#283140 <span class="rgb">RGB 40,49,64</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAoAMgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACAQAAMAAQQDAQEAAAAAAAAAAAABESECMUFhElGBcZH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQME/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEB/9oADAMBAAIRAxEAPwDk3G40/pgVnWwbbzCX2zLYYGvJTVVbJ0Z8uwiUC3AbROMAgf0Xtjsb3ABNdmkqnWZjyUAmy0ZI1hARtlzR8GnS9epaalXK8AL7Jcbh3mMnIG29KuVetiLVamSF8fRRVHiwXj2QAVthsDgCVoFcjBQYLyyfCCMF42JAI2SGsokACdlBA4H4UQBxSGpzRAM0FmABC9DIKMtegUQBMCZKuwAJS/BzsAAgAT3sA9sgCtZEf4AWJifROwBFSFAIBZgAQA1ABAW5rSk9elanE3noAJialNTnD/pI5ZjagEUABUSZCoBRYT4AFMcIsAAJcFSoBA8b2ACxN2P/2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -6922,8 +6862,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#E4CDA3"></div>
         <div class="meta">
           <div class="name">Boston Ivory</div>
@@ -6933,7 +6873,6 @@ img { max-width: 100%; }
             · ref. 80558
           </div>
           <div class="hex">#E4CDA3 <span class="rgb">RGB 228,205,163</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAeEAEBAQACAwADAAAAAAAAAAAAEQESITFBUXGBkf/EABcBAQEBAQAAAAAAAAAAAAAAAAABBQL/xAAWEQEBAQAAAAAAAAAAAAAAAAAAEQH/2gAMAwEAAhEDEQA/APWt3yl7XfOpGE0lu/Eon6EW58WphALmL5RYCevulxZ2k/NUKbpDQL9WpGYDdGNwB0nek1rq7BHTPEjc34TwJGZhNbicQjHHFnflvsnQRz09+/63GePnoIzcXe/TWYsCMcSY1xJoM8RqaAuedaBFD4ACgIgAuCfQUMaARAAAAf/Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -7042,8 +6981,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#474745"></div>
         <div class="meta">
           <div class="name">Jupiter Gray Poly <span class="chip">metallic</span></div>
@@ -7053,7 +6992,6 @@ img { max-width: 100%; }
             · ref. 30921
           </div>
           <div class="hex">#474745 <span class="rgb">RGB 71,71,69</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAqAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwb/xAAmEAACAgEEAQQCAwAAAAAAAAAAAREhQQISMWFRcYGRoTJCAyLw/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwDwTcZM7nJZnkzF+pkXd9CbIPcou6PkbidQUBuZNxa8GaA1KJPYaqCQpAsvLE1ySF7koDW7Bl+o5nAtdoCqy7mnMxFoz9FA09TbeptTqcvtmW+hcckZBZyM5MysCQNSaTx/mYNIDU1DdhupolsjUOGMDc2CLmwSjpjioMu3WQ38BOH+JQgk9Fm5SE+UUG+KJUl9icgN1kBZrsDLmcDJfgQBGrElyVfYE5gZwG4cAAr9BImuQAkjsuYLtQGdsOQaDwBOF5CVh+g8cgJkPyBAEQNLTcAlRtxi/QjcxVsc/wAnuzWUFZj2EK8m4W3gzq/FFGXzyh8mm/6sxLhegCE0WKMttaFbOnfQRmGDejTpcUjW1TqpAcYccWIOmrTpul8DVp0+EFcohF6KxlARKuCwaXBlgTPSLzgmBgConTCD4AMhf1AERUn4BUBUoBf1YJUf/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -7162,8 +7100,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#6C5347"></div>
         <div class="meta">
           <div class="name">Texas Tan Poly <span class="chip">metallic</span></div>
@@ -7173,7 +7111,6 @@ img { max-width: 100%; }
             · ref. 20644
           </div>
           <div class="hex">#6C5347 <span class="rgb">RGB 108,83,71</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwb/xAAoEAACAQIFAwQDAQAAAAAAAAAAAREhMQISQVFxImGxMkKBkQOC0fD/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQQF/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/APJx04doXgm8O5E+nDtC8Cb0MboCDnfgqw0kNOCiOuxYIuCv6gIkW037Ft8kmeUIATLRaUoFD/1S12AnjUv62+iqMrm7+iVnSAFrFblTLjckr+BOYCgE23AES6MPCEXrqbwp5FTRDK6EGKpQSsNQ7HTLtdEyQ2VGG67KCxm1dFOv8NPC3wiPB2QGYU9zTS73KsNnNRlW4EXNgtW6bLVmstxkhzWwGY8V7DpipqI1JFAMwp1hFdGXL3pJIamahRMFjgAbw+jDwibACLFXqRFqABPaGABpWRPdiACH49Sz0/AAEwl0wgAPbh5NbgAiQAAr/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -7282,8 +7219,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#618176"></div>
         <div class="meta">
           <div class="name">Symphony Blue Green Light</div>
@@ -7293,7 +7230,6 @@ img { max-width: 100%; }
             · ref. 41119
           </div>
           <div class="hex">#618176 <span class="rgb">RGB 97,129,118</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAApAMgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAQACAwT/xAAkEAEAAgIBAwQDAQAAAAAAAAAAAREhMUECUYESMmFxAzNSwf/EABYBAQEBAAAAAAAAAAAAAAAAAAABBf/EABYRAQEBAAAAAAAAAAAAAAAAAAARAf/aAAwDAQACEQMRAD8A8ea5Zury1nsJRnC7WlVrai5XK+FUyBsXJqVQo+0fT35NIM3PyjUKvpQXOlcmjU9wZ42YVVs1ngQSGqsUAyrk1CrGIAGLGeTGwObXmVUWogFEzVZyiksU1U6Z4MzIz3oiDuTfleFBXwjMwgCk0vSAhqsqMcGwGNKqs4wtbRRmIsbxTURwvTHcGfTER3R+BSohyaVgFwQCr4S8GASo7lZAcI0k1RPgYrbp/P0Ov/FRziYo4Z6tro90qRrFHAjQjcosb4j5XOz076WZCG5JjTP49+VIMRG4Pmz+PTKIVbPSe4Kz5ZjZ6liFm4nPAnUDr/ZANjjAnbXTrwhRBhmf1+WY90A63Stjp98/TUcg1aZ6eUQr/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -7384,8 +7320,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#2E403B"></div>
         <div class="meta">
           <div class="name">Symphony Blue Green Dark</div>
@@ -7395,7 +7331,6 @@ img { max-width: 100%; }
             · ref. 41238
           </div>
           <div class="hex">#2E403B <span class="rgb">RGB 46,64,59</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAiAHgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECB//EACQQAQACAQMDBAMAAAAAAAAAAAABESECQbExYXEDEhNRIzOR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEE/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AOYab+PRf1HBK6a+PRM9KjhJGZAo/gFAUB16iVW6iIp7SgNggBDyTEQtSBE5uchQCxH49EbVHC1k0zE+no8RwVhSpUpU/ULlAN9lpN9lsEmIlaIzXYwBRUhkEiF9s5zGO6WXIBEYL7ETkFDIDWn9WjxHCSAVEAAAF0gAqAAgAoAAAP/Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -7511,8 +7446,8 @@ img { max-width: 100%; }
         <span class="year-tagline">Model Year</span>
       </h2>
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#2A4348"></div>
         <div class="meta">
           <div class="name">Oriental Green Poly <span class="chip">metallic</span></div>
@@ -7522,7 +7457,6 @@ img { max-width: 100%; }
             · ref. 40521
           </div>
           <div class="hex">#2A4348 <span class="rgb">RGB 42,67,72</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAlAH8DASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAkEAACAgIBAwUBAQAAAAAAAAAAAREhAjFBElFhInGBkbEyQv/EABcBAQEBAQAAAAAAAAAAAAAAAAABAgT/xAAXEQEBAQEAAAAAAAAAAAAAAAAAEQEh/9oADAMBAAIRAxEAPwDzGIDug/cqjudDgXe3Blu4TNbM8hViH5HwL2X5Ak8E0g1fBemv6AmnRFLN9Ecz5JewJp1ZJfY1HJaAxwVDJ3REm5cAVv0lxcGYRvBvgi4m6kkuyuFUkqLZYxVFxqAq9hcTwFo5XP2VNQl0zHKkiUOX+Cnu/IKj3eP2h1OIELcki4cgqinX4SPIsGKtk13ACrT7iUrkloXEBCTWDnIw8WXFOQrpkoV2ZTngA1GKryU6f2aS9M9+ACal0auB0zCn5AJS6jwhNuyRQAazqOhipcACrGouJ0YS/QBSLEuEXo8r6AJRn/TRrBS40AFf/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -7631,8 +7565,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#335B60"></div>
         <div class="meta">
           <div class="name">Peacock Green Poly <span class="chip">metallic</span></div>
@@ -7642,7 +7576,6 @@ img { max-width: 100%; }
             · ref. 40522
           </div>
           <div class="hex">#335B60 <span class="rgb">RGB 51,91,96</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAmAIADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwb/xAAlEAACAQQCAgICAwAAAAAAAAAAARECEiExYZFBUQOBMrFx0fH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQQF/8QAFhEBAQEAAAAAAAAAAAAAAAAAABEB/9oADAMBAAIRAxEAPwDwNuf1wW3ZuJSYshGtycc3S1OhadGiaWiDC7+hr2dVTwR0wCucPjoqbX+mrejSpSegViMS0XPPZuMaJatArCpftv36ZYqfEdGlTHgsTtNArmk+e8Gknj+y28GrdeAJbJr47k/QSZqlStsqMwp3gkwUkpTrOuAhGeCYkq8ZK1/AEwHHovjksPgDK0zSgRnwSOUA2IiB0VQ/YCJ3KGZWWIXJPsC7bNa+ujNGSxnbAG1mDEwap/L9AcnBACiJyRvYBBbpjZbgANJyR1SAAlojrAAl0iYAAKo0vkxMAAL9GlXCTyAB/9k=" alt="color card sample">
         </div>
       </div>
     </div>
@@ -7751,8 +7684,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#5B5C5B"></div>
         <div class="meta">
           <div class="name">Newport Gray Poly <span class="chip">metallic</span></div>
@@ -7762,7 +7695,6 @@ img { max-width: 100%; }
             · ref. 30860
           </div>
           <div class="hex">#5B5C5B <span class="rgb">RGB 91,92,91</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAlAIADASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAECBv/EAB4QAQEBAAIDAQEBAAAAAAAAAAABESExAhJBgVFx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDl/LWd1b/qfqCpe+AUXasrJz/QatJjOnEEb+Gsfe1t4FW+RrGru0RdN2M0BU4nYTi34DVqL5REUSriZdUJ2v6Zf4YAGGCHBphgJt0XDAScXovazn4uUGeVydLnK/oN2cMWAirJxFyAonryvrABb4wnjNAQ9YZABMhkADGpOIAHrD036AP/2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -7871,8 +7803,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#38503A"></div>
         <div class="meta">
           <div class="name">Jefferson Green Poly <span class="chip">metallic</span></div>
@@ -7882,7 +7814,6 @@ img { max-width: 100%; }
             · ref. 41061
           </div>
           <div class="hex">#38503A <span class="rgb">RGB 56,80,58</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAlAIADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAlEAACAgICAgICAwEAAAAAAAAAAREhAjFBURJhcYEykQOh0SL/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQIE/8QAGBEBAQEBAQAAAAAAAAAAAAAAAAERMUH/2gAMAwEAAhEDEQA/APO8lGTn7YSj5fVHTPFNd3ZmHPwc7kZiW+ufQjuSw42i/Wwaz43fBIt/4dGq7M6fUWBPt/EjdS0ahGaT2EEqa62VbvRVi4n9FqIfLkKzE7loqT7kqbZFTpewg4mr6MtYvKHtWdMoVow4S4kFY8E4pfoLBU+fRun6XYW6QNds0uEYi5hwjpllUHOOnSIEL1EzJLkstN2oJpbiOwiypJtdzyXudMkf1ool8NBLsOmv8CiJtrsK1Dp8TaM15fAdzlOieSnewLi/ZZc/DIqd/MjaU32EJe2TJRSSb7Kt2/Zlu50A1tV/RUrSn7ky/wApllSUOVP2B2ankwufSADRgk8SJT/I8eugAlMcfLNYzTcBNvFsAtJxhtN61RpbeKmEAZ8EyXik504HFcqvQBqLhipW2Ty/4xfakAGNY2lPYy/DyYAMHiljLsrSSncgER//2Q==" alt="color card sample">
         </div>
       </div>
     </div>
@@ -7991,8 +7922,8 @@ img { max-width: 100%; }
         </article>
         
         <article class="row">
-          <div class="col hudson-col">
-      <div class="hudson">
+          <div class="col paint-col">
+      <div class="paint">
         <div class="swatch big" style="background:#1F2C22"></div>
         <div class="meta">
           <div class="name">Naples Green Poly <span class="chip">metallic</span></div>
@@ -8002,7 +7933,6 @@ img { max-width: 100%; }
             · ref. 41060
           </div>
           <div class="hex">#1F2C22 <span class="rgb">RGB 31,44,34</span></div>
-          <img class="src-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAAlAIADASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAECAwf/xAAmEAACAgEEAQQCAwAAAAAAAAAAAREhMQISQWFRA4Gh0RORccHw/8QAFwEBAQEBAAAAAAAAAAAAAAAAAAECA//EABcRAQEBAQAAAAAAAAAAAAAAAAARASH/2gAMAwEAAhEDEQA/APH/AFGksnFs6+p/qOPJzcSeyzjrJkvmyosv9dhv6JPQ/sBJcEYkC1mMFWppyTkX7JiDS1uvizf5XCk5S8FA3vzRlthPJLAj8jnBr2JFgdNa/mTlF5O3qcs4u3gipdEqcG21t0rbpW1u0rc5syVASvoRzZY7x0QSPgKFkrrHIvMFE7KuF5LxjyMAT6Cb89AsqwIVZXYuq7FoCtMJcmM+/ZvT2l+wO2vTRx25sABtnnkm28gBmm3su3vIA1TbIgAwLt5IlMyAUqGtsgFFem3ZmPkAsLxpaE4LtyAZSv/Z" alt="color card sample">
         </div>
       </div>
     </div>
@@ -8115,8 +8045,7 @@ img { max-width: 100%; }
 <section class="notes">
   <h3>Measurement notes</h3>
   <ul>
-    <li><strong>Factory colors</strong> are median-sampled from scanned mid-century color cards
-      (<a href="https://www.autocolorlibrary.com/" target="_blank" rel="noopener">autocolorlibrary.com</a>).
+    <li><strong>Factory colors</strong> are median-sampled from scanned mid-century color cards.
       The cards are 70+ years old; values are exact pixel reads from the scan, not original lab specs,
       and may have shifted with age. Color names printed on the cards are kept for reference only.
     </li>
@@ -8134,7 +8063,7 @@ img { max-width: 100%; }
   </ul>
 </section>
 
-<footer class="ditzler-footer">
+<footer class="card-footer">
   <div class="brand">JUKEBOX MOTORWORKS · PASTEL &amp; CHROME DIVISION</div>
   <div class="sub">A hand-mixed catalog for the Doppler · Printed in the garage · 2026</div>
 </footer>
