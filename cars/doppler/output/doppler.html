@@ -1,4 +1,6 @@
 <title>Doppler · 1951-1957 color card</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* Mid-century reproduction of a Ditzler color-chip card.
@@ -307,6 +309,20 @@ h2.year-head {
 }
 .filament.alt .shop-arrow:hover { text-decoration: underline; }
 .filament.empty { color: var(--muted); font-style: italic; padding: 8px 10px; }
+
+/* ===== Phones: the colour name gets the full line, the rest wraps below it ===== */
+@media (max-width: 600px) {
+  .paper { padding: 20px 14px; }
+  .hudson .swatch.big { width: 64px; height: 64px; }
+  .filament.primary { grid-template-columns: 40px minmax(0, 1fr); gap: 10px; }
+  .filament.primary .swatch.mini { width: 40px; height: 40px; }
+  .filament.alt { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 7px; }
+  .filament.alt .fname-inline {
+    flex: 1 1 calc(100% - 28px); white-space: normal; overflow: visible; text-overflow: clip;
+    font-size: 0.86rem; line-height: 1.25;
+  }
+  .filament.alt .hex { margin-left: 25px; }
+}
 /* ===== Notes block ===== */
 .notes {
   margin: 36px 0 10px; padding: 18px 20px;
