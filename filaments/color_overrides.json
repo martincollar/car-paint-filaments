@@ -1,0 +1,74 @@
+{
+  "prusament-pla-electric-green-1kg-nfc": {
+    "hex": "#BFEDCC",
+    "note": "Product render is heavily shaded (winding grooves, car shadows); measured #83C59D is too dark. Hex is the median of a crop of the lit filament on the prusa3d.com product photo."
+  },
+  "aurapol-pla-3d-filament-white-1-kg-1-75-mm": {
+    "hex": "#DADECF",
+    "note": "Neutral filament: filament_rgb() drops white pixels as studio background, so it measured the spool/stand instead. Hex = median of near-white non-background pixels, checked against the photo."
+  },
+  "aurapol-pet-g-filament-white-1-kg-1-75-mm": {
+    "hex": "#CED1CD",
+    "note": "Neutral filament: filament_rgb() drops white pixels as studio background, so it measured the spool/stand instead. Hex = median of near-white non-background pixels, checked against the photo."
+  },
+  "aurapol-pla-3d-filament-snowflake-1-kg-1-75-mm": {
+    "hex": "#D8D6D4",
+    "note": "Neutral filament: filament_rgb() drops white pixels as studio background, so it measured the spool/stand instead. Hex = median of near-white non-background pixels, checked against the photo."
+  },
+  "aurapol-pet-g-filament-bright-white-1-kg-1-75-mm": {
+    "hex": "#E3DCDA",
+    "note": "Neutral filament: filament_rgb() drops white pixels as studio background, so it measured the spool/stand instead. Hex = median of near-white non-background pixels, checked against the photo."
+  },
+  "p61": {
+    "hex": "#F3F2ED",
+    "note": "Neutral filament: filament_rgb() drops white pixels as studio background, so it measured the spool/stand instead. Hex = median of near-white non-background pixels, checked against the photo."
+  },
+  "p166": {
+    "hex": "#D7D7D7",
+    "note": "Neutral filament: filament_rgb() drops white pixels as studio background, so it measured the spool/stand instead. Hex = median of near-white non-background pixels, checked against the photo."
+  },
+  "pla-extrafill-natural-1kg": {
+    "hex": "#C6B686",
+    "note": "Natural (unpigmented) filament: background/shadow filters left mostly spool pixels. Hex = median of light non-background pixels, checked against the photo."
+  },
+  "pla-extrafill-traffic-white-1kg": {
+    "hex": "#D2D0CB",
+    "note": "Neutral filament: filament_rgb() drops white pixels as studio background, so it measured the spool/stand instead. Hex = median of near-white non-background pixels, checked against the photo."
+  },
+  "pla-extrafill-traffic-black-1kg": {
+    "hex": "#171718",
+    "note": "Neutral filament: filament_rgb() drops near-black pixels as shadow, so it measured the cardboard flange instead. Hex = median of near-black non-background pixels, checked against the photo."
+  },
+  "petg-ghost-white": {
+    "hex": "#E2E6EC",
+    "note": "Neutral filament: filament_rgb() drops white pixels as studio background, so it measured the spool/stand instead. Hex = median of near-white non-background pixels, checked against the photo."
+  },
+  "prusament-pla-pearl-white-blend": {
+    "hex": "#D7D8D2",
+    "note": "Neutral filament: filament_rgb() drops white pixels as studio background, so it measured the spool/stand instead. Hex = median of near-white non-background pixels, checked against the photo."
+  },
+  "prusament-petg-signal-white": {
+    "hex": "#D8D6DD",
+    "note": "Neutral filament: filament_rgb() drops white pixels as studio background, so it measured the spool/stand instead. Hex = median of near-white non-background pixels, checked against the photo."
+  },
+  "filament-lume-pla-cerna-1-75-mm-1-kg": {
+    "hex": "#2A2016",
+    "note": "Neutral filament: filament_rgb() drops near-black pixels as shadow, so it measured the cardboard flange instead. Hex = median of near-black non-background pixels, checked against the photo."
+  },
+  "filament-lume-petg-cerna-1-75-mm-1-kg": {
+    "hex": "#2A241E",
+    "note": "Neutral filament: filament_rgb() drops near-black pixels as shadow, so it measured the cardboard flange instead. Hex = median of near-black non-background pixels, checked against the photo."
+  },
+  "filament-lume-pla-bila-1-75-mm-1-kg": {
+    "hex": "#DCDCD6",
+    "note": "Neutral filament: filament_rgb() drops white pixels as studio background, so it measured the spool/stand instead. Hex = median of near-white non-background pixels, checked against the photo."
+  },
+  "filament-lume-petg-bila-1-75-mm-1-kg": {
+    "hex": "#D9DBDF",
+    "note": "Neutral filament: filament_rgb() drops white pixels as studio background, so it measured the spool/stand instead. Hex = median of near-white non-background pixels, checked against the photo."
+  },
+  "prusament-pla-vanilla-white": {
+    "hex": "#D5CBC9",
+    "note": "Neutral filament: measurement mixed the winding with the black spool flanges (#C1B5AD). Hex = median of a crop of the winding only."
+  }
+}

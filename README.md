@@ -1,0 +1,131 @@
+# car-paint-filaments
+
+Match factory car paint colors (scanned Ditzler-style color cards) to 3D-print filaments on sale in Czech e-shops. Outputs a self-contained retro-styled HTML catalog per car.
+
+## Current cars
+
+- **doppler** — Hudson & Nash-Hudson 1951-1957, 65 factory colors matched against ~170 PLA/PETG filaments from Smart3D, Prusa3D, 3DJake and Aurapol. Output: [`cars/doppler/output/doppler.html`](cars/doppler/output/doppler.html).
+
+## Quick start
+
+```bash
+# One-off setup
+python3.11 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+
+# Rebuild everything for an existing car (measurements → matches → HTML)
+scripts/rebuild.sh doppler
+
+# Rebuild only matches + HTML (after a filaments.json tweak or a styling change)
+scripts/rebuild_html_only.sh doppler
+
+# Re-fetch the whole filament catalog from every supported shop (slow, hits each site)
+scripts/fetch_all_shops.sh
+```
+
+## Folder layout
+
+```
+car-paint-filaments/
+├── .venv/                    # local Python env (requirements.txt)
+├── requirements.txt
+├── scripts/                  # thin shell runners
+│   ├── rebuild.sh <car>              # full pipeline
+│   ├── rebuild_html_only.sh <car>    # matches + HTML only
+│   └── fetch_all_shops.sh            # re-download every filament
+├── src/                      # all Python code
+│   ├── config.py                     # central paths; every script imports this
+│   ├── color_tools.py                # _load, median_rgb, filament_rgb, delta_e_2000
+│   ├── measure_car.py                # car colors from scanned cards → car_colors.json
+│   ├── measure_filaments.py          # one filaments.json from every filaments_raw*.json
+│   ├── compute_matches.py            # top-K PLA/PETG per car color → matches.json
+│   ├── prepare_thumbnails.py         # base64 swatches + product photos → thumbnails.json
+│   ├── build_html.py                 # final HTML page → cars/<car>/output/<car>.html
+│   ├── fetch_filaments.py            # Smart3D core
+│   ├── fetch_more_filaments.py       # Smart3D extras (blue + green categories)
+│   ├── fetch_neutral.py              # Prusament + Smart3D neutrals
+│   └── fetch_aurapol.py              # Aurapol direct catalog
+├── filaments/                # SHARED across all cars
+│   ├── sources/              # product photos (png/jpg/webp) downloaded from shop CDNs
+│   └── data/
+│       ├── filaments.json              # measured filaments (brand, material, color, rgb, hex, shop, url, stock; no prices)
+│       └── filaments_raw_*.json        # per-shop raw fetches
+└── cars/
+    └── <car_name>/           # per car
+        ├── car.json                     # display name, year span, tagline, source URL template
+        ├── card_layout.json             # list of cards + per-swatch pixel coords
+        ├── sources/                     # scanned color cards (jpg/png)
+        ├── data/
+        │   ├── car_colors.json          # measured car swatches
+        │   ├── matches.json             # top-K PLA/PETG per color
+        │   └── thumbnails.json          # inline base64 JPEGs for the HTML
+        └── output/
+            └── <car_name>.html          # final self-contained HTML page
+```
+
+**Design rule:** `filaments/` is shared across cars (one filament catalog serves every car). `cars/<name>/` holds everything specific to one paint source.
+
+Every script takes `--car <name>` and defaults to `doppler` (overridable with `CAR=foo python ...`).
+
+## Scripts, in order
+
+1. **`measure_car.py --car <name>`** — reads `cars/<name>/card_layout.json` (card images + per-swatch cx/cy coordinates) and writes `cars/<name>/data/car_colors.json`.
+2. **`fetch_*.py`** (one per shop) — download product pages and photos into `filaments/sources/` and write `filaments/data/filaments_raw_<shop>.json`.
+3. **`measure_filaments.py`** — scans every `filaments_raw*.json`, measures each image with `color_tools.filament_rgb()`, deduplicates by URL, writes the single `filaments/data/filaments.json`.
+4. **`compute_matches.py --car <name>`** — top-5 PLA + top-5 PETG per car color via ΔE2000.
+5. **`prepare_thumbnails.py --car <name>`** — base64 JPEGs for the HTML (car swatches cropped from the cards + product photos resized to 100px, white-composited over transparency).
+6. **`build_html.py --car <name>`** — final HTML. Reads `car.json` for title, tagline, subtitle etc., so the same code works for any car.
+
+## Adding a new car
+
+1. Create folders:
+   ```bash
+   mkdir -p cars/<new_car>/{sources,data,output}
+   ```
+2. Write `cars/<new_car>/car.json`:
+   ```json
+   {
+     "name": "<new_car>",
+     "display": "<Display Name>",
+     "script_tagline": "<retro script subtitle>",
+     "subtitle_source": "<short source description, used in page copy>",
+     "years": [1961, 1962, 1963],
+     "card_source_url": "https://example.com/{year}-cards",
+     "badge_label": "<DISPLAY>"
+   }
+   ```
+3. Download color cards into `cars/<new_car>/sources/`.
+4. Create `cars/<new_car>/card_layout.json` with the pixel coordinates for each swatch:
+   ```json
+   {
+     "box_width": 120, "box_height": 35,
+     "source_url_template": "https://example.com/{year}-cards",
+     "cards": [
+       {
+         "card_file": "1961-example-pg01.jpg",
+         "swatches": [
+           {"cx": 185, "cy":  87, "name": "Sea Mist Green", "year": 1961, "car_code": "G-10", "paint_ref": "12345", "poly": false},
+           ...
+         ]
+       },
+       ...
+     ]
+   }
+   ```
+5. Run `scripts/rebuild.sh <new_car>` → `cars/<new_car>/output/<new_car>.html`.
+
+The filament catalog is reused as-is; no need to re-fetch unless you want fresh stock status or new products.
+
+## Key implementation notes (bugs found the hard way)
+
+- **PNG transparency**: Many e-shop PNGs use palette mode with a `transparency` entry; `PIL.Image.convert("RGB")` on these returns the first palette color (often green or black), *not* the actually rendered pixel. `color_tools._load()` detects alpha / palette-transparency and composites over white first.
+- **Dominant-hue extraction**: For colored filaments, read the median of pixels within ±15° of the saturation²-weighted hue peak, excluding studio-white background, cardboard boxes (hue 15-45° at v < 0.65), yellow watermarks (hue 42-62° at s > 0.4) and gray pixels (s < 0.10, their hue is numerical noise and otherwise dominates).
+- **Neutral filaments** (beige, cream, gray, white) use plain median of non-background pixels instead of dominant hue — their saturation is too low for the hue approach.
+- **ΔE2000 vs vision**: ΔE weights lightness heavily, so a bright yellow may score closer to a beige than a muted peach. For HTML display, candidates with ΔE ≥ 12 trigger a "no close match" banner and alternatives below the primary are hidden unless they are within ~2 ΔE of it.
+- **Trademark-free titles**: Real brand names from the source cards (Ditzler, PPG, Hudson Hornet) are kept out of the published page. `car.json` holds a made-up display name instead, while raw code numbers from the cards are preserved only for reference.
+
+## Dependencies
+
+Runtime: Python 3.11, pillow, numpy, colour-science, reportlab. All in `requirements.txt`.
+
+Nothing else outside the virtualenv — HTML is self-contained (no external JS, images embedded as base64) and the only external resources it loads are Google Fonts for the retro type pair.
