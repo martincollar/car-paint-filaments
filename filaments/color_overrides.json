@@ -294,5 +294,17 @@
   "aurapol-pla-3d-filament-antique-pink-1-kg-1-75-mm": {
     "hex": "#ACA07E",
     "note": "Hex = median of a box sampled by hand on the review page."
+  },
+  "refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg": {
+    "hex": "#5C645A",
+    "note": "Photo is a dark grey-green spool; measured #AE9D85 (tan) came from the kraft box. Hex = mean of the medians of two crops of the winding (#656D64, #545D52)."
+  },
+  "refill-rosa3d-pla-starter-cokoladove-hneda-1-75-mm-1-kg": {
+    "hex": "#684D43",
+    "note": "Photo is dark chocolate brown; measured #B58B60 was the kraft box. Hex = median of a crop of the winding's right side."
+  },
+  "refill-rosa3d-pla-starter-perletove-zlata-1-75-mm-1-kg": {
+    "hex": "#98836D",
+    "note": "Muted grey-olive bronze winding; measured #B18861 was pulled toward the kraft box. Hex = median of two crops of the winding (#99846C, #96816E)."
   }
 }

@@ -51294,13 +51294,14 @@
     ],
     "neon": false,
     "rgb": [
-      181,
-      139,
-      96
+      104,
+      77,
+      67
     ],
-    "hex": "#B58B60",
+    "hex": "#684D43",
     "pixel_count": 355566,
-    "confidence": "measured_dominant_hue"
+    "confidence": "manual_override",
+    "measured_hex": "#B58B60"
   },
   {
     "slug": "refill-rosa3d-pla-starter-computers-8bit-retro-bezova-1-75-mm-1-kg",
@@ -51762,13 +51763,14 @@
     ],
     "neon": false,
     "rgb": [
-      177,
-      136,
-      97
+      152,
+      131,
+      109
     ],
-    "hex": "#B18861",
+    "hex": "#98836D",
     "pixel_count": 290300,
-    "confidence": "measured_dominant_hue"
+    "confidence": "manual_override",
+    "measured_hex": "#B18861"
   },
   {
     "slug": "refill-rosa3d-pla-starter-purpurova-lithophane-1-75-mm-1-kg",
@@ -52308,13 +52310,14 @@
     ],
     "neon": false,
     "rgb": [
-      174,
-      157,
-      133
+      92,
+      100,
+      90
     ],
-    "hex": "#AE9D85",
+    "hex": "#5C645A",
     "pixel_count": 132617,
-    "confidence": "measured_dominant_hue"
+    "confidence": "manual_override",
+    "measured_hex": "#AE9D85"
   },
   {
     "slug": "refill-rosa3d-pla-starter-zelena-juicy-1-75-mm-1-kg",

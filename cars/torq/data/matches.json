@@ -4024,30 +4024,30 @@
           "measured_hex": "#AA9D7B"
         },
         {
-          "delta_e": 3.91,
-          "slug": "refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg",
-          "brand": "ROSA3D",
+          "delta_e": 5.63,
+          "slug": "filament-fox-refill-pla-bezova-1-kg",
+          "brand": "3DFOX",
           "material": "PLA",
-          "color_name": "Starter ZELENÁ HUNTER",
-          "shop": "Smart3D",
-          "url": "https://www.smart3d.cz/p/refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg",
-          "image_url": "https://smart3d.s2.cdn-upgates.com/_cache/2/b/2b44e1c94fb37525f2c3634145a3bbc7-filament-3d-refill-pla-starter-hunter-green-175mm-1kg-600.jpg",
-          "local_image": "smart3d-refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg.jpg",
+          "color_name": "Béžová",
+          "shop": "3DFox",
+          "url": "https://www.3dfoxshop.cz/filament-fox-refill-pla-bezova-1-kg/",
+          "image_url": "https://cdn.myshoptet.com/usr/www.3dfoxshop.cz/user/shop/big/6271_bezova-pla--petg.png?ff=1&x=1024&y=768&q=85&ts=683b5e31&sg=161563f2",
+          "local_image": "3dfox-filament-fox-refill-pla-bezova-1-kg.png",
           "availability": "InStock",
           "stock": "Skladem",
-          "title": "ReFill ROSA3D / PLA Starter / ZELENÁ \"HUNTER\" / 1,75 mm / 1 kg",
+          "title": "Filament 3DFOX PLA REFILL béžová 1 kg 1,75 mm",
           "last_ok": "2026-10-25",
           "regions": [
             "eu"
           ],
           "neon": false,
           "rgb": [
-            174,
-            157,
-            133
+            188,
+            159,
+            120
           ],
-          "hex": "#AE9D85",
-          "pixel_count": 132617,
+          "hex": "#BC9F78",
+          "pixel_count": 121625,
           "confidence": "measured_dominant_hue"
         }
       ],
@@ -13907,33 +13907,6 @@
           "confidence": "measured_dominant_hue"
         },
         {
-          "delta_e": 2.77,
-          "slug": "refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg",
-          "brand": "ROSA3D",
-          "material": "PLA",
-          "color_name": "Starter ZELENÁ HUNTER",
-          "shop": "Smart3D",
-          "url": "https://www.smart3d.cz/p/refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg",
-          "image_url": "https://smart3d.s2.cdn-upgates.com/_cache/2/b/2b44e1c94fb37525f2c3634145a3bbc7-filament-3d-refill-pla-starter-hunter-green-175mm-1kg-600.jpg",
-          "local_image": "smart3d-refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg.jpg",
-          "availability": "InStock",
-          "stock": "Skladem",
-          "title": "ReFill ROSA3D / PLA Starter / ZELENÁ \"HUNTER\" / 1,75 mm / 1 kg",
-          "last_ok": "2026-10-25",
-          "regions": [
-            "eu"
-          ],
-          "neon": false,
-          "rgb": [
-            174,
-            157,
-            133
-          ],
-          "hex": "#AE9D85",
-          "pixel_count": 132617,
-          "confidence": "measured_dominant_hue"
-        },
-        {
           "delta_e": 4.41,
           "slug": "aurapol-pla-3d-filament-body-color-1-kg-1-75-mm",
           "brand": "Aurapol",
@@ -14014,6 +13987,34 @@
           "pixel_count": 180162,
           "confidence": "manual_override",
           "measured_hex": "#AA9D7B"
+        },
+        {
+          "delta_e": 4.56,
+          "slug": "bambu-lab-pla-iridium-gold-metallic",
+          "brand": "Bambu Lab",
+          "material": "PLA",
+          "color_name": "Iridium Gold Metallic",
+          "shop": "Bambu Lab",
+          "url": "https://eu.store.bambulab.com/products/pla-metal",
+          "image_url": "https://store.bblcdn.eu/s8/default/436b53d9dd0340b9b12d26a645aeacb0/21b4435c285f410babb7d9ea128772fb.media",
+          "local_image": "bambulab-bambu-lab-pla-iridium-gold-metallic.jpg",
+          "availability": null,
+          "stock": "?",
+          "title": "PLA Metal",
+          "last_ok": "2026-10-25",
+          "regions": [
+            "eu",
+            "int"
+          ],
+          "neon": false,
+          "rgb": [
+            179,
+            155,
+            132
+          ],
+          "hex": "#B39B84",
+          "pixel_count": 16384,
+          "confidence": "measured_dominant_hue"
         }
       ],
       "petg": [
@@ -25140,33 +25141,6 @@
       "confidence": "measured_from_card",
       "pla": [
         {
-          "delta_e": 1.61,
-          "slug": "refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg",
-          "brand": "ROSA3D",
-          "material": "PLA",
-          "color_name": "Starter ZELENÁ HUNTER",
-          "shop": "Smart3D",
-          "url": "https://www.smart3d.cz/p/refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg",
-          "image_url": "https://smart3d.s2.cdn-upgates.com/_cache/2/b/2b44e1c94fb37525f2c3634145a3bbc7-filament-3d-refill-pla-starter-hunter-green-175mm-1kg-600.jpg",
-          "local_image": "smart3d-refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg.jpg",
-          "availability": "InStock",
-          "stock": "Skladem",
-          "title": "ReFill ROSA3D / PLA Starter / ZELENÁ \"HUNTER\" / 1,75 mm / 1 kg",
-          "last_ok": "2026-10-25",
-          "regions": [
-            "eu"
-          ],
-          "neon": false,
-          "rgb": [
-            174,
-            157,
-            133
-          ],
-          "hex": "#AE9D85",
-          "pixel_count": 132617,
-          "confidence": "measured_dominant_hue"
-        },
-        {
           "delta_e": 3.01,
           "slug": "p274",
           "brand": "Filament PM",
@@ -25274,6 +25248,33 @@
           ],
           "hex": "#B39B84",
           "pixel_count": 16384,
+          "confidence": "measured_dominant_hue"
+        },
+        {
+          "delta_e": 5.1,
+          "slug": "filament-nebula-pla-bezova-1-kg",
+          "brand": "NEBULA",
+          "material": "PLA",
+          "color_name": "Béžová",
+          "shop": "3DFox",
+          "url": "https://www.3dfoxshop.cz/filament-nebula-pla-bezova-1-kg/",
+          "image_url": "https://cdn.myshoptet.com/usr/www.3dfoxshop.cz/user/shop/big/5378-1_filament-vaza-bezova.png?ff=1&x=1024&y=768&q=85&ts=6454f728&sg=161563f2",
+          "local_image": "3dfox-filament-nebula-pla-bezova-1-kg.png",
+          "availability": "InStock",
+          "stock": "Skladem",
+          "title": "Filament NEBULA PLA béžová 1 kg 1,75 mm",
+          "last_ok": "2026-10-25",
+          "regions": [
+            "eu"
+          ],
+          "neon": false,
+          "rgb": [
+            173,
+            151,
+            114
+          ],
+          "hex": "#AD9772",
+          "pixel_count": 51370,
           "confidence": "measured_dominant_hue"
         }
       ],
@@ -36860,33 +36861,6 @@
           "measured_hex": "#AA9D7B"
         },
         {
-          "delta_e": 3.8,
-          "slug": "refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg",
-          "brand": "ROSA3D",
-          "material": "PLA",
-          "color_name": "Starter ZELENÁ HUNTER",
-          "shop": "Smart3D",
-          "url": "https://www.smart3d.cz/p/refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg",
-          "image_url": "https://smart3d.s2.cdn-upgates.com/_cache/2/b/2b44e1c94fb37525f2c3634145a3bbc7-filament-3d-refill-pla-starter-hunter-green-175mm-1kg-600.jpg",
-          "local_image": "smart3d-refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg.jpg",
-          "availability": "InStock",
-          "stock": "Skladem",
-          "title": "ReFill ROSA3D / PLA Starter / ZELENÁ \"HUNTER\" / 1,75 mm / 1 kg",
-          "last_ok": "2026-10-25",
-          "regions": [
-            "eu"
-          ],
-          "neon": false,
-          "rgb": [
-            174,
-            157,
-            133
-          ],
-          "hex": "#AE9D85",
-          "pixel_count": 132617,
-          "confidence": "measured_dominant_hue"
-        },
-        {
           "delta_e": 4.14,
           "slug": "aurapol-pla-3d-filament-l-ego-desert-dune-1-kg-1-75-mm",
           "brand": "Aurapol",
@@ -36965,6 +36939,33 @@
           ],
           "hex": "#AB9B71",
           "pixel_count": 160606,
+          "confidence": "measured_dominant_hue"
+        },
+        {
+          "delta_e": 4.95,
+          "slug": "filament-nebula-pla-bezova-1-kg",
+          "brand": "NEBULA",
+          "material": "PLA",
+          "color_name": "Béžová",
+          "shop": "3DFox",
+          "url": "https://www.3dfoxshop.cz/filament-nebula-pla-bezova-1-kg/",
+          "image_url": "https://cdn.myshoptet.com/usr/www.3dfoxshop.cz/user/shop/big/5378-1_filament-vaza-bezova.png?ff=1&x=1024&y=768&q=85&ts=6454f728&sg=161563f2",
+          "local_image": "3dfox-filament-nebula-pla-bezova-1-kg.png",
+          "availability": "InStock",
+          "stock": "Skladem",
+          "title": "Filament NEBULA PLA béžová 1 kg 1,75 mm",
+          "last_ok": "2026-10-25",
+          "regions": [
+            "eu"
+          ],
+          "neon": false,
+          "rgb": [
+            173,
+            151,
+            114
+          ],
+          "hex": "#AD9772",
+          "pixel_count": 51370,
           "confidence": "measured_dominant_hue"
         }
       ],
@@ -47676,33 +47677,6 @@
           "measured_hex": "#AA9D7B"
         },
         {
-          "delta_e": 3.85,
-          "slug": "refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg",
-          "brand": "ROSA3D",
-          "material": "PLA",
-          "color_name": "Starter ZELENÁ HUNTER",
-          "shop": "Smart3D",
-          "url": "https://www.smart3d.cz/p/refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg",
-          "image_url": "https://smart3d.s2.cdn-upgates.com/_cache/2/b/2b44e1c94fb37525f2c3634145a3bbc7-filament-3d-refill-pla-starter-hunter-green-175mm-1kg-600.jpg",
-          "local_image": "smart3d-refill-rosa3d-pla-starter-zelena-hunter-1-75-mm-1-kg.jpg",
-          "availability": "InStock",
-          "stock": "Skladem",
-          "title": "ReFill ROSA3D / PLA Starter / ZELENÁ \"HUNTER\" / 1,75 mm / 1 kg",
-          "last_ok": "2026-10-25",
-          "regions": [
-            "eu"
-          ],
-          "neon": false,
-          "rgb": [
-            174,
-            157,
-            133
-          ],
-          "hex": "#AE9D85",
-          "pixel_count": 132617,
-          "confidence": "measured_dominant_hue"
-        },
-        {
           "delta_e": 4.23,
           "slug": "aurapol-pla-3d-filament-body-color-1-kg-1-75-mm",
           "brand": "Aurapol",
@@ -47781,6 +47755,33 @@
           ],
           "hex": "#ADA88F",
           "pixel_count": 252224,
+          "confidence": "measured_dominant_hue"
+        },
+        {
+          "delta_e": 4.88,
+          "slug": "filament-nebula-pla-bezova-1-kg",
+          "brand": "NEBULA",
+          "material": "PLA",
+          "color_name": "Béžová",
+          "shop": "3DFox",
+          "url": "https://www.3dfoxshop.cz/filament-nebula-pla-bezova-1-kg/",
+          "image_url": "https://cdn.myshoptet.com/usr/www.3dfoxshop.cz/user/shop/big/5378-1_filament-vaza-bezova.png?ff=1&x=1024&y=768&q=85&ts=6454f728&sg=161563f2",
+          "local_image": "3dfox-filament-nebula-pla-bezova-1-kg.png",
+          "availability": "InStock",
+          "stock": "Skladem",
+          "title": "Filament NEBULA PLA béžová 1 kg 1,75 mm",
+          "last_ok": "2026-10-25",
+          "regions": [
+            "eu"
+          ],
+          "neon": false,
+          "rgb": [
+            173,
+            151,
+            114
+          ],
+          "hex": "#AD9772",
+          "pixel_count": 51370,
           "confidence": "measured_dominant_hue"
         }
       ],

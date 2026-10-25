@@ -5654,6 +5654,34 @@
       "confidence": "measured_from_card",
       "pla": [
         {
+          "delta_e": 2.44,
+          "slug": "refill-rosa3d-pla-starter-cokoladove-hneda-1-75-mm-1-kg",
+          "brand": "ROSA3D",
+          "material": "PLA",
+          "color_name": "Starter ČOKOLÁDOVĚ HNĚDÁ",
+          "shop": "Smart3D",
+          "url": "https://www.smart3d.cz/p/refill-rosa3d-pla-starter-cokoladove-hneda-1-75-mm-1-kg",
+          "image_url": "https://smart3d.s2.cdn-upgates.com/_cache/8/4/840c991679d6477cc2d7cd6fa5cc2d7d-refill-pla-starter-chocolate-brown-1kg-box-rosa3d.jpg",
+          "local_image": "smart3d-refill-rosa3d-pla-starter-cokoladove-hneda-1-75-mm-1-kg.jpg",
+          "availability": "InStock",
+          "stock": "Skladem",
+          "title": "ReFill ROSA3D / PLA Starter / ČOKOLÁDOVĚ HNĚDÁ / 1,75 mm / 1 kg",
+          "last_ok": "2026-10-25",
+          "regions": [
+            "eu"
+          ],
+          "neon": false,
+          "rgb": [
+            104,
+            77,
+            67
+          ],
+          "hex": "#684D43",
+          "pixel_count": 355566,
+          "confidence": "manual_override",
+          "measured_hex": "#B58B60"
+        },
+        {
           "delta_e": 6.51,
           "slug": "filament-3dlabprint-poly-light-1-0-lw-pla-dark-1-75-mm-1-kg",
           "brand": "3DLabPrint",
@@ -5761,33 +5789,6 @@
           ],
           "hex": "#7D655C",
           "pixel_count": 58717,
-          "confidence": "measured_dominant_hue"
-        },
-        {
-          "delta_e": 7.14,
-          "slug": "filament-professional-lab-pla-hneda-1-75-mm-1-kg",
-          "brand": "Professional Lab",
-          "material": "PLA+",
-          "color_name": "Hnědá",
-          "shop": "Smart3D",
-          "url": "https://www.smart3d.cz/p/filament-professional-lab-pla-hneda-1-75-mm-1-kg",
-          "image_url": "https://smart3d.s2.cdn-upgates.com/_cache/c/3/c360916eb32051566b63cc3e9317e3e6-fg-p53-e-1.png",
-          "local_image": "smart3d-filament-professional-lab-pla-hneda-1-75-mm-1-kg.png",
-          "availability": "InStock",
-          "stock": "Skladem",
-          "title": "Filament PROFESSIONAL LAB / PLA+ / HNĚDÁ / 1,75 mm / 1 kg",
-          "last_ok": "2026-10-25",
-          "regions": [
-            "eu"
-          ],
-          "neon": false,
-          "rgb": [
-            117,
-            73,
-            51
-          ],
-          "hex": "#754933",
-          "pixel_count": 474602,
           "confidence": "measured_dominant_hue"
         }
       ],
@@ -26946,6 +26947,34 @@
           "confidence": "measured_dominant_hue"
         },
         {
+          "delta_e": 7.58,
+          "slug": "refill-rosa3d-pla-starter-cokoladove-hneda-1-75-mm-1-kg",
+          "brand": "ROSA3D",
+          "material": "PLA",
+          "color_name": "Starter ČOKOLÁDOVĚ HNĚDÁ",
+          "shop": "Smart3D",
+          "url": "https://www.smart3d.cz/p/refill-rosa3d-pla-starter-cokoladove-hneda-1-75-mm-1-kg",
+          "image_url": "https://smart3d.s2.cdn-upgates.com/_cache/8/4/840c991679d6477cc2d7cd6fa5cc2d7d-refill-pla-starter-chocolate-brown-1kg-box-rosa3d.jpg",
+          "local_image": "smart3d-refill-rosa3d-pla-starter-cokoladove-hneda-1-75-mm-1-kg.jpg",
+          "availability": "InStock",
+          "stock": "Skladem",
+          "title": "ReFill ROSA3D / PLA Starter / ČOKOLÁDOVĚ HNĚDÁ / 1,75 mm / 1 kg",
+          "last_ok": "2026-10-25",
+          "regions": [
+            "eu"
+          ],
+          "neon": false,
+          "rgb": [
+            104,
+            77,
+            67
+          ],
+          "hex": "#684D43",
+          "pixel_count": 355566,
+          "confidence": "manual_override",
+          "measured_hex": "#B58B60"
+        },
+        {
           "delta_e": 8.74,
           "slug": "bambu-lab-pla-cocoa-brown",
           "brand": "Bambu Lab",
@@ -26971,33 +27000,6 @@
           ],
           "hex": "#6F5034",
           "pixel_count": 83875,
-          "confidence": "measured_dominant_hue"
-        },
-        {
-          "delta_e": 9.05,
-          "slug": "p64",
-          "brand": "Filament PM",
-          "material": "PLA",
-          "color_name": "Zlatá",
-          "shop": "FilamentPM",
-          "url": "https://www.filament-pm.cz/pla-zlata-1-75-mm-1-kg/p64",
-          "image_url": "https://www.filament-pm.cz/data/temp/product-images/4/3936-pla-gold-1kg-1-75-1-product-og.jpg?v=2565513069",
-          "local_image": "filament_pm-p64.jpg",
-          "availability": "InStock",
-          "stock": "Skladem",
-          "title": "PLA - Zlatá",
-          "last_ok": "2026-10-25",
-          "regions": [
-            "eu"
-          ],
-          "neon": false,
-          "rgb": [
-            119,
-            93,
-            57
-          ],
-          "hex": "#775D39",
-          "pixel_count": 116864,
           "confidence": "measured_dominant_hue"
         }
       ],
