@@ -1,0 +1,29 @@
+{
+ "zones": [
+  "upper",
+  "lower"
+ ],
+ "years": {
+  "1988": {
+   "source": "Japan-domestic 60-series two-tones (Flexdream Landcruiser Chofu blog), ToyotaReference chart (25H, 27G); colours matched to 1987/88 card chips",
+   "note": "Upper/lower order follows the source and is unverified. All years 1987-89 in the blog; filed under 1988.",
+   "combinations": [
+    {
+     "code": "25H",
+     "upper": "Lt. Blue Poly",
+     "lower": "Gray Poly 155"
+    },
+    {
+     "code": "27G",
+     "upper": "Beige Poly 4G8",
+     "lower": "Warm Gray Poly"
+    },
+    {
+     "code": "23P",
+     "upper": "Gray Poly 168",
+     "lower": "Black Poly"
+    }
+   ]
+  }
+ }
+}

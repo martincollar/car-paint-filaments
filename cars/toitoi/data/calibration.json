@@ -1,0 +1,40 @@
+[
+  {
+    "car_code": "4E8",
+    "name": "Beige Poly",
+    "card_hex": "#665857",
+    "suggested": "#897667",
+    "delta_e": 13.5,
+    "note": "owner photos of 1985-87 cars in factory Beige Metallic 4E8 (ih8mud thread); lighting and paint history unverified",
+    "photos": [
+      {
+        "file": "4E8_a1.jpg",
+        "url": "https://forum.ih8mud.com/attachments/img_6829-2-webp.2325103/",
+        "n": 5967,
+        "median": "#5B4A3C",
+        "lit": "#908069"
+      },
+      {
+        "file": "4E8_a2.jpg",
+        "url": "https://forum.ih8mud.com/attachments/img_6870-webp.2325104/",
+        "n": 32446,
+        "median": "#B6997C",
+        "lit": "#DABFA1"
+      },
+      {
+        "file": "4E8_a4.jpg",
+        "url": "https://forum.ih8mud.com/attachments/img_6869-webp.2325106/",
+        "n": 6307,
+        "median": "#A5948B",
+        "lit": "#B6A59D"
+      },
+      {
+        "file": "4E8_m1.jpg",
+        "url": "https://forum.ih8mud.com/attachments/img_0759-webp.3654766/",
+        "n": 45703,
+        "median": "#6E6158",
+        "lit": "#746961"
+      }
+    ]
+  }
+]

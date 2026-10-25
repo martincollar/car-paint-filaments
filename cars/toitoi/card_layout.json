@@ -1,0 +1,272 @@
+{
+  "box_width": 40,
+  "box_height": 20,
+  "source_url_template": "https://www.autocolorlibrary.com/pages/{year}-toyota",
+  "cards": [
+    {
+      "card_file": "1987-Toyota-pg01.jpg",
+      "swatches": [
+        {
+          "cx": 228,
+          "cy": 300,
+          "name": "White",
+          "year": 1987,
+          "car_code": "033",
+          "paint_ref": "90157",
+          "poly": false,
+          "hex": "#F9F9F7",
+          "hex_note": "eyedropper"
+        },
+        {
+          "cx": 228,
+          "cy": 647,
+          "name": "Silver Poly",
+          "year": 1987,
+          "car_code": "147",
+          "paint_ref": "33657",
+          "poly": true,
+          "hex": "#BCBCBC",
+          "hex_note": "toyotareference chart (pixel-sampled from your screenshot)"
+        },
+        {
+          "cx": 530,
+          "cy": 235,
+          "name": "Beige Poly 4E8",
+          "year": 1987,
+          "car_code": "4E8",
+          "paint_ref": "25664",
+          "poly": true,
+          "hex": "#AB9891",
+          "hex_note": "toyotareference chart (pixel-sampled from your screenshot)"
+        },
+        {
+          "cx": 530,
+          "cy": 300,
+          "name": "Beige",
+          "year": 1987,
+          "car_code": "4E9",
+          "paint_ref": "25665",
+          "poly": false,
+          "hex": "#CBC7BB",
+          "hex_note": "toyotareference chart (pixel-sampled from your screenshot)"
+        },
+        {
+          "cx": 430,
+          "cy": 372,
+          "name": "Red",
+          "year": 1987,
+          "car_code": "3F4",
+          "paint_ref": "72745",
+          "poly": false,
+          "hex": "#890A09",
+          "hex_note": "toyotareference chart (pixel-sampled from your screenshot)"
+        },
+        {
+          "cx": 530,
+          "cy": 440,
+          "name": "Beige Poly 4G8",
+          "year": 1987,
+          "car_code": "4G8",
+          "paint_ref": "26096",
+          "poly": true
+        },
+        {
+          "cx": 330,
+          "cy": 235,
+          "name": "Gray Poly",
+          "year": 1987,
+          "car_code": "165",
+          "paint_ref": "34283",
+          "poly": true
+        },
+        {
+          "cx": 330,
+          "cy": 510,
+          "name": "Black Poly",
+          "year": 1987,
+          "car_code": "204",
+          "paint_ref": "9624",
+          "poly": true
+        }
+      ]
+    },
+    {
+      "card_file": "1987-Toyota-pg03.jpg",
+      "swatches": [
+        {
+          "cx": 332,
+          "cy": 91,
+          "name": "Blue",
+          "year": 1987,
+          "car_code": "8B2",
+          "paint_ref": "16131",
+          "poly": false
+        },
+        {
+          "cx": 332,
+          "cy": 158,
+          "name": "Dk. Blue Poly",
+          "year": 1987,
+          "car_code": "8B4",
+          "paint_ref": "15856",
+          "poly": true,
+          "hex": "#494E54",
+          "hex_note": "photo: ih8mud: bigfj62 | car h8mud: InTheFace is probably Lt. Blue Poly, move it"
+        },
+        {
+          "cx": 430,
+          "cy": 90,
+          "name": "Lt. Blue Poly",
+          "year": 1987,
+          "car_code": "8C7",
+          "paint_ref": "16078",
+          "poly": true,
+          "hex": "#94A7C9",
+          "hex_note": "photo: ih8mud: InTheFace"
+        }
+      ]
+    },
+    {
+      "card_file": "1985-Toyota-pg01.jpg",
+      "swatches": [
+        {
+          "cx": 540,
+          "cy": 368,
+          "name": "Strong Blue",
+          "year": 1985,
+          "car_code": "8B7",
+          "paint_ref": "16002",
+          "poly": false,
+          "hex": "#076EC2",
+          "hex_note": "toyotareference chart (pixel-sampled from your screenshot)"
+        }
+      ]
+    },
+    {
+      "card_file": "1976-toyota-pg02.jpg",
+      "swatches": [
+        {
+          "cx": 122,
+          "cy": 180,
+          "name": "Beige",
+          "year": 1976,
+          "car_code": "464",
+          "paint_ref": "24321",
+          "poly": false,
+          "hex": "#D3CCC1",
+          "hex_note": "toyotareference chart (pixel-sampled from your screenshot)"
+        },
+        {
+          "cx": 122,
+          "cy": 430,
+          "name": "Olive Green",
+          "year": 1976,
+          "car_code": "653",
+          "paint_ref": "45228",
+          "poly": false,
+          "hex": "#867735",
+          "hex_note": "photo: olive green FJ60 (photo from you; looks like a restoration)"
+        },
+        {
+          "cx": 122,
+          "cy": 500,
+          "name": "Medium Blue",
+          "year": 1976,
+          "car_code": "857",
+          "paint_ref": "14973",
+          "poly": false,
+          "hex": "#20599C",
+          "hex_note": "toyotareference chart (pixel-sampled from your screenshot)"
+        }
+      ]
+    },
+    {
+      "card_file": "1977-toyota-pg01.jpg",
+      "swatches": [
+        {
+          "cx": 445,
+          "cy": 172,
+          "name": "Copper Poly",
+          "year": 1977,
+          "car_code": "474",
+          "paint_ref": "24493",
+          "poly": true,
+          "hex": "#701D08",
+          "hex_note": "toyotareference chart (pixel-sampled from your screenshot)"
+        },
+        {
+          "cx": 445,
+          "cy": 310,
+          "name": "Blue Poly",
+          "year": 1977,
+          "car_code": "861",
+          "paint_ref": "15098",
+          "poly": true,
+          "hex": "#4B9CDB",
+          "hex_note": "toyotareference chart (pixel-sampled from your screenshot)"
+        }
+      ]
+    },
+    {
+      "card_file": "1988-Toyota-pg01.jpg",
+      "swatches": [
+        {
+          "cx": 315,
+          "cy": 395,
+          "name": "Warm Gray Poly",
+          "year": 1988,
+          "car_code": "153",
+          "paint_ref": "34502",
+          "poly": true,
+          "hex": "#5D5958",
+          "hex_note": "photo: ih8mud: legacymax"
+        },
+        {
+          "cx": 315,
+          "cy": 460,
+          "name": "Gray Poly 155",
+          "year": 1988,
+          "car_code": "155",
+          "paint_ref": "33893",
+          "poly": true,
+          "hex": "#55585C",
+          "hex_note": "toyotareference chart (pixel-sampled from your screenshot)"
+        },
+        {
+          "cx": 418,
+          "cy": 164,
+          "name": "Gray Poly 168",
+          "year": 1988,
+          "car_code": "168",
+          "paint_ref": "34416",
+          "poly": true
+        },
+        {
+          "cx": 215,
+          "cy": 690,
+          "name": "White 045",
+          "year": 1988,
+          "car_code": "045",
+          "paint_ref": "90547",
+          "poly": false
+        }
+      ]
+    },
+    {
+      "card_file": "1975-toyota-pg07.jpg",
+      "swatches": [
+        {
+          "cx": 355,
+          "cy": 400,
+          "name": "Freeborn Red",
+          "year": 1975,
+          "car_code": "309",
+          "paint_ref": "9215",
+          "poly": false,
+          "hex": "#F71102",
+          "hex_note": "toyotareference chart (pixel-sampled from your screenshot)"
+        }
+      ]
+    }
+  ]
+}

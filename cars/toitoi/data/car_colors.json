@@ -1,0 +1,474 @@
+[
+  {
+    "name": "White",
+    "year": 1987,
+    "car_code": "033",
+    "paint_ref": "90157",
+    "rgb": [
+      249,
+      249,
+      247
+    ],
+    "hex": "#F9F9F7",
+    "poly": false,
+    "source_url": "https://www.autocolorlibrary.com/pages/1987-toyota",
+    "source_file": "sources/1987-Toyota-pg01.jpg",
+    "source_pos": [
+      228,
+      300
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#CACCB7",
+    "note": "eyedropper"
+  },
+  {
+    "name": "Silver Poly",
+    "year": 1987,
+    "car_code": "147",
+    "paint_ref": "33657",
+    "rgb": [
+      188,
+      188,
+      188
+    ],
+    "hex": "#BCBCBC",
+    "poly": true,
+    "source_url": "https://www.autocolorlibrary.com/pages/1987-toyota",
+    "source_file": "sources/1987-Toyota-pg01.jpg",
+    "source_pos": [
+      228,
+      647
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#929BA4",
+    "note": "toyotareference chart (pixel-sampled from your screenshot)"
+  },
+  {
+    "name": "Beige Poly 4E8",
+    "year": 1987,
+    "car_code": "4E8",
+    "paint_ref": "25664",
+    "rgb": [
+      171,
+      152,
+      145
+    ],
+    "hex": "#AB9891",
+    "poly": true,
+    "source_url": "https://www.autocolorlibrary.com/pages/1987-toyota",
+    "source_file": "sources/1987-Toyota-pg01.jpg",
+    "source_pos": [
+      530,
+      235
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#665857",
+    "note": "toyotareference chart (pixel-sampled from your screenshot)"
+  },
+  {
+    "name": "Beige",
+    "year": 1987,
+    "car_code": "4E9",
+    "paint_ref": "25665",
+    "rgb": [
+      203,
+      199,
+      187
+    ],
+    "hex": "#CBC7BB",
+    "poly": false,
+    "source_url": "https://www.autocolorlibrary.com/pages/1987-toyota",
+    "source_file": "sources/1987-Toyota-pg01.jpg",
+    "source_pos": [
+      530,
+      300
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#9C8D6E",
+    "note": "toyotareference chart (pixel-sampled from your screenshot)"
+  },
+  {
+    "name": "Red",
+    "year": 1987,
+    "car_code": "3F4",
+    "paint_ref": "72745",
+    "rgb": [
+      137,
+      10,
+      9
+    ],
+    "hex": "#890A09",
+    "poly": false,
+    "source_url": "https://www.autocolorlibrary.com/pages/1987-toyota",
+    "source_file": "sources/1987-Toyota-pg01.jpg",
+    "source_pos": [
+      430,
+      372
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#971213",
+    "note": "toyotareference chart (pixel-sampled from your screenshot)"
+  },
+  {
+    "name": "Beige Poly 4G8",
+    "year": 1987,
+    "car_code": "4G8",
+    "paint_ref": "26096",
+    "rgb": [
+      147,
+      147,
+      139
+    ],
+    "hex": "#93938B",
+    "poly": true,
+    "source_url": "https://www.autocolorlibrary.com/pages/1987-toyota",
+    "source_file": "sources/1987-Toyota-pg01.jpg",
+    "source_pos": [
+      530,
+      440
+    ],
+    "confidence": "measured_from_card"
+  },
+  {
+    "name": "Gray Poly",
+    "year": 1987,
+    "car_code": "165",
+    "paint_ref": "34283",
+    "rgb": [
+      87,
+      94,
+      94
+    ],
+    "hex": "#575E5E",
+    "poly": true,
+    "source_url": "https://www.autocolorlibrary.com/pages/1987-toyota",
+    "source_file": "sources/1987-Toyota-pg01.jpg",
+    "source_pos": [
+      330,
+      235
+    ],
+    "confidence": "measured_from_card"
+  },
+  {
+    "name": "Black Poly",
+    "year": 1987,
+    "car_code": "204",
+    "paint_ref": "9624",
+    "rgb": [
+      6,
+      6,
+      6
+    ],
+    "hex": "#060606",
+    "poly": true,
+    "source_url": "https://www.autocolorlibrary.com/pages/1987-toyota",
+    "source_file": "sources/1987-Toyota-pg01.jpg",
+    "source_pos": [
+      330,
+      510
+    ],
+    "confidence": "measured_from_card"
+  },
+  {
+    "name": "Blue",
+    "year": 1987,
+    "car_code": "8B2",
+    "paint_ref": "16131",
+    "rgb": [
+      15,
+      29,
+      68
+    ],
+    "hex": "#0F1D44",
+    "poly": false,
+    "source_url": "https://www.autocolorlibrary.com/pages/1987-toyota",
+    "source_file": "sources/1987-Toyota-pg03.jpg",
+    "source_pos": [
+      332,
+      91
+    ],
+    "confidence": "measured_from_card"
+  },
+  {
+    "name": "Dk. Blue Poly",
+    "year": 1987,
+    "car_code": "8B4",
+    "paint_ref": "15856",
+    "rgb": [
+      73,
+      78,
+      84
+    ],
+    "hex": "#494E54",
+    "poly": true,
+    "source_url": "https://www.autocolorlibrary.com/pages/1987-toyota",
+    "source_file": "sources/1987-Toyota-pg03.jpg",
+    "source_pos": [
+      332,
+      158
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#2B323E",
+    "note": "photo: ih8mud: bigfj62 | car h8mud: InTheFace is probably Lt. Blue Poly, move it"
+  },
+  {
+    "name": "Lt. Blue Poly",
+    "year": 1987,
+    "car_code": "8C7",
+    "paint_ref": "16078",
+    "rgb": [
+      148,
+      167,
+      201
+    ],
+    "hex": "#94A7C9",
+    "poly": true,
+    "source_url": "https://www.autocolorlibrary.com/pages/1987-toyota",
+    "source_file": "sources/1987-Toyota-pg03.jpg",
+    "source_pos": [
+      430,
+      90
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#6D8091",
+    "note": "photo: ih8mud: InTheFace"
+  },
+  {
+    "name": "Strong Blue",
+    "year": 1985,
+    "car_code": "8B7",
+    "paint_ref": "16002",
+    "rgb": [
+      7,
+      110,
+      194
+    ],
+    "hex": "#076EC2",
+    "poly": false,
+    "source_url": "https://www.autocolorlibrary.com/pages/1985-toyota",
+    "source_file": "sources/1985-Toyota-pg01.jpg",
+    "source_pos": [
+      540,
+      368
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#182859",
+    "note": "toyotareference chart (pixel-sampled from your screenshot)"
+  },
+  {
+    "name": "Beige",
+    "year": 1976,
+    "car_code": "464",
+    "paint_ref": "24321",
+    "rgb": [
+      211,
+      204,
+      193
+    ],
+    "hex": "#D3CCC1",
+    "poly": false,
+    "source_url": "https://www.autocolorlibrary.com/pages/1976-toyota",
+    "source_file": "sources/1976-toyota-pg02.jpg",
+    "source_pos": [
+      122,
+      180
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#A0906C",
+    "note": "toyotareference chart (pixel-sampled from your screenshot)"
+  },
+  {
+    "name": "Olive Green",
+    "year": 1976,
+    "car_code": "653",
+    "paint_ref": "45228",
+    "rgb": [
+      134,
+      119,
+      53
+    ],
+    "hex": "#867735",
+    "poly": false,
+    "source_url": "https://www.autocolorlibrary.com/pages/1976-toyota",
+    "source_file": "sources/1976-toyota-pg02.jpg",
+    "source_pos": [
+      122,
+      430
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#4D290B",
+    "note": "photo: olive green FJ60 (photo from you; looks like a restoration)"
+  },
+  {
+    "name": "Medium Blue",
+    "year": 1976,
+    "car_code": "857",
+    "paint_ref": "14973",
+    "rgb": [
+      32,
+      89,
+      156
+    ],
+    "hex": "#20599C",
+    "poly": false,
+    "source_url": "https://www.autocolorlibrary.com/pages/1976-toyota",
+    "source_file": "sources/1976-toyota-pg02.jpg",
+    "source_pos": [
+      122,
+      500
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#001556",
+    "note": "toyotareference chart (pixel-sampled from your screenshot)"
+  },
+  {
+    "name": "Copper Poly",
+    "year": 1977,
+    "car_code": "474",
+    "paint_ref": "24493",
+    "rgb": [
+      112,
+      29,
+      8
+    ],
+    "hex": "#701D08",
+    "poly": true,
+    "source_url": "https://www.autocolorlibrary.com/pages/1977-toyota",
+    "source_file": "sources/1977-toyota-pg01.jpg",
+    "source_pos": [
+      445,
+      172
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#240100",
+    "note": "toyotareference chart (pixel-sampled from your screenshot)"
+  },
+  {
+    "name": "Blue Poly",
+    "year": 1977,
+    "car_code": "861",
+    "paint_ref": "15098",
+    "rgb": [
+      75,
+      156,
+      219
+    ],
+    "hex": "#4B9CDB",
+    "poly": true,
+    "source_url": "https://www.autocolorlibrary.com/pages/1977-toyota",
+    "source_file": "sources/1977-toyota-pg01.jpg",
+    "source_pos": [
+      445,
+      310
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#154C6D",
+    "note": "toyotareference chart (pixel-sampled from your screenshot)"
+  },
+  {
+    "name": "Warm Gray Poly",
+    "year": 1988,
+    "car_code": "153",
+    "paint_ref": "34502",
+    "rgb": [
+      93,
+      89,
+      88
+    ],
+    "hex": "#5D5958",
+    "poly": true,
+    "source_url": "https://www.autocolorlibrary.com/pages/1988-toyota",
+    "source_file": "sources/1988-Toyota-pg01.jpg",
+    "source_pos": [
+      315,
+      395
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#3D3E43",
+    "note": "photo: ih8mud: legacymax"
+  },
+  {
+    "name": "Gray Poly 155",
+    "year": 1988,
+    "car_code": "155",
+    "paint_ref": "33893",
+    "rgb": [
+      85,
+      88,
+      92
+    ],
+    "hex": "#55585C",
+    "poly": true,
+    "source_url": "https://www.autocolorlibrary.com/pages/1988-toyota",
+    "source_file": "sources/1988-Toyota-pg01.jpg",
+    "source_pos": [
+      315,
+      460
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#293038",
+    "note": "toyotareference chart (pixel-sampled from your screenshot)"
+  },
+  {
+    "name": "Gray Poly 168",
+    "year": 1988,
+    "car_code": "168",
+    "paint_ref": "34416",
+    "rgb": [
+      73,
+      78,
+      84
+    ],
+    "hex": "#494E54",
+    "poly": true,
+    "source_url": "https://www.autocolorlibrary.com/pages/1988-toyota",
+    "source_file": "sources/1988-Toyota-pg01.jpg",
+    "source_pos": [
+      418,
+      164
+    ],
+    "confidence": "measured_from_card"
+  },
+  {
+    "name": "White 045",
+    "year": 1988,
+    "car_code": "045",
+    "paint_ref": "90547",
+    "rgb": [
+      216,
+      220,
+      197
+    ],
+    "hex": "#D8DCC5",
+    "poly": false,
+    "source_url": "https://www.autocolorlibrary.com/pages/1988-toyota",
+    "source_file": "sources/1988-Toyota-pg01.jpg",
+    "source_pos": [
+      215,
+      690
+    ],
+    "confidence": "measured_from_card"
+  },
+  {
+    "name": "Freeborn Red",
+    "year": 1975,
+    "car_code": "309",
+    "paint_ref": "9215",
+    "rgb": [
+      247,
+      17,
+      2
+    ],
+    "hex": "#F71102",
+    "poly": false,
+    "source_url": "https://www.autocolorlibrary.com/pages/1975-toyota",
+    "source_file": "sources/1975-toyota-pg07.jpg",
+    "source_pos": [
+      355,
+      400
+    ],
+    "confidence": "manual_override",
+    "measured_hex": "#831F1D",
+    "note": "toyotareference chart (pixel-sampled from your screenshot)"
+  }
+]
