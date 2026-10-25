@@ -3,9 +3,22 @@
   "display": "ToiToi",
   "script_tagline": "ToiToi",
   "subtitle_source": "Ditzler-style factory color cards (1982-1987)",
-  "years": [1987, 1986, 1985, 1984, 1983, 1982],
-  "pages_per_year": {"1987": 3, "1986": 3, "1985": 2, "1984": 2, "1983": 1, "1982": 2},
+  "years": [
+    1987,
+    1986,
+    1985,
+    1984,
+    1983,
+    1982
+  ],
+  "pages_per_year": {
+    "1987": 3,
+    "1986": 3,
+    "1985": 2,
+    "1984": 2,
+    "1983": 1,
+    "1982": 2
+  },
   "card_source_url": "https://www.autocolorlibrary.com/pages/{year}-toyota",
-  "card_image_url_pattern": "https://cdn.shopify.com/s/files/1/0271/7931/9375/files/{year}-Toyota-pg{page:02d}.jpg",
-  "theme": "doppler"
+  "card_image_url_pattern": "https://cdn.shopify.com/s/files/1/0271/7931/9375/files/{year}-Toyota-pg{page:02d}.jpg"
 }
