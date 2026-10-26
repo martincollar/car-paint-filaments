@@ -4678,6 +4678,33 @@
     "confidence": "measured_dominant_hue"
   },
   {
+    "slug": "asa-teal",
+    "brand": "Polymaker",
+    "material": "ASA",
+    "color_name": "Teal",
+    "shop": "3DJake",
+    "url": "https://www.3djake.cz/polymaker/asa-teal",
+    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/28200_9a5c597c.128x128.png",
+    "local_image": "polymaker-asa-teal.jpg",
+    "availability": "PreOrder",
+    "stock": "Na objednávku",
+    "title": "Polymaker ASA Teal, 1,75 mm / 1000 g",
+    "last_ok": "2026-10-26",
+    "regions": [
+      "eu"
+    ],
+    "neon": false,
+    "finish": [],
+    "rgb": [
+      35,
+      182,
+      194
+    ],
+    "hex": "#23B6C2",
+    "pixel_count": 3655,
+    "confidence": "measured_dominant_hue"
+  },
+  {
     "slug": "asa-vertigo",
     "brand": "Fiberlogy",
     "material": "ASA",
@@ -6826,6 +6853,91 @@
     ],
     "hex": "#F3C63A",
     "pixel_count": 9878,
+    "confidence": "measured_dominant_hue"
+  },
+  {
+    "slug": "mf-petg-turquoise",
+    "brand": "Extrudr",
+    "material": "PETG",
+    "color_name": "Turquoise",
+    "shop": "3DJake",
+    "url": "https://www.3djake.cz/extrudr/mf-petg-turquoise",
+    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/7037_e2a00aee.128x128.jpg",
+    "local_image": "extrudr-petg-turquoise.jpg",
+    "availability": "InStock",
+    "stock": "Skladem",
+    "title": "Extrudr PETG Turquoise, 1,75 mm / 1100 g",
+    "last_ok": "2026-10-26",
+    "regions": [
+      "eu"
+    ],
+    "neon": false,
+    "finish": [],
+    "rgb": [
+      88,
+      136,
+      147
+    ],
+    "hex": "#588893",
+    "pixel_count": 10096,
+    "confidence": "measured_dominant_hue"
+  },
+  {
+    "slug": "pla-matte-teal-green",
+    "brand": "Elegoo",
+    "material": "PLA",
+    "color_name": "Matte Teal Green",
+    "shop": "3DJake",
+    "url": "https://www.3djake.cz/elegoo/pla-matte-teal-green",
+    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/46742_3ca26bc4.128x128.webp",
+    "local_image": "elegoo-pla-matte-teal-green.jpg",
+    "availability": "InStock",
+    "stock": "Skladem",
+    "title": "Elegoo PLA Matte Teal Green, 1,75 mm / 1000 g",
+    "last_ok": "2026-10-26",
+    "regions": [
+      "eu"
+    ],
+    "neon": false,
+    "finish": [
+      "matt"
+    ],
+    "rgb": [
+      115,
+      209,
+      199
+    ],
+    "hex": "#73D1C7",
+    "pixel_count": 11143,
+    "confidence": "measured_dominant_hue"
+  },
+  {
+    "slug": "pla-nx2-matt-turquoise",
+    "brand": "Extrudr",
+    "material": "PLA",
+    "color_name": "NX2 Matt Turquoise",
+    "shop": "3DJake",
+    "url": "https://www.3djake.cz/extrudr/pla-nx2-matt-turquoise",
+    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/6993_b5052cac.128x128.jpg",
+    "local_image": "extrudr-pla-nx2-matt-turquoise.jpg",
+    "availability": "InStock",
+    "stock": "Skladem",
+    "title": "Extrudr PLA NX2 Matt Turquoise, 1,75 mm / 1000 g",
+    "last_ok": "2026-10-26",
+    "regions": [
+      "eu"
+    ],
+    "neon": false,
+    "finish": [
+      "matt"
+    ],
+    "rgb": [
+      130,
+      186,
+      191
+    ],
+    "hex": "#82BABF",
+    "pixel_count": 9942,
     "confidence": "measured_dominant_hue"
   },
   {

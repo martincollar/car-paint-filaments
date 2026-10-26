@@ -17,9 +17,14 @@
   "3djake": {
     "status": "ok",
     "date": "2026-10-26",
-    "candidates": 105,
-    "records": 93,
-    "new": [],
+    "candidates": 109,
+    "records": 97,
+    "new": [
+      "https://www.3djake.cz/elegoo/pla-matte-teal-green",
+      "https://www.3djake.cz/extrudr/mf-petg-turquoise",
+      "https://www.3djake.cz/extrudr/pla-nx2-matt-turquoise",
+      "https://www.3djake.cz/polymaker/asa-teal"
+    ],
     "gone": [],
     "not_found": [],
     "stale": [],

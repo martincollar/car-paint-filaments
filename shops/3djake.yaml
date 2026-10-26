@@ -36,3 +36,24 @@ pins:
   material: PLA
   color_name: Pastel Mint
   local_image: fiberlogy-easy-pla-pastel-mint.jpg
+# Teal / turquoise lookalikes of Devil Design PLA Ocean Blue, outside the Fiberlogy include (pinned, not discovered).
+- url: https://www.3djake.cz/extrudr/pla-nx2-matt-turquoise
+  brand: Extrudr
+  material: PLA
+  color_name: NX2 Matt Turquoise
+  local_image: extrudr-pla-nx2-matt-turquoise.jpg
+- url: https://www.3djake.cz/extrudr/mf-petg-turquoise
+  brand: Extrudr
+  material: PETG
+  color_name: Turquoise
+  local_image: extrudr-petg-turquoise.jpg
+- url: https://www.3djake.cz/elegoo/pla-matte-teal-green
+  brand: Elegoo
+  material: PLA
+  color_name: Matte Teal Green
+  local_image: elegoo-pla-matte-teal-green.jpg
+- url: https://www.3djake.cz/polymaker/asa-teal
+  brand: Polymaker
+  material: ASA
+  color_name: Teal
+  local_image: polymaker-asa-teal.jpg

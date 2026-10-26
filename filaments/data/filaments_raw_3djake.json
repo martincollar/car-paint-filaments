@@ -196,6 +196,20 @@
     "last_ok": "2026-10-26"
   },
   {
+    "slug": "asa-teal",
+    "brand": "Polymaker",
+    "material": "ASA",
+    "color_name": "Teal",
+    "shop": "3DJake",
+    "url": "https://www.3djake.cz/polymaker/asa-teal",
+    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/28200_9a5c597c.128x128.png",
+    "local_image": "polymaker-asa-teal.jpg",
+    "availability": "PreOrder",
+    "stock": "Na objednávku",
+    "title": "Polymaker ASA Teal, 1,75 mm / 1000 g",
+    "last_ok": "2026-10-26"
+  },
+  {
     "slug": "asa-vertigo",
     "brand": "Fiberlogy",
     "material": "ASA",
@@ -1299,6 +1313,48 @@
     "availability": "InStock",
     "stock": "Skladem",
     "title": "Fiberlogy Easy PLA Yellow, 1,75 mm / 1000 g",
+    "last_ok": "2026-10-26"
+  },
+  {
+    "slug": "mf-petg-turquoise",
+    "brand": "Extrudr",
+    "material": "PETG",
+    "color_name": "Turquoise",
+    "shop": "3DJake",
+    "url": "https://www.3djake.cz/extrudr/mf-petg-turquoise",
+    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/7037_e2a00aee.128x128.jpg",
+    "local_image": "extrudr-petg-turquoise.jpg",
+    "availability": "InStock",
+    "stock": "Skladem",
+    "title": "Extrudr PETG Turquoise, 1,75 mm / 1100 g",
+    "last_ok": "2026-10-26"
+  },
+  {
+    "slug": "pla-matte-teal-green",
+    "brand": "Elegoo",
+    "material": "PLA",
+    "color_name": "Matte Teal Green",
+    "shop": "3DJake",
+    "url": "https://www.3djake.cz/elegoo/pla-matte-teal-green",
+    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/46742_3ca26bc4.128x128.webp",
+    "local_image": "elegoo-pla-matte-teal-green.jpg",
+    "availability": "InStock",
+    "stock": "Skladem",
+    "title": "Elegoo PLA Matte Teal Green, 1,75 mm / 1000 g",
+    "last_ok": "2026-10-26"
+  },
+  {
+    "slug": "pla-nx2-matt-turquoise",
+    "brand": "Extrudr",
+    "material": "PLA",
+    "color_name": "NX2 Matt Turquoise",
+    "shop": "3DJake",
+    "url": "https://www.3djake.cz/extrudr/pla-nx2-matt-turquoise",
+    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/6993_b5052cac.128x128.jpg",
+    "local_image": "extrudr-pla-nx2-matt-turquoise.jpg",
+    "availability": "InStock",
+    "stock": "Skladem",
+    "title": "Extrudr PLA NX2 Matt Turquoise, 1,75 mm / 1000 g",
     "last_ok": "2026-10-26"
   }
 ]
