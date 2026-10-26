@@ -14461,18 +14461,18 @@
           "confidence": "measured_dominant_hue"
         },
         {
-          "delta_e": 8.16,
-          "slug": "refill-spectrum-pla-pastello-lemon-cream-1-75-mm-1-kg",
-          "brand": "Spectrum + The Filament",
+          "delta_e": 7.46,
+          "slug": "aurapol-pla-3d-filament-skeleton-white-1-kg-1-75-mm",
+          "brand": "AURAPOL",
           "material": "PLA",
-          "color_name": "Pastello LEMON CREAM",
-          "shop": "Smart3D",
-          "url": "https://www.smart3d.cz/p/refill-spectrum-pla-pastello-lemon-cream-1-75-mm-1-kg",
-          "image_url": "https://smart3d.s2.cdn-upgates.com/_cache/6/d/6df1725d6cbd3931e76ffc013b56728a-0-refill-pla-pastello-lemon-cream.jpg",
-          "local_image": "smart3d-refill-spectrum-pla-pastello-lemon-cream-1-75-mm-1-kg.jpg",
+          "color_name": "3D Skeleton White",
+          "shop": "Aurapol",
+          "url": "https://www.aurapol.com/cz/p/aurapol-pla-3d-filament-skeleton-white-1-kg-1-75-mm",
+          "image_url": "https://aurapol.s16.cdn-upgates.com/_cache/3/0/30ec319a847069ead63c07f5566dd2eb-skeleton.png",
+          "local_image": "aurapol-aurapol-pla-3d-filament-skeleton-white-1-kg-1-75-mm.png",
           "availability": "InStock",
           "stock": "Skladem",
-          "title": "ReFill SPECTRUM / PLA Pastello / LEMON CREAM / 1,75 mm / 1 kg",
+          "title": "AURAPOL PLA 3D Filament Skeleton White 1 kg 1,75 mm",
           "last_ok": "2026-10-26",
           "regions": [
             "eu"
@@ -14480,13 +14480,15 @@
           "neon": false,
           "finish": [],
           "rgb": [
-            245,
-            225,
-            150
+            244,
+            234,
+            217
           ],
-          "hex": "#F5E196",
-          "pixel_count": 297253,
-          "confidence": "measured_dominant_hue"
+          "hex": "#F4EAD9",
+          "pixel_count": 35476,
+          "confidence": "manual_override",
+          "measured_hex": "#C6CBCC",
+          "previous_hex": "#B0AE99"
         }
       ],
       "petg": [
@@ -19777,6 +19779,36 @@
           "confidence": "measured_dominant_hue"
         },
         {
+          "delta_e": 5.55,
+          "slug": "aurapol-pla-3d-filament-skeleton-white-1-kg-1-75-mm",
+          "brand": "AURAPOL",
+          "material": "PLA",
+          "color_name": "3D Skeleton White",
+          "shop": "Aurapol",
+          "url": "https://www.aurapol.com/cz/p/aurapol-pla-3d-filament-skeleton-white-1-kg-1-75-mm",
+          "image_url": "https://aurapol.s16.cdn-upgates.com/_cache/3/0/30ec319a847069ead63c07f5566dd2eb-skeleton.png",
+          "local_image": "aurapol-aurapol-pla-3d-filament-skeleton-white-1-kg-1-75-mm.png",
+          "availability": "InStock",
+          "stock": "Skladem",
+          "title": "AURAPOL PLA 3D Filament Skeleton White 1 kg 1,75 mm",
+          "last_ok": "2026-10-26",
+          "regions": [
+            "eu"
+          ],
+          "neon": false,
+          "finish": [],
+          "rgb": [
+            244,
+            234,
+            217
+          ],
+          "hex": "#F4EAD9",
+          "pixel_count": 35476,
+          "confidence": "manual_override",
+          "measured_hex": "#C6CBCC",
+          "previous_hex": "#B0AE99"
+        },
+        {
           "delta_e": 6.01,
           "slug": "3dpower-basic-pla-bezova-beige-1kg",
           "brand": "3DPower",
@@ -19830,34 +19862,6 @@
           ],
           "hex": "#D9CCB6",
           "pixel_count": 145122,
-          "confidence": "measured_dominant_hue"
-        },
-        {
-          "delta_e": 8.05,
-          "slug": "refill-azurefilm-pla-bila-foggy-1-75-mm-1-kg",
-          "brand": "AzureFilm",
-          "material": "PLA",
-          "color_name": "Bílá Foggy",
-          "shop": "Smart3D",
-          "url": "https://www.smart3d.cz/p/refill-azurefilm-pla-bila-foggy-1-75-mm-1-kg",
-          "image_url": "https://smart3d.s2.cdn-upgates.com/_cache/d/b/db0a5fd83124131326647a82747ad3bf-3d-printing-high-quality-filament-refill-pla-foggy-white.webp",
-          "local_image": "smart3d-refill-azurefilm-pla-bila-foggy-1-75-mm-1-kg.webp",
-          "availability": "InStock",
-          "stock": "Skladem",
-          "title": "ReFill AzureFilm / PLA / BÍLÁ \"FOGGY\" / 1,75 mm / 1 kg.",
-          "last_ok": "2026-10-26",
-          "regions": [
-            "eu"
-          ],
-          "neon": false,
-          "finish": [],
-          "rgb": [
-            231,
-            229,
-            217
-          ],
-          "hex": "#E7E5D9",
-          "pixel_count": 168090,
           "confidence": "measured_dominant_hue"
         }
       ],

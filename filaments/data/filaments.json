@@ -10249,14 +10249,15 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      176,
-      174,
-      153
+      244,
+      234,
+      217
     ],
-    "hex": "#B0AE99",
+    "hex": "#F4EAD9",
     "pixel_count": 35476,
     "confidence": "manual_override",
-    "measured_hex": "#C6CBCC"
+    "measured_hex": "#C6CBCC",
+    "previous_hex": "#B0AE99"
   },
   {
     "slug": "aurapol-pla-3d-filament-snowflake-1-kg-1-75-mm",

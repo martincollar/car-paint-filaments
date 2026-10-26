@@ -280,8 +280,8 @@
     "note": "Hex = median of a box sampled by hand on the review page."
   },
   "aurapol-pla-3d-filament-skeleton-white-1-kg-1-75-mm": {
-    "hex": "#B0AE99",
-    "note": "Hex = median of a box sampled by hand on the review page."
+    "hex": "#F4EAD9",
+    "note": "Hex = median of the lit half of a user photo of the real spool (all pixels: #ECE1CF); the earlier review-page box (#B0AE99) was far too dark."
   },
   "aurapol-pla-3d-filament-aqua-relic-1-kg-1-75-mm": {
     "hex": "#76C2BB",
