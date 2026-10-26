@@ -17,21 +17,47 @@
   "3djake": {
     "status": "ok",
     "date": "2026-10-26",
-    "candidates": 109,
-    "records": 97,
-    "new": [
-      "https://www.3djake.cz/elegoo/pla-matte-teal-green",
-      "https://www.3djake.cz/extrudr/mf-petg-turquoise",
-      "https://www.3djake.cz/extrudr/pla-nx2-matt-turquoise",
-      "https://www.3djake.cz/polymaker/asa-teal"
+    "candidates": 2048,
+    "records": 1676,
+    "new": [],
+    "gone": [
+      "https://www.3djake.cz/esun/pla-matte-dual-black-white",
+      "https://www.3djake.cz/esun/pla-matte-dual-green-blue",
+      "https://www.3djake.cz/esun/pla-matte-dual-green-pink",
+      "https://www.3djake.cz/esun/pla-matte-dual-green-purple",
+      "https://www.3djake.cz/esun/pla-matte-dual-purple-blue",
+      "https://www.3djake.cz/esun/pla-matte-dual-purple-yellow",
+      "https://www.3djake.cz/esun/pla-matte-dual-red-black",
+      "https://www.3djake.cz/esun/pla-matte-dual-red-blue",
+      "https://www.3djake.cz/esun/pla-matte-dual-red-yellow",
+      "https://www.3djake.cz/polymaker/panchroma-pla-dual-matte-camouflage-dark-green-brown",
+      "https://www.3djake.cz/polymaker/panchroma-pla-dual-matte-flamingo-pink-red",
+      "https://www.3djake.cz/polymaker/panchroma-pla-dual-matte-foggy-orange-grey-orange",
+      "https://www.3djake.cz/polymaker/panchroma-pla-dual-matte-foggy-purple-grey-purple",
+      "https://www.3djake.cz/polymaker/panchroma-pla-dual-matte-glacier-blue-ice-blue",
+      "https://www.3djake.cz/polymaker/panchroma-pla-dual-matte-mixed-berries-red-dark-blue",
+      "https://www.3djake.cz/polymaker/panchroma-pla-dual-matte-shadow-black-white-black",
+      "https://www.3djake.cz/polymaker/panchroma-pla-dual-matte-shadow-orange-orange-black",
+      "https://www.3djake.cz/polymaker/panchroma-pla-dual-matte-shadow-red-black-red",
+      "https://www.3djake.cz/polymaker/panchroma-pla-dual-matte-sunrise-red-yellow",
+      "https://www.3djake.cz/polymaker/panchroma-pla-dual-yin-yang",
+      "https://www.3djake.cz/polymaker/polyterra-pla-dual-camouflage-dark-green-brown",
+      "https://www.3djake.cz/polymaker/polyterra-pla-dual-flamingo-pink-red",
+      "https://www.3djake.cz/polymaker/polyterra-pla-dual-foggy-orange-grey-orange",
+      "https://www.3djake.cz/polymaker/polyterra-pla-dual-foggy-purple-grey-purple",
+      "https://www.3djake.cz/polymaker/polyterra-pla-dual-glacier-blue-ice-blue",
+      "https://www.3djake.cz/polymaker/polyterra-pla-dual-mixed-berries-red-dark-blue",
+      "https://www.3djake.cz/polymaker/polyterra-pla-dual-shadow-black-white-black",
+      "https://www.3djake.cz/polymaker/polyterra-pla-dual-shadow-orange-orange-black",
+      "https://www.3djake.cz/polymaker/polyterra-pla-dual-shadow-red-black-red",
+      "https://www.3djake.cz/polymaker/polyterra-pla-dual-sunrise-red-yellow"
     ],
-    "gone": [],
     "not_found": [],
     "stale": [],
     "errors": [],
     "deferred": 0,
     "rejected": {
-      "finish": 12
+      "finish": 372
     }
   },
   "aurapol": {

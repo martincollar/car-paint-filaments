@@ -71,6 +71,7 @@ exclude:
   - '(^|[-/])(2|3|4|5)000-?g([-/]|$)'
   - '(^|[-/_])(c|g)f\d*([-/_]|$)|kevlar|flameguard|safeguard|(^|[-/])asa-x([-/]|$)'
   - '(^|[-/])(cf|carbon|karbon|wood|drevo|woodjet|glow|svitici|tungsten|magnetite?)([-/]|$)'
+  - '(^|[-/])dual([-/]|$)'
   - 'rainbow|duhov|multicolou?r|tricolou?r|dual-colou?r|gradient|dvoubarev|dvojbarev|tribarev|trojbarev|termo|thermo|chameleon|kameleon'
   - '(^|[-/])(abs|tpu|tpe|pc|pa|nylon|pva|hips|pp)([-/]|$)'
 
@@ -102,6 +103,7 @@ measure_hints:
 # every shop, because each shop link is a real choice for the buyer.
 preferred_shop:
   '^aurapol$': Aurapol
+  '^azurefilm$': Smart3D   # 3DJake lists the same AzureFilm spools as Smart3D (same region); Smart3D's Czech names win
 dedupe_delta_e: 2
 # Materials where the preferred shop is the only source: every other shop's listing of that brand is
 # dropped, twin or not (the other shops just resell it). Aurapol ASA: only the Aurapol store.

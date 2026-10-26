@@ -1,4 +1,5 @@
-# Crawl-delay 10 s, so discovery is limited to Fiberlogy Easy PLA/PETG and ASA. Widen `include` to add brands.
+# Crawl-delay 10 s, so discovery is limited to Fiberlogy Easy PLA/PETG and ASA, plus Extrudr, Elegoo and Polymaker.
+# Widen `include` to add brands (the first crawl of a brand spreads over runs, max_new_per_run).
 # pins: hand-written products from before sitemap discovery; discovery finds them too, the pin only
 # keeps their brand, material, colour name and photo file (so measured colours) stable. Pins skip include/exclude
 # and the title check (not the finish ban), so never pin what the rules would reject (2.85 mm, 0.5 kg …).
@@ -9,6 +10,7 @@ base: https://www.3djake.cz
 sitemap: https://www.3djake.cz/sitemap-p.xml
 include:
 - ^/fiberlogy/(easy-(pla|petg)|asa)-
+- ^/(extrudr|elegoo|polymaker|esun|sunlu|azurefilm|the-filament|formfutura|colorfabb|geeetech|kingroon|nobufil|snapmaker)/
 default_brand: Fiberlogy
 pins:
 - url: https://www.3djake.cz/fiberlogy/easy-petg-pastel-blue
@@ -36,24 +38,3 @@ pins:
   material: PLA
   color_name: Pastel Mint
   local_image: fiberlogy-easy-pla-pastel-mint.jpg
-# Teal / turquoise lookalikes of Devil Design PLA Ocean Blue, outside the Fiberlogy include (pinned, not discovered).
-- url: https://www.3djake.cz/extrudr/pla-nx2-matt-turquoise
-  brand: Extrudr
-  material: PLA
-  color_name: NX2 Matt Turquoise
-  local_image: extrudr-pla-nx2-matt-turquoise.jpg
-- url: https://www.3djake.cz/extrudr/mf-petg-turquoise
-  brand: Extrudr
-  material: PETG
-  color_name: Turquoise
-  local_image: extrudr-petg-turquoise.jpg
-- url: https://www.3djake.cz/elegoo/pla-matte-teal-green
-  brand: Elegoo
-  material: PLA
-  color_name: Matte Teal Green
-  local_image: elegoo-pla-matte-teal-green.jpg
-- url: https://www.3djake.cz/polymaker/asa-teal
-  brand: Polymaker
-  material: ASA
-  color_name: Teal
-  local_image: polymaker-asa-teal.jpg
