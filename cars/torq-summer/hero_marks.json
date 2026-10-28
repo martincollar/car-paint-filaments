@@ -1,0 +1,1948 @@
+{
+ "marks": [
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    332,
+    694
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    393,
+    707
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    284,
+    697
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    300,
+    694
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    293,
+    694
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    374,
+    701
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    397,
+    712
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    427,
+    754
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    464,
+    829
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    477,
+    829
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    467,
+    802
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    628,
+    656
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    568,
+    636
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    604,
+    651
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    586,
+    643
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    366,
+    583
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    240,
+    583
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    133,
+    604
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    125,
+    626
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    119,
+    653
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    115,
+    683
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    115,
+    663
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    124,
+    619
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    118,
+    639
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    127,
+    611
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    108,
+    666
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    144,
+    594
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    169,
+    591
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    229,
+    583
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    245,
+    580
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    254,
+    585
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    206,
+    587
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    400,
+    578
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    344,
+    579
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    506,
+    599
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    502,
+    605
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    461,
+    592
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    449,
+    590
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    424,
+    581
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    553,
+    614
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    553,
+    621
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    515,
+    602
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    523,
+    605
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    521,
+    610
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    529,
+    598
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    615,
+    646
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1343,
+    762
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1333,
+    741
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1270,
+    739
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1256,
+    748
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1263,
+    753
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1256,
+    745
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1309,
+    740
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    990,
+    628
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1041,
+    632
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1012,
+    654
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1007,
+    678
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    985,
+    680
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    990,
+    662
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    972,
+    652
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    967,
+    667
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    964,
+    683
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    946,
+    680
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    947,
+    665
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    954,
+    650
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1022,
+    655
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1107,
+    634
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1086,
+    632
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1012,
+    616
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    966,
+    610
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    997,
+    616
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1136,
+    609
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1131,
+    612
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1214,
+    605
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1213,
+    622
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1143,
+    625
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1236,
+    609
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1216,
+    607
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1310,
+    616
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1234,
+    640
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1249,
+    642
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1389,
+    700
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1427,
+    762
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1431,
+    701
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1418,
+    699
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1392,
+    769
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1469,
+    758
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1468,
+    701
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1773,
+    695
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1763,
+    748
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1754,
+    737
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1699,
+    750
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1713,
+    747
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1669,
+    749
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1556,
+    755
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1711,
+    800
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1637,
+    846
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1689,
+    825
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1683,
+    825
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1705,
+    810
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "stripe",
+   "note": "",
+   "points": [
+    [
+     634.9,
+     667.3
+    ],
+    [
+     634.9,
+     668.4
+    ],
+    [
+     634.9,
+     670
+    ],
+    [
+     634.9,
+     671.5
+    ],
+    [
+     631.2,
+     680.6
+    ],
+    [
+     630.8,
+     681.7
+    ],
+    [
+     628.8,
+     687
+    ],
+    [
+     628.3,
+     687.9
+    ],
+    [
+     627.6,
+     688.8
+    ],
+    [
+     626.5,
+     689.7
+    ],
+    [
+     618.2,
+     693.4
+    ],
+    [
+     616.4,
+     693.8
+    ],
+    [
+     615.3,
+     694
+    ],
+    [
+     599.1,
+     692.1
+    ],
+    [
+     597.7,
+     691.6
+    ],
+    [
+     578.9,
+     677.2
+    ],
+    [
+     577.6,
+     675.5
+    ],
+    [
+     571.4,
+     662.6
+    ],
+    [
+     571,
+     661
+    ],
+    [
+     570.2,
+     653.9
+    ],
+    [
+     571.3,
+     650.5
+    ],
+    [
+     572,
+     649.7
+    ],
+    [
+     572.7,
+     648.6
+    ],
+    [
+     573.5,
+     647.9
+    ],
+    [
+     574.3,
+     647.2
+    ],
+    [
+     574.9,
+     646.4
+    ],
+    [
+     575.7,
+     645.6
+    ],
+    [
+     576.5,
+     645
+    ]
+   ]
+  },
+  {
+   "type": "stripe",
+   "note": "",
+   "points": [
+    [
+     636.8,
+     767.4
+    ],
+    [
+     636.8,
+     766.4
+    ],
+    [
+     636.8,
+     764.8
+    ],
+    [
+     636.8,
+     763.3
+    ],
+    [
+     631.2,
+     754.7
+    ],
+    [
+     630.3,
+     753.6
+    ],
+    [
+     624.2,
+     747.6
+    ],
+    [
+     622.4,
+     746.7
+    ],
+    [
+     621.3,
+     746
+    ],
+    [
+     596.4,
+     740.1
+    ],
+    [
+     594.6,
+     739.8
+    ],
+    [
+     566.9,
+     741
+    ],
+    [
+     565.2,
+     741.7
+    ],
+    [
+     548.8,
+     756.5
+    ],
+    [
+     548.2,
+     757.5
+    ],
+    [
+     546.3,
+     766.3
+    ],
+    [
+     547.4,
+     770.4
+    ],
+    [
+     547.8,
+     771.3
+    ],
+    [
+     548.6,
+     773.5
+    ],
+    [
+     549,
+     774.5
+    ],
+    [
+     549.8,
+     775.9
+    ],
+    [
+     550.8,
+     778.1
+    ],
+    [
+     551.2,
+     779.2
+    ],
+    [
+     551.8,
+     780
+    ],
+    [
+     552.3,
+     780.9
+    ],
+    [
+     552.9,
+     781.8
+    ],
+    [
+     553.7,
+     782.4
+    ],
+    [
+     554.5,
+     783.1
+    ]
+   ]
+  },
+  {
+   "type": "stripe",
+   "note": "",
+   "points": [
+    [
+     637.5,
+     768
+    ],
+    [
+     635.5,
+     768
+    ],
+    [
+     632.5,
+     768
+    ],
+    [
+     628.1,
+     768
+    ],
+    [
+     616.8,
+     768
+    ],
+    [
+     555.2,
+     759.2
+    ],
+    [
+     553.4,
+     757.8
+    ],
+    [
+     536.6,
+     740.3
+    ],
+    [
+     534.7,
+     735
+    ],
+    [
+     534.4,
+     730
+    ],
+    [
+     554.2,
+     703.2
+    ],
+    [
+     567,
+     694.2
+    ],
+    [
+     572.4,
+     691.1
+    ],
+    [
+     594.5,
+     685.4
+    ],
+    [
+     600.9,
+     685.9
+    ],
+    [
+     603.4,
+     686.6
+    ],
+    [
+     610.4,
+     690.3
+    ],
+    [
+     611.5,
+     690.8
+    ],
+    [
+     615.5,
+     691.8
+    ],
+    [
+     616.7,
+     692
+    ],
+    [
+     620.4,
+     693
+    ],
+    [
+     623.9,
+     695.8
+    ],
+    [
+     624.8,
+     696.9
+    ],
+    [
+     625.8,
+     697.6
+    ],
+    [
+     626.9,
+     697.9
+    ],
+    [
+     627.9,
+     698
+    ],
+    [
+     628.9,
+     697.5
+    ]
+   ]
+  },
+  {
+   "type": "stripe",
+   "note": "",
+   "points": [
+    [
+     634.5,
+     672.9
+    ],
+    [
+     632.7,
+     672.4
+    ],
+    [
+     631.8,
+     672
+    ],
+    [
+     630.9,
+     671.5
+    ],
+    [
+     627.7,
+     669.8
+    ],
+    [
+     619.4,
+     664.9
+    ],
+    [
+     616.4,
+     662.4
+    ],
+    [
+     613.2,
+     660.3
+    ],
+    [
+     598.8,
+     654.6
+    ],
+    [
+     597.5,
+     654.1
+    ],
+    [
+     585.5,
+     650.4
+    ],
+    [
+     579.3,
+     649.4
+    ],
+    [
+     577.4,
+     649.2
+    ],
+    [
+     571.4,
+     654.4
+    ],
+    [
+     569.5,
+     658.4
+    ],
+    [
+     566,
+     665
+    ],
+    [
+     556.4,
+     682.3
+    ],
+    [
+     554.9,
+     687.2
+    ],
+    [
+     552.8,
+     694.7
+    ],
+    [
+     551.7,
+     707.8
+    ],
+    [
+     554.3,
+     710.7
+    ],
+    [
+     557.2,
+     712.8
+    ],
+    [
+     574.7,
+     718.1
+    ],
+    [
+     576.3,
+     718.1
+    ],
+    [
+     591.2,
+     717.5
+    ],
+    [
+     597.1,
+     716
+    ],
+    [
+     601.6,
+     714.2
+    ],
+    [
+     613.1,
+     709.3
+    ],
+    [
+     614.3,
+     708.7
+    ],
+    [
+     617.7,
+     706.5
+    ],
+    [
+     620.2,
+     704.7
+    ],
+    [
+     621.4,
+     703.7
+    ],
+    [
+     622.9,
+     703.1
+    ],
+    [
+     623.8,
+     702.6
+    ],
+    [
+     624.7,
+     701.9
+    ],
+    [
+     625.6,
+     701.2
+    ],
+    [
+     626.4,
+     700.5
+    ],
+    [
+     627.1,
+     699.8
+    ],
+    [
+     628.1,
+     699.4
+    ],
+    [
+     629.1,
+     699.2
+    ],
+    [
+     630.1,
+     698.7
+    ],
+    [
+     630.8,
+     698
+    ]
+   ]
+  },
+  {
+   "type": "stripe",
+   "shape": "wand",
+   "seed": [
+    631,
+    706
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "stripe",
+   "shape": "wand",
+   "seed": [
+    601,
+    654
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "stripe",
+   "shape": "wand",
+   "seed": [
+    145,
+    689
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "stripe",
+   "shape": "wand",
+   "seed": [
+    150,
+    705
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "never",
+   "shape": "wand",
+   "seed": [
+    743,
+    603
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "never",
+   "shape": "wand",
+   "seed": [
+    739,
+    590
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "never",
+   "shape": "wand",
+   "seed": [
+    722,
+    593
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "never",
+   "shape": "wand",
+   "seed": [
+    749,
+    612
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "never",
+   "shape": "wand",
+   "seed": [
+    757,
+    609
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "never",
+   "shape": "wand",
+   "seed": [
+    753,
+    629
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    774,
+    620
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    857,
+    626
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    867,
+    620
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    731,
+    624
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    619,
+    612
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    683,
+    617
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    737,
+    620
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    769,
+    620
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    857,
+    619
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    903,
+    616
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    950,
+    613
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    904,
+    624
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1230,
+    599
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1171,
+    598
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1049,
+    601
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    910,
+    642
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1110,
+    617
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1160,
+    601
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    929,
+    634
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1177,
+    650
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1185,
+    614
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1499,
+    763
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1464,
+    751
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    1493,
+    825
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    899,
+    635
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    862,
+    655
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    736,
+    687
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    880,
+    836
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    944,
+    813
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    600,
+    853
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    973,
+    872
+   ],
+   "tol": 30,
+   "note": ""
+  },
+  {
+   "type": "paint",
+   "shape": "wand",
+   "seed": [
+    255,
+    803
+   ],
+   "tol": 30,
+   "note": ""
+  }
+ ]
+}
