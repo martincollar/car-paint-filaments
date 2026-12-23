@@ -17,10 +17,10 @@ shops/<key>.yaml, so downstream scripts can build one match set per region.
 Usage:
     python measure_filaments.py
 """
-import json, sys, glob
+import json, re, sys, glob
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from color_tools import lift_white, filament_rgb, hex_to_rgb, neutral_class, rgb_to_hex, rgb_to_lab, delta_e_2000
+from color_tools import fold, lift_white, filament_rgb, hex_to_rgb, neutral_class, rgb_to_hex, rgb_to_lab, delta_e_2000
 import config, shoplib
 
 # filament_rgb() can't measure white/black filaments: white pixels are dropped as studio
@@ -59,15 +59,21 @@ def apply_override(rec, ov):
 
 _HINTS = None
 
-def measure_hints(brand):
-    """filament_rgb() options for this brand from shops/_defaults.yaml `measure_hints`."""
+def measure_hints(brand, name=None):
+    """filament_rgb() options for this brand from shops/_defaults.yaml `measure_hints`.
+    A hint may carry `unless_name` (regex on the colour name, diacritics-folded): the hint is
+    skipped for colours that legitimately sit in the band it drops (a brown filament on a brand
+    whose photos have a kraft spool)."""
     global _HINTS
     if _HINTS is None:
-        import re
         _HINTS = [(re.compile(rx, re.I), opts) for rx, opts in (shoplib.load_defaults().get("measure_hints") or {}).items()]
     out = {}
     for rx, opts in _HINTS:
         if rx.search(brand or ""):
+            opts = dict(opts)
+            unless = opts.pop("unless_name", None)
+            if unless and name and re.search(unless, fold(name)):
+                continue
             out.update(opts)
     return out
 
@@ -111,7 +117,7 @@ def measure_record(r):
         return rec
     path = config.FILAMENTS_SOURCES / r["local_image"]
     try:
-        rgb, npx = filament_rgb(path, name=r.get("color_name"), **measure_hints(r.get("brand")))
+        rgb, npx = filament_rgb(path, name=r.get("color_name"), **measure_hints(r.get("brand"), r.get("color_name")))
         if rgb is None:
             rec["error"] = "no measurable pixels"
             return rec

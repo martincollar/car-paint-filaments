@@ -4340,7 +4340,7 @@
       26
     ],
     "hex": "#49511A",
-    "pixel_count": 3312,
+    "pixel_count": 3485,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -4362,12 +4362,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      23,
       24,
+      25,
       25
     ],
-    "hex": "#171819",
-    "pixel_count": 789,
+    "hex": "#181919",
+    "pixel_count": 763,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -4394,7 +4394,7 @@
       43
     ],
     "hex": "#2A2B2B",
-    "pixel_count": 2519,
+    "pixel_count": 2393,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -4529,7 +4529,7 @@
       43
     ],
     "hex": "#27282B",
-    "pixel_count": 2929,
+    "pixel_count": 2871,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -4583,7 +4583,7 @@
       157
     ],
     "hex": "#26549D",
-    "pixel_count": 9367,
+    "pixel_count": 3974,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -4637,7 +4637,7 @@
       120
     ],
     "hex": "#183C78",
-    "pixel_count": 3683,
+    "pixel_count": 3810,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -4688,11 +4688,11 @@
     "finish": [],
     "rgb": [
       75,
-      73,
+      74,
       78
     ],
-    "hex": "#4B494E",
-    "pixel_count": 3042,
+    "hex": "#4B4A4E",
+    "pixel_count": 3006,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -4714,12 +4714,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      76,
-      78,
-      72
+      77,
+      79,
+      73
     ],
-    "hex": "#4C4E48",
-    "pixel_count": 2476,
+    "hex": "#4D4F49",
+    "pixel_count": 2415,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -4775,7 +4775,7 @@
       43
     ],
     "hex": "#292C2B",
-    "pixel_count": 2038,
+    "pixel_count": 1985,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -4804,7 +4804,7 @@
       130
     ],
     "hex": "#174082",
-    "pixel_count": 10127,
+    "pixel_count": 3968,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -4833,7 +4833,7 @@
       76
     ],
     "hex": "#3D8F4C",
-    "pixel_count": 5796,
+    "pixel_count": 4138,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -4857,12 +4857,12 @@
       "glitter"
     ],
     "rgb": [
-      164,
-      38,
+      166,
+      37,
       22
     ],
-    "hex": "#A42616",
-    "pixel_count": 5697,
+    "hex": "#A62516",
+    "pixel_count": 3571,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -4970,7 +4970,7 @@
       113
     ],
     "hex": "#088271",
-    "pixel_count": 9483,
+    "pixel_count": 4149,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -5024,7 +5024,7 @@
       79
     ],
     "hex": "#16784F",
-    "pixel_count": 3256,
+    "pixel_count": 3464,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -5105,7 +5105,7 @@
       118
     ],
     "hex": "#636876",
-    "pixel_count": 2240,
+    "pixel_count": 2236,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -5154,12 +5154,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      147,
+      148,
       153,
       154
     ],
-    "hex": "#93999A",
-    "pixel_count": 3036,
+    "hex": "#94999A",
+    "pixel_count": 3025,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -5209,12 +5209,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      54,
-      52,
-      53
+      55,
+      53,
+      54
     ],
-    "hex": "#363435",
-    "pixel_count": 2106,
+    "hex": "#373536",
+    "pixel_count": 2000,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -5682,7 +5682,7 @@
       181
     ],
     "hex": "#7C5BB5",
-    "pixel_count": 3915,
+    "pixel_count": 4039,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -5758,12 +5758,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      183,
+      186,
       63,
       54
     ],
-    "hex": "#B73F36",
-    "pixel_count": 10522,
+    "hex": "#BA3F36",
+    "pixel_count": 3780,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -5812,12 +5812,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      210,
-      30,
-      26
+      209,
+      32,
+      28
     ],
-    "hex": "#D21E1A",
-    "pixel_count": 3523,
+    "hex": "#D1201C",
+    "pixel_count": 3945,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -5844,7 +5844,7 @@
       135
     ],
     "hex": "#888A87",
-    "pixel_count": 3589,
+    "pixel_count": 3584,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -5952,7 +5952,7 @@
       194
     ],
     "hex": "#23B6C2",
-    "pixel_count": 3655,
+    "pixel_count": 3761,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -6254,11 +6254,11 @@
     "finish": [],
     "rgb": [
       250,
-      222,
+      223,
       19
     ],
-    "hex": "#FADE13",
-    "pixel_count": 10231,
+    "hex": "#FADF13",
+    "pixel_count": 4489,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -6307,13 +6307,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      169,
-      122,
-      54
+      212,
+      185,
+      34
     ],
-    "hex": "#A97A36",
-    "pixel_count": 11888,
-    "confidence": "measured_dominant_hue"
+    "hex": "#D4B922",
+    "pixel_count": 3718,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#A97A36"
   },
   {
     "slug": "bulk-petg-black",
@@ -9254,10 +9255,10 @@
     "rgb": [
       228,
       184,
-      21
+      20
     ],
-    "hex": "#E4B815",
-    "pixel_count": 4230,
+    "hex": "#E4B814",
+    "pixel_count": 4206,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -9284,7 +9285,7 @@
       61
     ],
     "hex": "#393A3D",
-    "pixel_count": 7456,
+    "pixel_count": 7418,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -9307,11 +9308,11 @@
     "finish": [],
     "rgb": [
       62,
-      62,
-      64
+      63,
+      65
     ],
-    "hex": "#3E3E40",
-    "pixel_count": 7515,
+    "hex": "#3E3F41",
+    "pixel_count": 7437,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -11247,13 +11248,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      223,
-      147,
-      46
+      13,
+      58,
+      162
     ],
-    "hex": "#DF932E",
-    "pixel_count": 10068,
-    "confidence": "measured_dominant_hue"
+    "hex": "#0D3AA2",
+    "pixel_count": 5783,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#DF932E"
   },
   {
     "slug": "hs-pla-brown",
@@ -11333,7 +11335,7 @@
       11
     ],
     "hex": "#07CB0B",
-    "pixel_count": 7958,
+    "pixel_count": 4971,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -11382,13 +11384,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      235,
-      152,
-      38
+      244,
+      114,
+      200
     ],
-    "hex": "#EB9826",
-    "pixel_count": 8757,
-    "confidence": "measured_dominant_hue"
+    "hex": "#F472C8",
+    "pixel_count": 5428,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#EB9826"
   },
   {
     "slug": "hs-pla-red",
@@ -11409,13 +11412,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      235,
-      152,
-      37
+      183,
+      30,
+      44
     ],
-    "hex": "#EB9825",
-    "pixel_count": 9902,
-    "confidence": "measured_dominant_hue"
+    "hex": "#B71E2C",
+    "pixel_count": 5843,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#EB9825"
   },
   {
     "slug": "hs-pla-silver",
@@ -11490,13 +11494,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      234,
-      153,
-      39
+      32,
+      176,
+      235
     ],
-    "hex": "#EA9927",
-    "pixel_count": 8267,
-    "confidence": "measured_dominant_hue"
+    "hex": "#20B0EB",
+    "pixel_count": 5636,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#EA9927"
   },
   {
     "slug": "hs-pla-white",
@@ -11572,12 +11577,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      40,
+      39,
       40,
       40
     ],
-    "hex": "#282828",
-    "pixel_count": 4231,
+    "hex": "#272828",
+    "pixel_count": 4124,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -11604,7 +11609,7 @@
       152
     ],
     "hex": "#1C5398",
-    "pixel_count": 9242,
+    "pixel_count": 6212,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -11739,7 +11744,7 @@
       75
     ],
     "hex": "#04BC4B",
-    "pixel_count": 9843,
+    "pixel_count": 6340,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -11766,7 +11771,7 @@
       151
     ],
     "hex": "#8F9397",
-    "pixel_count": 5069,
+    "pixel_count": 5060,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -11901,7 +11906,7 @@
       44
     ],
     "hex": "#2C2D2C",
-    "pixel_count": 2541,
+    "pixel_count": 2449,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -11928,7 +11933,7 @@
       138
     ],
     "hex": "#2F548A",
-    "pixel_count": 7308,
+    "pixel_count": 4230,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -11950,12 +11955,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      144,
+      145,
       149,
       151
     ],
-    "hex": "#909597",
-    "pixel_count": 3375,
+    "hex": "#919597",
+    "pixel_count": 3362,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -11977,12 +11982,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      215,
-      63,
-      57
+      217,
+      64,
+      59
     ],
-    "hex": "#D73F39",
-    "pixel_count": 8130,
+    "hex": "#D9403B",
+    "pixel_count": 4548,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -12032,12 +12037,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      224,
+      226,
       53,
-      40
+      41
     ],
-    "hex": "#E03528",
-    "pixel_count": 9927,
+    "hex": "#E23529",
+    "pixel_count": 6611,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -12064,7 +12069,7 @@
       167
     ],
     "hex": "#3EB6A7",
-    "pixel_count": 9755,
+    "pixel_count": 6377,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -12331,12 +12336,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      237,
-      202,
+      238,
+      203,
       48
     ],
-    "hex": "#EDCA30",
-    "pixel_count": 10211,
+    "hex": "#EECB30",
+    "pixel_count": 6273,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -12358,12 +12363,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      23,
       24,
+      25,
       25
     ],
-    "hex": "#171819",
-    "pixel_count": 789,
+    "hex": "#181919",
+    "pixel_count": 763,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -13764,7 +13769,7 @@
       225
     ],
     "hex": "#90CFE1",
-    "pixel_count": 10029,
+    "pixel_count": 9251,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -13791,7 +13796,7 @@
       209
     ],
     "hex": "#376ED1",
-    "pixel_count": 10163,
+    "pixel_count": 9474,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -13845,7 +13850,7 @@
       46
     ],
     "hex": "#2D2E2E",
-    "pixel_count": 3467,
+    "pixel_count": 3403,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -13872,7 +13877,7 @@
       133
     ],
     "hex": "#274785",
-    "pixel_count": 10078,
+    "pixel_count": 9297,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -13926,7 +13931,7 @@
       229
     ],
     "hex": "#6AD0E5",
-    "pixel_count": 10636,
+    "pixel_count": 9714,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -13953,7 +13958,7 @@
       198
     ],
     "hex": "#81D7C6",
-    "pixel_count": 10539,
+    "pixel_count": 9596,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -13975,13 +13980,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      201,
-      162,
-      137
+      229,
+      190,
+      194
     ],
-    "hex": "#C9A289",
-    "pixel_count": 10101,
-    "confidence": "measured_dominant_hue"
+    "hex": "#E5BEC2",
+    "pixel_count": 9017,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#C9A289"
   },
   {
     "slug": "panchroma-pla-celestial-light-yellow",
@@ -14002,12 +14008,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      231,
-      221,
+      232,
+      222,
       142
     ],
-    "hex": "#E7DD8E",
-    "pixel_count": 10763,
+    "hex": "#E8DE8E",
+    "pixel_count": 9229,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14034,7 +14040,7 @@
       188
     ],
     "hex": "#9873BC",
-    "pixel_count": 10360,
+    "pixel_count": 9447,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14084,12 +14090,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      242,
-      214,
-      113
+      243,
+      216,
+      112
     ],
-    "hex": "#F2D671",
-    "pixel_count": 10812,
+    "hex": "#F3D870",
+    "pixel_count": 8820,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14139,13 +14145,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      228,
-      205,
-      173
+      226,
+      140,
+      143
     ],
-    "hex": "#E4CDAD",
-    "pixel_count": 9989,
-    "confidence": "measured_dominant_hue"
+    "hex": "#E28C8F",
+    "pixel_count": 5087,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#E4CDAD"
   },
   {
     "slug": "panchroma-pla-dark-grey",
@@ -14166,12 +14173,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      82,
-      80,
-      78
+      83,
+      81,
+      79
     ],
-    "hex": "#52504E",
-    "pixel_count": 3803,
+    "hex": "#53514F",
+    "pixel_count": 3690,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14227,7 +14234,7 @@
       45
     ],
     "hex": "#2B2C2D",
-    "pixel_count": 3232,
+    "pixel_count": 3201,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14251,12 +14258,12 @@
       "glitter"
     ],
     "rgb": [
-      226,
+      227,
       114,
       115
     ],
-    "hex": "#E27273",
-    "pixel_count": 9218,
+    "hex": "#E37273",
+    "pixel_count": 8742,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14285,7 +14292,7 @@
       94
     ],
     "hex": "#2E595E",
-    "pixel_count": 9976,
+    "pixel_count": 8925,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14311,10 +14318,10 @@
     "rgb": [
       73,
       75,
-      78
+      79
     ],
-    "hex": "#494B4E",
-    "pixel_count": 3878,
+    "hex": "#494B4F",
+    "pixel_count": 3851,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14338,13 +14345,14 @@
       "glitter"
     ],
     "rgb": [
-      109,
-      68,
-      58
+      125,
+      85,
+      77
     ],
-    "hex": "#6D443A",
-    "pixel_count": 9239,
-    "confidence": "measured_dominant_hue"
+    "hex": "#7D554D",
+    "pixel_count": 7281,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#6D443A"
   },
   {
     "slug": "panchroma-pla-green",
@@ -14370,7 +14378,7 @@
       94
     ],
     "hex": "#57A05E",
-    "pixel_count": 10189,
+    "pixel_count": 9423,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14424,7 +14432,7 @@
       48
     ],
     "hex": "#568830",
-    "pixel_count": 9812,
+    "pixel_count": 8816,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14447,11 +14455,11 @@
     "finish": [],
     "rgb": [
       236,
-      213,
-      88
+      215,
+      86
     ],
-    "hex": "#ECD558",
-    "pixel_count": 11011,
+    "hex": "#ECD756",
+    "pixel_count": 9563,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14478,142 +14486,7 @@
       81
     ],
     "hex": "#D4D051",
-    "pixel_count": 10785,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "panchroma-pla-luminous-blue",
-    "brand": "Polymaker",
-    "material": "PLA",
-    "color_name": "Panchroma™ Luminous Blue",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/polymaker/panchroma-pla-luminous-blue",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/74802_45ffc99e.128x128.png",
-    "local_image": "3djake-panchroma-pla-luminous-blue.png",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "Polymaker Panchroma™ PLA Luminous Blue, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      46,
-      187,
-      224
-    ],
-    "hex": "#2EBBE0",
-    "pixel_count": 10281,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "panchroma-pla-luminous-green",
-    "brand": "Polymaker",
-    "material": "PLA",
-    "color_name": "Panchroma™ Luminous Green",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/polymaker/panchroma-pla-luminous-green",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/74804_55f118ce.128x128.png",
-    "local_image": "3djake-panchroma-pla-luminous-green.png",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "Polymaker Panchroma™ PLA Luminous Green, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      95,
-      235,
-      154
-    ],
-    "hex": "#5FEB9A",
-    "pixel_count": 10049,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "panchroma-pla-luminous-orange",
-    "brand": "Polymaker",
-    "material": "PLA",
-    "color_name": "Panchroma™ Luminous Orange",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/polymaker/panchroma-pla-luminous-orange",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/74806_e1a819c5.128x128.png",
-    "local_image": "3djake-panchroma-pla-luminous-orange.png",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "Polymaker Panchroma™ PLA Luminous Orange, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      234,
-      139,
-      54
-    ],
-    "hex": "#EA8B36",
-    "pixel_count": 10315,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "panchroma-pla-luminous-pink",
-    "brand": "Polymaker",
-    "material": "PLA",
-    "color_name": "Panchroma™ Luminous Pink",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/polymaker/panchroma-pla-luminous-pink",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/74808_21563dc2.128x128.png",
-    "local_image": "3djake-panchroma-pla-luminous-pink.png",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "Polymaker Panchroma™ PLA Luminous Pink, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      242,
-      135,
-      124
-    ],
-    "hex": "#F2877C",
-    "pixel_count": 10265,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "panchroma-pla-luminous-yellow",
-    "brand": "Polymaker",
-    "material": "PLA",
-    "color_name": "Panchroma™ Luminous Yellow",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/polymaker/panchroma-pla-luminous-yellow",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/74810_d5d87e4f.128x128.png",
-    "local_image": "3djake-panchroma-pla-luminous-yellow.png",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "Polymaker Panchroma™ PLA Luminous Yellow, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      202,
-      203,
-      61
-    ],
-    "hex": "#CACB3D",
-    "pixel_count": 10529,
+    "pixel_count": 9480,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14640,7 +14513,7 @@
       111
     ],
     "hex": "#E0656F",
-    "pixel_count": 10589,
+    "pixel_count": 9732,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14669,7 +14542,7 @@
       189
     ],
     "hex": "#66BABD",
-    "pixel_count": 11080,
+    "pixel_count": 9673,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14727,7 +14600,7 @@
       95
     ],
     "hex": "#25405F",
-    "pixel_count": 9726,
+    "pixel_count": 8621,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14785,7 +14658,7 @@
       64
     ],
     "hex": "#5C5F40",
-    "pixel_count": 8072,
+    "pixel_count": 8497,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14814,7 +14687,7 @@
       37
     ],
     "hex": "#B69A25",
-    "pixel_count": 10224,
+    "pixel_count": 8741,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14839,11 +14712,11 @@
     ],
     "rgb": [
       248,
-      120,
-      124
+      121,
+      123
     ],
-    "hex": "#F8787C",
-    "pixel_count": 7110,
+    "hex": "#F8797B",
+    "pixel_count": 7454,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14867,12 +14740,12 @@
       "matt"
     ],
     "rgb": [
-      187,
+      188,
       57,
-      50
+      51
     ],
-    "hex": "#BB3932",
-    "pixel_count": 10104,
+    "hex": "#BC3933",
+    "pixel_count": 8803,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14901,7 +14774,7 @@
       104
     ],
     "hex": "#616568",
-    "pixel_count": 3724,
+    "pixel_count": 3711,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -14930,7 +14803,7 @@
       50
     ],
     "hex": "#303032",
-    "pixel_count": 3492,
+    "pixel_count": 3454,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15018,7 +14891,7 @@
       145
     ],
     "hex": "#634E91",
-    "pixel_count": 10321,
+    "pixel_count": 9036,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15047,7 +14920,7 @@
       65
     ],
     "hex": "#195E41",
-    "pixel_count": 10809,
+    "pixel_count": 9757,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15076,7 +14949,7 @@
       107
     ],
     "hex": "#4EB46B",
-    "pixel_count": 10675,
+    "pixel_count": 9274,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15134,7 +15007,7 @@
       56
     ],
     "hex": "#25BE38",
-    "pixel_count": 11028,
+    "pixel_count": 10114,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15158,12 +15031,12 @@
       "matt"
     ],
     "rgb": [
-      201,
+      202,
       36,
-      30
+      31
     ],
-    "hex": "#C9241E",
-    "pixel_count": 11076,
+    "hex": "#CA241F",
+    "pixel_count": 9697,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15192,7 +15065,7 @@
       195
     ],
     "hex": "#9674C3",
-    "pixel_count": 11077,
+    "pixel_count": 9700,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15221,7 +15094,7 @@
       13
     ],
     "hex": "#D9DE0D",
-    "pixel_count": 10619,
+    "pixel_count": 9198,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15250,7 +15123,7 @@
       165
     ],
     "hex": "#F165A5",
-    "pixel_count": 10377,
+    "pixel_count": 9206,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15279,7 +15152,7 @@
       148
     ],
     "hex": "#667E94",
-    "pixel_count": 9860,
+    "pixel_count": 8715,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15303,12 +15176,12 @@
       "matt"
     ],
     "rgb": [
-      249,
-      124,
-      127
+      250,
+      125,
+      126
     ],
-    "hex": "#F97C7F",
-    "pixel_count": 8346,
+    "hex": "#FA7D7E",
+    "pixel_count": 8604,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15332,13 +15205,14 @@
       "matt"
     ],
     "rgb": [
-      185,
-      122,
-      94
+      239,
+      116,
+      132
     ],
-    "hex": "#B97A5E",
-    "pixel_count": 10595,
-    "confidence": "measured_dominant_hue"
+    "hex": "#EF7484",
+    "pixel_count": 9536,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#B97A5E"
   },
   {
     "slug": "panchroma-pla-matte-muted-purple",
@@ -15362,11 +15236,11 @@
     ],
     "rgb": [
       246,
-      120,
+      121,
       125
     ],
-    "hex": "#F6787D",
-    "pixel_count": 8367,
+    "hex": "#F6797D",
+    "pixel_count": 8700,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15390,12 +15264,12 @@
       "matt"
     ],
     "rgb": [
-      208,
-      103,
-      74
+      211,
+      100,
+      73
     ],
-    "hex": "#D0674A",
-    "pixel_count": 10039,
+    "hex": "#D36449",
+    "pixel_count": 8792,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15424,7 +15298,7 @@
       130
     ],
     "hex": "#4C8082",
-    "pixel_count": 10160,
+    "pixel_count": 9025,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15507,12 +15381,12 @@
       "matt"
     ],
     "rgb": [
-      233,
+      232,
       212,
       119
     ],
-    "hex": "#E9D477",
-    "pixel_count": 10404,
+    "hex": "#E8D477",
+    "pixel_count": 8533,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15566,11 +15440,11 @@
     ],
     "rgb": [
       229,
-      174,
-      176
+      173,
+      174
     ],
-    "hex": "#E5AEB0",
-    "pixel_count": 7983,
+    "hex": "#E5ADAE",
+    "pixel_count": 8406,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15594,12 +15468,12 @@
       "matt"
     ],
     "rgb": [
-      244,
+      246,
       146,
-      121
+      124
     ],
-    "hex": "#F49279",
-    "pixel_count": 10908,
+    "hex": "#F6927C",
+    "pixel_count": 10050,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15628,7 +15502,7 @@
       219
     ],
     "hex": "#9ACCDB",
-    "pixel_count": 10100,
+    "pixel_count": 8910,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15653,11 +15527,11 @@
     ],
     "rgb": [
       250,
-      124,
+      126,
       125
     ],
-    "hex": "#FA7C7D",
-    "pixel_count": 8252,
+    "hex": "#FA7E7D",
+    "pixel_count": 8622,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15681,13 +15555,14 @@
       "matt"
     ],
     "rgb": [
-      240,
-      186,
-      130
+      237,
+      159,
+      88
     ],
-    "hex": "#F0BA82",
-    "pixel_count": 10242,
-    "confidence": "measured_dominant_hue"
+    "hex": "#ED9F58",
+    "pixel_count": 4838,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#F0BA82"
   },
   {
     "slug": "panchroma-pla-matte-pastel-peanut",
@@ -15744,7 +15619,7 @@
       202
     ],
     "hex": "#9E93CA",
-    "pixel_count": 8315,
+    "pixel_count": 8646,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15773,7 +15648,7 @@
       91
     ],
     "hex": "#E9575B",
-    "pixel_count": 10248,
+    "pixel_count": 8881,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15802,7 +15677,7 @@
       196
     ],
     "hex": "#5166C4",
-    "pixel_count": 10453,
+    "pixel_count": 9697,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15826,13 +15701,14 @@
       "matt"
     ],
     "rgb": [
-      211,
-      147,
-      103
+      248,
+      165,
+      178
     ],
-    "hex": "#D39367",
-    "pixel_count": 10564,
-    "confidence": "measured_dominant_hue"
+    "hex": "#F8A5B2",
+    "pixel_count": 9173,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#D39367"
   },
   {
     "slug": "panchroma-pla-matte-sapphire-blue",
@@ -15860,7 +15736,7 @@
       180
     ],
     "hex": "#126FB4",
-    "pixel_count": 10910,
+    "pixel_count": 9581,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15884,12 +15760,12 @@
       "matt"
     ],
     "rgb": [
-      245,
+      246,
       217,
-      74
+      72
     ],
-    "hex": "#F5D94A",
-    "pixel_count": 10640,
+    "hex": "#F6D948",
+    "pixel_count": 8921,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15918,7 +15794,7 @@
       168
     ],
     "hex": "#6DCCA8",
-    "pixel_count": 10706,
+    "pixel_count": 9809,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -15947,7 +15823,7 @@
       222
     ],
     "hex": "#37B2DE",
-    "pixel_count": 9962,
+    "pixel_count": 9101,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16002,10 +15878,10 @@
     "rgb": [
       240,
       212,
-      54
+      53
     ],
-    "hex": "#F0D436",
-    "pixel_count": 10884,
+    "hex": "#F0D435",
+    "pixel_count": 9921,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16034,7 +15910,7 @@
       84
     ],
     "hex": "#854354",
-    "pixel_count": 10706,
+    "pixel_count": 9658,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16063,7 +15939,7 @@
       85
     ],
     "hex": "#283A55",
-    "pixel_count": 9345,
+    "pixel_count": 8337,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16145,13 +16021,14 @@
       "glitter"
     ],
     "rgb": [
-      192,
-      158,
-      125
+      250,
+      155,
+      171
     ],
-    "hex": "#C09E7D",
-    "pixel_count": 9858,
-    "confidence": "measured_dominant_hue"
+    "hex": "#FA9BAB",
+    "pixel_count": 8738,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#C09E7D"
   },
   {
     "slug": "panchroma-pla-metallic-silver",
@@ -16179,7 +16056,7 @@
       167
     ],
     "hex": "#9CA0A7",
-    "pixel_count": 5153,
+    "pixel_count": 5152,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16206,7 +16083,7 @@
       71
     ],
     "hex": "#27BE47",
-    "pixel_count": 10548,
+    "pixel_count": 9604,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16233,7 +16110,7 @@
       131
     ],
     "hex": "#DA3C83",
-    "pixel_count": 10708,
+    "pixel_count": 9851,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16283,11 +16160,11 @@
     "finish": [],
     "rgb": [
       248,
-      217,
-      30
+      218,
+      26
     ],
-    "hex": "#F8D91E",
-    "pixel_count": 11104,
+    "hex": "#F8DA1A",
+    "pixel_count": 10093,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16363,13 +16240,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      194,
-      145,
-      121
+      234,
+      179,
+      198
     ],
-    "hex": "#C29179",
-    "pixel_count": 10225,
-    "confidence": "measured_dominant_hue"
+    "hex": "#EAB3C6",
+    "pixel_count": 9286,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#C29179"
   },
   {
     "slug": "panchroma-pla-polymaker-teal",
@@ -16395,7 +16273,7 @@
       171
     ],
     "hex": "#70BDAB",
-    "pixel_count": 10065,
+    "pixel_count": 9329,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16422,7 +16300,7 @@
       171
     ],
     "hex": "#715AAB",
-    "pixel_count": 10167,
+    "pixel_count": 9396,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16444,12 +16322,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      212,
+      213,
       80,
       61
     ],
-    "hex": "#D4503D",
-    "pixel_count": 10590,
+    "hex": "#D5503D",
+    "pixel_count": 9590,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16476,7 +16354,7 @@
       42
     ],
     "hex": "#29292A",
-    "pixel_count": 7899,
+    "pixel_count": 7849,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16503,7 +16381,7 @@
       140
     ],
     "hex": "#0E358C",
-    "pixel_count": 10159,
+    "pixel_count": 10077,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16585,7 +16463,7 @@
       100
     ],
     "hex": "#3FA464",
-    "pixel_count": 10248,
+    "pixel_count": 10156,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16641,7 +16519,7 @@
       190
     ],
     "hex": "#4BB5BE",
-    "pixel_count": 10342,
+    "pixel_count": 10285,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16699,7 +16577,7 @@
       91
     ],
     "hex": "#1A375B",
-    "pixel_count": 10120,
+    "pixel_count": 10038,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16728,7 +16606,7 @@
       47
     ],
     "hex": "#4C4E2F",
-    "pixel_count": 9886,
+    "pixel_count": 9877,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16757,7 +16635,7 @@
       42
     ],
     "hex": "#AB282A",
-    "pixel_count": 10340,
+    "pixel_count": 10245,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16786,7 +16664,7 @@
       35
     ],
     "hex": "#222223",
-    "pixel_count": 8370,
+    "pixel_count": 8300,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16874,7 +16752,7 @@
       92
     ],
     "hex": "#4DA45C",
-    "pixel_count": 10373,
+    "pixel_count": 10309,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -16932,7 +16810,7 @@
       37
     ],
     "hex": "#D52425",
-    "pixel_count": 10344,
+    "pixel_count": 10226,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17019,7 +16897,7 @@
       185
     ],
     "hex": "#E5A8B9",
-    "pixel_count": 10467,
+    "pixel_count": 10048,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17048,7 +16926,7 @@
       185
     ],
     "hex": "#1C60B9",
-    "pixel_count": 10472,
+    "pixel_count": 10468,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17072,12 +16950,12 @@
       "matt"
     ],
     "rgb": [
-      243,
+      244,
       195,
       51
     ],
-    "hex": "#F3C333",
-    "pixel_count": 10906,
+    "hex": "#F4C333",
+    "pixel_count": 9456,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17160,7 +17038,7 @@
       191
     ],
     "hex": "#3DB9BF",
-    "pixel_count": 10290,
+    "pixel_count": 10197,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17187,7 +17065,7 @@
       18
     ],
     "hex": "#D72312",
-    "pixel_count": 10393,
+    "pixel_count": 10224,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17216,7 +17094,7 @@
       68
     ],
     "hex": "#374744",
-    "pixel_count": 9877,
+    "pixel_count": 9874,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17245,7 +17123,7 @@
       86
     ],
     "hex": "#544056",
-    "pixel_count": 9009,
+    "pixel_count": 9003,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17303,7 +17181,7 @@
       126
     ],
     "hex": "#58677E",
-    "pixel_count": 9923,
+    "pixel_count": 9920,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17330,7 +17208,7 @@
       135
     ],
     "hex": "#7A7D87",
-    "pixel_count": 9027,
+    "pixel_count": 9026,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17380,12 +17258,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      236,
+      237,
       213,
       50
     ],
-    "hex": "#ECD532",
-    "pixel_count": 10849,
+    "hex": "#EDD532",
+    "pixel_count": 10079,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17410,11 +17288,11 @@
     ],
     "rgb": [
       55,
-      57,
+      58,
       56
     ],
-    "hex": "#373938",
-    "pixel_count": 2769,
+    "hex": "#373A38",
+    "pixel_count": 2706,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17443,7 +17321,7 @@
       200
     ],
     "hex": "#2984C8",
-    "pixel_count": 9637,
+    "pixel_count": 8429,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17472,7 +17350,7 @@
       91
     ],
     "hex": "#4FA15B",
-    "pixel_count": 11290,
+    "pixel_count": 9651,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17501,7 +17379,7 @@
       141
     ],
     "hex": "#84878D",
-    "pixel_count": 5730,
+    "pixel_count": 5726,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17559,7 +17437,7 @@
       185
     ],
     "hex": "#9273B9",
-    "pixel_count": 10541,
+    "pixel_count": 9235,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17584,11 +17462,11 @@
     ],
     "rgb": [
       190,
-      37,
+      38,
       32
     ],
-    "hex": "#BE2520",
-    "pixel_count": 11355,
+    "hex": "#BE2620",
+    "pixel_count": 9927,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17617,7 +17495,7 @@
       176
     ],
     "hex": "#4BB0B0",
-    "pixel_count": 11216,
+    "pixel_count": 9754,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17671,12 +17549,12 @@
       "satin"
     ],
     "rgb": [
-      244,
+      245,
       200,
-      10
+      9
     ],
-    "hex": "#F4C80A",
-    "pixel_count": 11142,
+    "hex": "#F5C809",
+    "pixel_count": 9548,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17700,13 +17578,14 @@
       "glitter"
     ],
     "rgb": [
-      139,
-      106,
-      62
+      250,
+      122,
+      125
     ],
-    "hex": "#8B6A3E",
-    "pixel_count": 9411,
-    "confidence": "measured_dominant_hue"
+    "hex": "#FA7A7D",
+    "pixel_count": 8352,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#8B6A3E"
   },
   {
     "slug": "panchroma-pla-starlight-comet",
@@ -17729,13 +17608,14 @@
       "glitter"
     ],
     "rgb": [
-      141,
-      106,
-      68
+      249,
+      122,
+      125
     ],
-    "hex": "#8D6A44",
-    "pixel_count": 9686,
-    "confidence": "measured_dominant_hue"
+    "hex": "#F97A7D",
+    "pixel_count": 8602,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#8D6A44"
   },
   {
     "slug": "panchroma-pla-starlight-jupiter",
@@ -17758,13 +17638,14 @@
       "glitter"
     ],
     "rgb": [
-      131,
-      87,
-      41
+      155,
+      106,
+      54
     ],
-    "hex": "#835729",
-    "pixel_count": 9847,
-    "confidence": "measured_dominant_hue"
+    "hex": "#9B6A36",
+    "pixel_count": 5479,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#835729"
   },
   {
     "slug": "panchroma-pla-starlight-mars",
@@ -17787,12 +17668,12 @@
       "glitter"
     ],
     "rgb": [
-      157,
-      55,
-      50
+      158,
+      57,
+      51
     ],
-    "hex": "#9D3732",
-    "pixel_count": 10623,
+    "hex": "#9E3933",
+    "pixel_count": 9255,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17816,12 +17697,12 @@
       "glitter"
     ],
     "rgb": [
-      238,
+      239,
       117,
       119
     ],
-    "hex": "#EE7577",
-    "pixel_count": 8457,
+    "hex": "#EF7577",
+    "pixel_count": 8654,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17845,13 +17726,14 @@
       "glitter"
     ],
     "rgb": [
-      85,
-      59,
-      30
+      247,
+      120,
+      122
     ],
-    "hex": "#553B1E",
-    "pixel_count": 8299,
-    "confidence": "measured_dominant_hue"
+    "hex": "#F7787A",
+    "pixel_count": 6414,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#553B1E"
   },
   {
     "slug": "panchroma-pla-starlight-midnight",
@@ -17879,7 +17761,7 @@
       76
     ],
     "hex": "#2C3E4C",
-    "pixel_count": 8981,
+    "pixel_count": 7874,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17903,13 +17785,15 @@
       "glitter"
     ],
     "rgb": [
-      242,
-      117,
-      121
+      165,
+      134,
+      163
     ],
-    "hex": "#F27579",
-    "pixel_count": 7678,
-    "confidence": "measured_dominant_hue"
+    "hex": "#A586A3",
+    "pixel_count": 7887,
+    "confidence": "manual_override",
+    "measured_hex": "#F27578",
+    "previous_hex": "#F27579"
   },
   {
     "slug": "panchroma-pla-starlight-neptune",
@@ -17937,7 +17821,7 @@
       121
     ],
     "hex": "#1E5C79",
-    "pixel_count": 10178,
+    "pixel_count": 9184,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17966,7 +17850,7 @@
       230
     ],
     "hex": "#4772E6",
-    "pixel_count": 10340,
+    "pixel_count": 9674,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -17990,13 +17874,15 @@
       "glitter"
     ],
     "rgb": [
-      139,
-      103,
-      60
+      85,
+      131,
+      161
     ],
-    "hex": "#8B673C",
-    "pixel_count": 9817,
-    "confidence": "measured_dominant_hue"
+    "hex": "#5583A1",
+    "pixel_count": 8772,
+    "confidence": "manual_override",
+    "measured_hex": "#FA7C7D",
+    "previous_hex": "#8B673C"
   },
   {
     "slug": "panchroma-pla-steel-grey",
@@ -18022,7 +17908,7 @@
       130
     ],
     "hex": "#7E7F82",
-    "pixel_count": 4752,
+    "pixel_count": 4741,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -18049,7 +17935,7 @@
       164
     ],
     "hex": "#3D7FA4",
-    "pixel_count": 10093,
+    "pixel_count": 9331,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -18099,12 +17985,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      197,
+      198,
       72,
       58
     ],
-    "hex": "#C5483A",
-    "pixel_count": 10616,
+    "hex": "#C6483A",
+    "pixel_count": 9578,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -18126,12 +18012,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      240,
-      204,
-      89
+      242,
+      206,
+      84
     ],
-    "hex": "#F0CC59",
-    "pixel_count": 10658,
+    "hex": "#F2CE54",
+    "pixel_count": 8853,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -18888,7 +18774,7 @@
       43
     ],
     "hex": "#29292B",
-    "pixel_count": 1891,
+    "pixel_count": 1846,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -18942,7 +18828,7 @@
       137
     ],
     "hex": "#383389",
-    "pixel_count": 3573,
+    "pixel_count": 3836,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -19158,7 +19044,7 @@
       132
     ],
     "hex": "#6F7484",
-    "pixel_count": 2337,
+    "pixel_count": 2335,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -19263,12 +19149,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      217,
+      221,
       66,
       48
     ],
-    "hex": "#D94230",
-    "pixel_count": 10759,
+    "hex": "#DD4230",
+    "pixel_count": 3914,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -19322,7 +19208,7 @@
       164
     ],
     "hex": "#B0ABA4",
-    "pixel_count": 3150,
+    "pixel_count": 3148,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -19540,7 +19426,7 @@
       34
     ],
     "hex": "#212122",
-    "pixel_count": 1793,
+    "pixel_count": 1755,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -19567,7 +19453,7 @@
       48
     ],
     "hex": "#2E2F30",
-    "pixel_count": 1740,
+    "pixel_count": 1647,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -19594,7 +19480,7 @@
       35
     ],
     "hex": "#222223",
-    "pixel_count": 1711,
+    "pixel_count": 1671,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -19675,7 +19561,7 @@
       133
     ],
     "hex": "#1B3B85",
-    "pixel_count": 10550,
+    "pixel_count": 3505,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -19702,7 +19588,7 @@
       110
     ],
     "hex": "#202E6E",
-    "pixel_count": 9650,
+    "pixel_count": 3692,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -20323,7 +20209,7 @@
       75
     ],
     "hex": "#25354B",
-    "pixel_count": 2914,
+    "pixel_count": 3035,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -20350,7 +20236,7 @@
       67
     ],
     "hex": "#415743",
-    "pixel_count": 2848,
+    "pixel_count": 3026,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -20372,12 +20258,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      71,
-      73,
-      74
+      72,
+      74,
+      76
     ],
-    "hex": "#47494A",
-    "pixel_count": 2073,
+    "hex": "#484A4C",
+    "pixel_count": 2006,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -20426,13 +20312,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      42,
-      70,
-      72
+      66,
+      48,
+      47
     ],
-    "hex": "#2A4648",
-    "pixel_count": 2596,
-    "confidence": "measured_dominant_hue"
+    "hex": "#42302F",
+    "pixel_count": 2734,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#2A4648"
   },
   {
     "slug": "petg-electric-blue",
@@ -20458,7 +20345,7 @@
       236
     ],
     "hex": "#118EEC",
-    "pixel_count": 10019,
+    "pixel_count": 3649,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -20507,12 +20394,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      157,
-      43,
-      45
+      162,
+      41,
+      46
     ],
-    "hex": "#9D2B2D",
-    "pixel_count": 10429,
+    "hex": "#A2292E",
+    "pixel_count": 3812,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -20566,7 +20453,7 @@
       92
     ],
     "hex": "#12735C",
-    "pixel_count": 9722,
+    "pixel_count": 3548,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -20647,7 +20534,7 @@
       61
     ],
     "hex": "#15BC3D",
-    "pixel_count": 10137,
+    "pixel_count": 3339,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -20674,7 +20561,7 @@
       116
     ],
     "hex": "#686674",
-    "pixel_count": 2061,
+    "pixel_count": 2059,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -20750,12 +20637,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      163,
-      169,
+      164,
+      170,
       168
     ],
-    "hex": "#A3A9A8",
-    "pixel_count": 2375,
+    "hex": "#A4AAA8",
+    "pixel_count": 2362,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -22215,7 +22102,7 @@
       51
     ],
     "hex": "#E7F633",
-    "pixel_count": 11550,
+    "pixel_count": 3623,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -22567,7 +22454,7 @@
       109
     ],
     "hex": "#E3476D",
-    "pixel_count": 3619,
+    "pixel_count": 4210,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -22887,8 +22774,9 @@
     ],
     "hex": "#FFFFFD",
     "pixel_count": 282,
-    "confidence": "measured_dominant_hue",
-    "pre_lift_hex": "#FAEEDF"
+    "confidence": "manual_override",
+    "measured_hex": "#FAEEDF",
+    "pre_lift_hex": "#F2E1CB"
   },
   {
     "slug": "petg-matte-almond-yellow",
@@ -22911,13 +22799,14 @@
       "matt"
     ],
     "rgb": [
-      192,
-      163,
-      126
+      253,
+      244,
+      192
     ],
-    "hex": "#C0A37E",
-    "pixel_count": 10703,
-    "confidence": "measured_dominant_hue"
+    "hex": "#FDF4C0",
+    "pixel_count": 2362,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#C0A37E"
   },
   {
     "slug": "petg-matte-apricot",
@@ -22940,13 +22829,14 @@
       "matt"
     ],
     "rgb": [
-      199,
-      152,
-      112
+      208,
+      156,
+      90
     ],
-    "hex": "#C79870",
-    "pixel_count": 11253,
-    "confidence": "measured_dominant_hue"
+    "hex": "#D09C5A",
+    "pixel_count": 1532,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#C79870"
   },
   {
     "slug": "petg-matte-concrete-grey",
@@ -22974,7 +22864,7 @@
       177
     ],
     "hex": "#B9B5B1",
-    "pixel_count": 2102,
+    "pixel_count": 2097,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -22998,12 +22888,12 @@
       "matt"
     ],
     "rgb": [
-      94,
-      98,
+      95,
+      99,
       109
     ],
-    "hex": "#5E626D",
-    "pixel_count": 2053,
+    "hex": "#5F636D",
+    "pixel_count": 2013,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -23032,7 +22922,7 @@
       215
     ],
     "hex": "#89C8D7",
-    "pixel_count": 5204,
+    "pixel_count": 5388,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -23090,7 +22980,7 @@
       197
     ],
     "hex": "#C79BC5",
-    "pixel_count": 4826,
+    "pixel_count": 5428,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -23115,11 +23005,11 @@
     ],
     "rgb": [
       176,
-      178,
+      177,
       128
     ],
-    "hex": "#B0B280",
-    "pixel_count": 4225,
+    "hex": "#B0B180",
+    "pixel_count": 4390,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -23148,7 +23038,7 @@
       180
     ],
     "hex": "#9DD5B4",
-    "pixel_count": 4823,
+    "pixel_count": 4982,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -23172,13 +23062,14 @@
       "matt"
     ],
     "rgb": [
-      186,
-      147,
-      118
+      230,
+      174,
+      172
     ],
-    "hex": "#BA9376",
-    "pixel_count": 10711,
-    "confidence": "measured_dominant_hue"
+    "hex": "#E6AEAC",
+    "pixel_count": 4816,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#BA9376"
   },
   {
     "slug": "petg-matte-white",
@@ -23691,13 +23582,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      204,
-      168,
-      138
+      184,
+      111,
+      92
     ],
-    "hex": "#CCA88A",
-    "pixel_count": 11304,
-    "confidence": "measured_dominant_hue"
+    "hex": "#B86F5C",
+    "pixel_count": 4118,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#CCA88A"
   },
   {
     "slug": "petg-plasma-purple",
@@ -24156,7 +24048,7 @@
       198
     ],
     "hex": "#8A61C6",
-    "pixel_count": 3472,
+    "pixel_count": 3857,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -24183,7 +24075,7 @@
       105
     ],
     "hex": "#522969",
-    "pixel_count": 3395,
+    "pixel_count": 3860,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -24232,12 +24124,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      215,
+      218,
       58,
-      63
+      65
     ],
-    "hex": "#D73A3F",
-    "pixel_count": 10654,
+    "hex": "#DA3A41",
+    "pixel_count": 4100,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -24259,12 +24151,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      191,
-      51,
-      35
+      201,
+      54,
+      40
     ],
-    "hex": "#BF3323",
-    "pixel_count": 10970,
+    "hex": "#C93628",
+    "pixel_count": 3862,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -24286,12 +24178,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      213,
+      216,
       58,
-      63
+      64
     ],
-    "hex": "#D53A3F",
-    "pixel_count": 10675,
+    "hex": "#D83A40",
+    "pixel_count": 4175,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -24428,7 +24320,7 @@
       29
     ],
     "hex": "#1C1C1D",
-    "pixel_count": 1138,
+    "pixel_count": 1108,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -24533,10 +24425,10 @@
     "rgb": [
       148,
       152,
-      153
+      154
     ],
-    "hex": "#949899",
-    "pixel_count": 2303,
+    "hex": "#94989A",
+    "pixel_count": 2294,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -24563,7 +24455,7 @@
       144
     ],
     "hex": "#938B90",
-    "pixel_count": 2817,
+    "pixel_count": 2806,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -25024,7 +24916,7 @@
       166
     ],
     "hex": "#1EAEA6",
-    "pixel_count": 10775,
+    "pixel_count": 3698,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -25295,13 +25187,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      163,
-      92,
-      39
+      251,
+      213,
+      57
     ],
-    "hex": "#A35C27",
-    "pixel_count": 10962,
-    "confidence": "measured_dominant_hue"
+    "hex": "#FBD539",
+    "pixel_count": 3390,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#A35C27"
   },
   {
     "slug": "petg-yellow-12",
@@ -25322,12 +25215,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      241,
-      185,
-      32
+      243,
+      187,
+      33
     ],
-    "hex": "#F1B920",
-    "pixel_count": 10567,
+    "hex": "#F3BB21",
+    "pixel_count": 3470,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -25430,12 +25323,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      243,
-      181,
-      32
+      246,
+      186,
+      34
     ],
-    "hex": "#F3B520",
-    "pixel_count": 10567,
+    "hex": "#F6BA22",
+    "pixel_count": 3502,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -25998,13 +25891,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      190,
-      149,
-      106
+      225,
+      212,
+      140
     ],
-    "hex": "#BE956A",
-    "pixel_count": 10839,
-    "confidence": "measured_dominant_hue"
+    "hex": "#E1D48C",
+    "pixel_count": 4596,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#BE956A"
   },
   {
     "slug": "pla-anthracite",
@@ -26079,13 +25973,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      190,
-      129,
-      64
+      224,
+      141,
+      55
     ],
-    "hex": "#BE8140",
-    "pixel_count": 10527,
-    "confidence": "measured_dominant_hue"
+    "hex": "#E08D37",
+    "pixel_count": 4670,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#BE8140"
   },
   {
     "slug": "pla-aqua",
@@ -26111,7 +26006,7 @@
       166
     ],
     "hex": "#229CA6",
-    "pixel_count": 6048,
+    "pixel_count": 3687,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -26165,7 +26060,7 @@
       202
     ],
     "hex": "#71BCCA",
-    "pixel_count": 5165,
+    "pixel_count": 5253,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -26214,13 +26109,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      173,
-      137,
-      100
+      218,
+      141,
+      136
     ],
-    "hex": "#AD8964",
-    "pixel_count": 9944,
-    "confidence": "measured_dominant_hue"
+    "hex": "#DA8D88",
+    "pixel_count": 5001,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#AD8964"
   },
   {
     "slug": "pla-banana-yellow-pastel",
@@ -26327,7 +26223,7 @@
       187
     ],
     "hex": "#27B1BB",
-    "pixel_count": 9912,
+    "pixel_count": 3542,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -26432,10 +26328,10 @@
     "rgb": [
       34,
       35,
-      34
+      35
     ],
-    "hex": "#222322",
-    "pixel_count": 2760,
+    "hex": "#222323",
+    "pixel_count": 2742,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -26516,7 +26412,7 @@
       188
     ],
     "hex": "#2844BC",
-    "pixel_count": 9816,
+    "pixel_count": 9707,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -26815,7 +26711,7 @@
       166
     ],
     "hex": "#A9A7A6",
-    "pixel_count": 4430,
+    "pixel_count": 4424,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -26896,7 +26792,7 @@
       39
     ],
     "hex": "#731B27",
-    "pixel_count": 9664,
+    "pixel_count": 3420,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -26950,7 +26846,7 @@
       189
     ],
     "hex": "#9958BD",
-    "pixel_count": 3437,
+    "pixel_count": 3945,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -27004,7 +26900,7 @@
       55
     ],
     "hex": "#0DA437",
-    "pixel_count": 9868,
+    "pixel_count": 9769,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -27113,7 +27009,7 @@
       223
     ],
     "hex": "#5CAEDF",
-    "pixel_count": 9689,
+    "pixel_count": 9537,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -27275,7 +27171,7 @@
       183
     ],
     "hex": "#E6BEB7",
-    "pixel_count": 9569,
+    "pixel_count": 9349,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -27302,7 +27198,7 @@
       113
     ],
     "hex": "#BD1E71",
-    "pixel_count": 9812,
+    "pixel_count": 9477,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -27356,7 +27252,7 @@
       56
     ],
     "hex": "#D43938",
-    "pixel_count": 10782,
+    "pixel_count": 3536,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -27383,7 +27279,7 @@
       189
     ],
     "hex": "#CBCABD",
-    "pixel_count": 8306,
+    "pixel_count": 8305,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -27488,12 +27384,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      243,
-      204,
+      244,
+      206,
       32
     ],
-    "hex": "#F3CC20",
-    "pixel_count": 10731,
+    "hex": "#F4CE20",
+    "pixel_count": 4085,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -27623,13 +27519,15 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      226,
-      184,
-      131
+      212,
+      189,
+      149
     ],
-    "hex": "#E2B883",
+    "hex": "#D4BD95",
     "pixel_count": 11044,
-    "confidence": "measured_dominant_hue"
+    "confidence": "manual_override",
+    "measured_hex": "#E2B883",
+    "previous_hex": "#E2B883"
   },
   {
     "slug": "pla-beige-5",
@@ -27866,12 +27764,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
+      22,
       21,
-      21,
-      21
+      22
     ],
-    "hex": "#151515",
-    "pixel_count": 1117,
+    "hex": "#161516",
+    "pixel_count": 1080,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -27979,7 +27877,7 @@
       187
     ],
     "hex": "#243DBB",
-    "pixel_count": 10048,
+    "pixel_count": 2864,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -28818,7 +28716,7 @@
       231
     ],
     "hex": "#32A5E7",
-    "pixel_count": 9791,
+    "pixel_count": 9673,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -28845,7 +28743,7 @@
       121
     ],
     "hex": "#D33D79",
-    "pixel_count": 9732,
+    "pixel_count": 9330,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -28900,7 +28798,7 @@
       24
     ],
     "hex": "#F5DC18",
-    "pixel_count": 10099,
+    "pixel_count": 7818,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -29144,7 +29042,7 @@
       72
     ],
     "hex": "#212A48",
-    "pixel_count": 2907,
+    "pixel_count": 3122,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -29247,12 +29145,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      127,
+      128,
       34,
       36
     ],
-    "hex": "#7F2224",
-    "pixel_count": 10383,
+    "hex": "#802224",
+    "pixel_count": 3132,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -29680,7 +29578,7 @@
       73
     ],
     "hex": "#1C9F49",
-    "pixel_count": 10659,
+    "pixel_count": 5061,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -29707,7 +29605,7 @@
       156
     ],
     "hex": "#938B9C",
-    "pixel_count": 1362,
+    "pixel_count": 1360,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -29761,7 +29659,7 @@
       47
     ],
     "hex": "#10232F",
-    "pixel_count": 1304,
+    "pixel_count": 1420,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30031,7 +29929,7 @@
       193
     ],
     "hex": "#5892C1",
-    "pixel_count": 10221,
+    "pixel_count": 5137,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30516,10 +30414,10 @@
     "rgb": [
       148,
       149,
-      144
+      145
     ],
-    "hex": "#949590",
-    "pixel_count": 4048,
+    "hex": "#949591",
+    "pixel_count": 4044,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30546,7 +30444,7 @@
       80
     ],
     "hex": "#A74F50",
-    "pixel_count": 9786,
+    "pixel_count": 9124,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30573,7 +30471,7 @@
       103
     ],
     "hex": "#255067",
-    "pixel_count": 9764,
+    "pixel_count": 9104,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30627,7 +30525,7 @@
       68
     ],
     "hex": "#414044",
-    "pixel_count": 7676,
+    "pixel_count": 7668,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30654,7 +30552,7 @@
       94
     ],
     "hex": "#595A5E",
-    "pixel_count": 3624,
+    "pixel_count": 3618,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30681,7 +30579,7 @@
       50
     ],
     "hex": "#302F32",
-    "pixel_count": 10133,
+    "pixel_count": 10095,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30708,7 +30606,7 @@
       139
     ],
     "hex": "#8A8C8B",
-    "pixel_count": 4089,
+    "pixel_count": 4083,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30789,7 +30687,7 @@
       153
     ],
     "hex": "#427699",
-    "pixel_count": 9771,
+    "pixel_count": 9112,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30818,7 +30716,7 @@
       61
     ],
     "hex": "#3B393D",
-    "pixel_count": 9772,
+    "pixel_count": 9752,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30845,7 +30743,7 @@
       91
     ],
     "hex": "#2B3B5B",
-    "pixel_count": 9743,
+    "pixel_count": 9086,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30874,7 +30772,7 @@
       50
     ],
     "hex": "#302F32",
-    "pixel_count": 10133,
+    "pixel_count": 10095,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30931,7 +30829,7 @@
       76
     ],
     "hex": "#2A744C",
-    "pixel_count": 9740,
+    "pixel_count": 9076,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30958,7 +30856,7 @@
       150
     ],
     "hex": "#126396",
-    "pixel_count": 9844,
+    "pixel_count": 9187,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -30980,13 +30878,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      243,
-      207,
-      5
+      98,
+      89,
+      40
     ],
-    "hex": "#F3CF05",
-    "pixel_count": 9710,
-    "confidence": "measured_dominant_hue"
+    "hex": "#625928",
+    "pixel_count": 9045,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#F3CF05"
   },
   {
     "slug": "pla-high-speed-pro-traffic-red",
@@ -31012,7 +30911,7 @@
       33
     ],
     "hex": "#AC2721",
-    "pixel_count": 9816,
+    "pixel_count": 9156,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -31094,7 +30993,7 @@
       72
     ],
     "hex": "#185B48",
-    "pixel_count": 9800,
+    "pixel_count": 9157,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -31121,7 +31020,7 @@
       134
     ],
     "hex": "#223E86",
-    "pixel_count": 9799,
+    "pixel_count": 9137,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -31311,7 +31210,7 @@
       81
     ],
     "hex": "#185951",
-    "pixel_count": 10356,
+    "pixel_count": 4748,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -31333,12 +31232,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      27,
+      26,
       27,
       28
     ],
-    "hex": "#1B1B1C",
-    "pixel_count": 1132,
+    "hex": "#1A1B1C",
+    "pixel_count": 1087,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -31360,12 +31259,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      131,
-      128,
+      132,
+      129,
       130
     ],
-    "hex": "#838082",
-    "pixel_count": 1969,
+    "hex": "#848182",
+    "pixel_count": 1960,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -31772,7 +31671,7 @@
       158
     ],
     "hex": "#1ABD9E",
-    "pixel_count": 10378,
+    "pixel_count": 5321,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -31907,7 +31806,7 @@
       223
     ],
     "hex": "#1C95DF",
-    "pixel_count": 10839,
+    "pixel_count": 3346,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -32042,7 +31941,7 @@
       184
     ],
     "hex": "#BD84B8",
-    "pixel_count": 5298,
+    "pixel_count": 5491,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -32371,196 +32270,6 @@
     "confidence": "measured_dominant_hue"
   },
   {
-    "slug": "pla-luminous-blue-1",
-    "brand": "GEEETECH",
-    "material": "PLA",
-    "color_name": "Luminous Blue",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/geeetech/pla-luminous-blue-1",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/21968_b5b40132.128x128.jpg",
-    "local_image": "3djake-pla-luminous-blue-1.jpg",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "GEEETECH PLA Luminous Blue, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      32,
-      86,
-      166
-    ],
-    "hex": "#2056A6",
-    "pixel_count": 4838,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "pla-luminous-green-1",
-    "brand": "GEEETECH",
-    "material": "PLA",
-    "color_name": "Luminous Green",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/geeetech/pla-luminous-green-1",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/21969_42244a45.128x128.jpg",
-    "local_image": "3djake-pla-luminous-green-1.jpg",
-    "availability": "PreOrder",
-    "stock": "Na objednávku",
-    "title": "GEEETECH PLA Luminous Green, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      60,
-      158,
-      81
-    ],
-    "hex": "#3C9E51",
-    "pixel_count": 5211,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "pla-luminous-orange",
-    "brand": "GEEETECH",
-    "material": "PLA",
-    "color_name": "Luminous Orange",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/geeetech/pla-luminous-orange",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/66769_1736411855677f8acfcebe4.128x128.jpg",
-    "local_image": "3djake-pla-luminous-orange.jpg",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "GEEETECH PLA Luminous Orange, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      201,
-      202,
-      200
-    ],
-    "hex": "#C9CAC8",
-    "pixel_count": 10581,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "pla-luminous-purple",
-    "brand": "GEEETECH",
-    "material": "PLA",
-    "color_name": "Luminous Purple",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/geeetech/pla-luminous-purple",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/66739_1736411611677f89dbd8944.128x128.jpg",
-    "local_image": "3djake-pla-luminous-purple.jpg",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "GEEETECH PLA Luminous Purple, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      181,
-      184,
-      182
-    ],
-    "hex": "#B5B8B6",
-    "pixel_count": 10813,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "pla-luminous-rose-red",
-    "brand": "GEEETECH",
-    "material": "PLA",
-    "color_name": "Luminous Rose Red",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/geeetech/pla-luminous-rose-red",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/66724_1736411508677f8974ef394.128x128.jpg",
-    "local_image": "3djake-pla-luminous-rose-red.jpg",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "GEEETECH PLA Luminous Rose Red, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      210,
-      210,
-      211
-    ],
-    "hex": "#D2D2D3",
-    "pixel_count": 10796,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "pla-luminous-white",
-    "brand": "GEEETECH",
-    "material": "PLA",
-    "color_name": "Luminous White",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/geeetech/pla-luminous-white",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/66754_1736411726677f8a4ed0e47.128x128.jpg",
-    "local_image": "3djake-pla-luminous-white.jpg",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "GEEETECH PLA Luminous White, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      255,
-      255,
-      255
-    ],
-    "hex": "#FFFFFF",
-    "pixel_count": 1182,
-    "confidence": "measured_dominant_hue",
-    "pre_lift_hex": "#C7CBC9"
-  },
-  {
-    "slug": "pla-luminous-yellow",
-    "brand": "GEEETECH",
-    "material": "PLA",
-    "color_name": "Luminous Yellow",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/geeetech/pla-luminous-yellow",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/66784_1736411996677f8b5c9d67f.128x128.jpg",
-    "local_image": "3djake-pla-luminous-yellow.jpg",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "GEEETECH PLA Luminous Yellow, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      198,
-      200,
-      196
-    ],
-    "hex": "#C6C8C4",
-    "pixel_count": 10856,
-    "confidence": "measured_dominant_hue"
-  },
-  {
     "slug": "pla-lumos-litho-white",
     "brand": "AzureFilm",
     "material": "PLA",
@@ -32639,7 +32348,7 @@
       24
     ],
     "hex": "#191918",
-    "pixel_count": 1826,
+    "pixel_count": 1779,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -32721,7 +32430,7 @@
       74
     ],
     "hex": "#D0284A",
-    "pixel_count": 2715,
+    "pixel_count": 3101,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -32829,7 +32538,7 @@
       137
     ],
     "hex": "#4C5889",
-    "pixel_count": 3100,
+    "pixel_count": 3393,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -32905,13 +32614,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      129,
-      81,
-      81
+      179,
+      132,
+      120
     ],
-    "hex": "#815151",
-    "pixel_count": 2340,
-    "confidence": "measured_dominant_hue"
+    "hex": "#B38478",
+    "pixel_count": 3462,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#815151"
   },
   {
     "slug": "pla-matcha-green",
@@ -32937,7 +32647,7 @@
       86
     ],
     "hex": "#949A56",
-    "pixel_count": 7115,
+    "pixel_count": 4993,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -32961,13 +32671,14 @@
       "matt"
     ],
     "rgb": [
-      181,
-      143,
-      105
+      235,
+      224,
+      175
     ],
-    "hex": "#B58F69",
-    "pixel_count": 9961,
-    "confidence": "measured_dominant_hue"
+    "hex": "#EBE0AF",
+    "pixel_count": 2394,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#B58F69"
   },
   {
     "slug": "pla-matte-army-green",
@@ -33135,12 +32846,12 @@
       "matt"
     ],
     "rgb": [
-      35,
+      34,
       36,
       36
     ],
-    "hex": "#232424",
-    "pixel_count": 1596,
+    "hex": "#222424",
+    "pixel_count": 1553,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -33343,7 +33054,7 @@
       77
     ],
     "hex": "#353B4D",
-    "pixel_count": 3027,
+    "pixel_count": 4332,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -33483,12 +33194,12 @@
       "matt"
     ],
     "rgb": [
-      223,
-      58,
-      45
+      211,
+      64,
+      48
     ],
-    "hex": "#DF3A2D",
-    "pixel_count": 2524,
+    "hex": "#D34030",
+    "pixel_count": 3372,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -34418,7 +34129,7 @@
       217
     ],
     "hex": "#90C8D9",
-    "pixel_count": 2795,
+    "pixel_count": 2948,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -34500,13 +34211,14 @@
       "matt"
     ],
     "rgb": [
-      129,
-      88,
-      83
+      170,
+      116,
+      99
     ],
-    "hex": "#815853",
-    "pixel_count": 2749,
-    "confidence": "measured_dominant_hue"
+    "hex": "#AA7463",
+    "pixel_count": 3073,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#815853"
   },
   {
     "slug": "pla-matte-matcha-green",
@@ -34534,7 +34246,7 @@
       123
     ],
     "hex": "#B8C97B",
-    "pixel_count": 2403,
+    "pixel_count": 2588,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -34651,7 +34363,7 @@
       153
     ],
     "hex": "#84B999",
-    "pixel_count": 2712,
+    "pixel_count": 2948,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -34680,7 +34392,7 @@
       89
     ],
     "hex": "#275459",
-    "pixel_count": 2492,
+    "pixel_count": 2565,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -34709,7 +34421,7 @@
       125
     ],
     "hex": "#C37A7D",
-    "pixel_count": 2586,
+    "pixel_count": 2748,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -35052,13 +34764,14 @@
       "matt"
     ],
     "rgb": [
-      244,
-      186,
-      142
+      170,
+      84,
+      48
     ],
-    "hex": "#F4BA8E",
-    "pixel_count": 10802,
-    "confidence": "measured_dominant_hue"
+    "hex": "#AA5430",
+    "pixel_count": 3611,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#F4BA8E"
   },
   {
     "slug": "pla-matte-pink",
@@ -35406,7 +35119,7 @@
       100
     ],
     "hex": "#E35564",
-    "pixel_count": 3190,
+    "pixel_count": 4470,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -35488,12 +35201,12 @@
       "matt"
     ],
     "rgb": [
-      192,
-      67,
-      31
+      203,
+      71,
+      33
     ],
-    "hex": "#C0431F",
-    "pixel_count": 10861,
+    "hex": "#CB4721",
+    "pixel_count": 3466,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -35551,7 +35264,7 @@
       119
     ],
     "hex": "#185B77",
-    "pixel_count": 9785,
+    "pixel_count": 9771,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -36023,13 +35736,14 @@
       "glitter"
     ],
     "rgb": [
-      221,
-      184,
-      147
+      234,
+      219,
+      201
     ],
-    "hex": "#DDB893",
-    "pixel_count": 9123,
-    "confidence": "measured_dominant_hue"
+    "hex": "#EADBC9",
+    "pixel_count": 656,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#DDB893"
   },
   {
     "slug": "pla-metal-gold",
@@ -36251,7 +35965,7 @@
       165
     ],
     "hex": "#81CAA5",
-    "pixel_count": 5038,
+    "pixel_count": 5160,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -37400,11 +37114,11 @@
     "finish": [],
     "rgb": [
       173,
-      127,
-      76
+      123,
+      66
     ],
-    "hex": "#AD7F4C",
-    "pixel_count": 10421,
+    "hex": "#AD7B42",
+    "pixel_count": 5576,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -37431,7 +37145,7 @@
       45
     ],
     "hex": "#29AD2D",
-    "pixel_count": 10536,
+    "pixel_count": 4035,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -37630,7 +37344,7 @@
       41
     ],
     "hex": "#0D3729",
-    "pixel_count": 2016,
+    "pixel_count": 2160,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -37733,13 +37447,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      217,
-      187,
-      148
+      235,
+      112,
+      144
     ],
-    "hex": "#D9BB94",
-    "pixel_count": 10570,
-    "confidence": "measured_dominant_hue"
+    "hex": "#EB7090",
+    "pixel_count": 3735,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#D9BB94"
   },
   {
     "slug": "pla-pink-9",
@@ -37760,13 +37475,15 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      230,
-      181,
-      127
+      239,
+      157,
+      170
     ],
-    "hex": "#E6B57F",
+    "hex": "#EF9DAA",
     "pixel_count": 10887,
-    "confidence": "measured_dominant_hue"
+    "confidence": "manual_override",
+    "measured_hex": "#E6B57F",
+    "previous_hex": "#E6B57F"
   },
   {
     "slug": "pla-pistachio-green",
@@ -37870,10 +37587,10 @@
     "rgb": [
       67,
       64,
-      34
+      35
     ],
-    "hex": "#434022",
-    "pixel_count": 9263,
+    "hex": "#434023",
+    "pixel_count": 4954,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -37954,7 +37671,7 @@
       46
     ],
     "hex": "#192E2E",
-    "pixel_count": 2874,
+    "pixel_count": 2964,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38063,7 +37780,7 @@
       50
     ],
     "hex": "#2D3032",
-    "pixel_count": 4445,
+    "pixel_count": 4342,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38090,7 +37807,7 @@
       64
     ],
     "hex": "#363440",
-    "pixel_count": 5003,
+    "pixel_count": 5096,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38144,7 +37861,7 @@
       92
     ],
     "hex": "#26A15C",
-    "pixel_count": 9802,
+    "pixel_count": 6326,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38225,7 +37942,7 @@
       225
     ],
     "hex": "#A4CEE1",
-    "pixel_count": 9028,
+    "pixel_count": 5920,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38252,7 +37969,7 @@
       142
     ],
     "hex": "#9AC78E",
-    "pixel_count": 5866,
+    "pixel_count": 5984,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38279,7 +37996,7 @@
       80
     ],
     "hex": "#C14A50",
-    "pixel_count": 10264,
+    "pixel_count": 6531,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38301,12 +38018,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      229,
-      214,
-      132
+      230,
+      216,
+      133
     ],
-    "hex": "#E5D684",
-    "pixel_count": 10281,
+    "hex": "#E6D885",
+    "pixel_count": 5852,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38333,7 +38050,7 @@
       118
     ],
     "hex": "#DF4676",
-    "pixel_count": 10445,
+    "pixel_count": 7061,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38362,7 +38079,7 @@
       47
     ],
     "hex": "#2E302F",
-    "pixel_count": 4617,
+    "pixel_count": 4506,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38391,7 +38108,7 @@
       54
     ],
     "hex": "#1F2736",
-    "pixel_count": 3978,
+    "pixel_count": 4067,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38449,7 +38166,7 @@
       57
     ],
     "hex": "#2B3839",
-    "pixel_count": 4610,
+    "pixel_count": 4697,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38478,7 +38195,7 @@
       28
     ],
     "hex": "#6A1E1C",
-    "pixel_count": 10085,
+    "pixel_count": 5922,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38536,7 +38253,7 @@
       54
     ],
     "hex": "#344336",
-    "pixel_count": 5112,
+    "pixel_count": 5199,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38565,7 +38282,7 @@
       77
     ],
     "hex": "#551D4D",
-    "pixel_count": 10129,
+    "pixel_count": 6254,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38594,7 +38311,7 @@
       158
     ],
     "hex": "#96989E",
-    "pixel_count": 5237,
+    "pixel_count": 5224,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38643,13 +38360,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      200,
-      158,
-      125
+      219,
+      147,
+      169
     ],
-    "hex": "#C89E7D",
-    "pixel_count": 10314,
-    "confidence": "measured_dominant_hue"
+    "hex": "#DB93A9",
+    "pixel_count": 6681,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#C89E7D"
   },
   {
     "slug": "pla-pro-polymaker-teal",
@@ -38675,7 +38393,7 @@
       193
     ],
     "hex": "#69C3C1",
-    "pixel_count": 10054,
+    "pixel_count": 6533,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38729,7 +38447,7 @@
       152
     ],
     "hex": "#5F4D98",
-    "pixel_count": 10167,
+    "pixel_count": 6481,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38833,12 +38551,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      242,
-      166,
+      244,
+      168,
       36
     ],
-    "hex": "#F2A624",
-    "pixel_count": 10073,
+    "hex": "#F4A824",
+    "pixel_count": 5754,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -38865,7 +38583,7 @@
       143
     ],
     "hex": "#5B2E8F",
-    "pixel_count": 10100,
+    "pixel_count": 3196,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -39049,12 +38767,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      191,
-      62,
-      51
+      198,
+      61,
+      53
     ],
-    "hex": "#BF3E33",
-    "pixel_count": 10418,
+    "hex": "#C63D35",
+    "pixel_count": 3136,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -39081,7 +38799,7 @@
       58
     ],
     "hex": "#F3473A",
-    "pixel_count": 5343,
+    "pixel_count": 5342,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -39894,7 +39612,7 @@
       195
     ],
     "hex": "#343FC3",
-    "pixel_count": 10548,
+    "pixel_count": 5474,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -39921,7 +39639,7 @@
       97
     ],
     "hex": "#42CD61",
-    "pixel_count": 10875,
+    "pixel_count": 6151,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -39943,12 +39661,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      217,
+      218,
       53,
       37
     ],
-    "hex": "#D93525",
-    "pixel_count": 10887,
+    "hex": "#DA3525",
+    "pixel_count": 5767,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -40029,7 +39747,7 @@
       201
     ],
     "hex": "#3483C9",
-    "pixel_count": 3374,
+    "pixel_count": 3483,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -40051,13 +39769,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      67,
-      84,
-      74
+      188,
+      124,
+      100
     ],
-    "hex": "#43544A",
-    "pixel_count": 633,
-    "confidence": "measured_dominant_hue"
+    "hex": "#BC7C64",
+    "pixel_count": 1594,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#43544A"
   },
   {
     "slug": "pla-rock-limestone",
@@ -40078,13 +39797,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      150,
-      158,
-      168
+      127,
+      137,
+      147
     ],
-    "hex": "#969EA8",
-    "pixel_count": 2544,
-    "confidence": "measured_dominant_hue"
+    "hex": "#7F8993",
+    "pixel_count": 2648,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#969EA8"
   },
   {
     "slug": "pla-rock-pegmatite",
@@ -40105,13 +39825,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      110,
-      92,
-      89
+      160,
+      124,
+      114
     ],
-    "hex": "#6E5C59",
-    "pixel_count": 765,
-    "confidence": "measured_dominant_hue"
+    "hex": "#A07C72",
+    "pixel_count": 1057,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#6E5C59"
   },
   {
     "slug": "pla-rock-quartzite",
@@ -40137,7 +39858,7 @@
       96
     ],
     "hex": "#905B60",
-    "pixel_count": 2666,
+    "pixel_count": 2851,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -40186,12 +39907,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      204,
-      192,
-      180
+      203,
+      188,
+      174
     ],
-    "hex": "#CCC0B4",
-    "pixel_count": 2437,
+    "hex": "#CBBCAE",
+    "pixel_count": 2531,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -40376,11 +40097,11 @@
     "finish": [],
     "rgb": [
       163,
-      158,
+      159,
       162
     ],
-    "hex": "#A39EA2",
-    "pixel_count": 2418,
+    "hex": "#A39FA2",
+    "pixel_count": 2410,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -40650,7 +40371,7 @@
       230
     ],
     "hex": "#48C4E6",
-    "pixel_count": 8990,
+    "pixel_count": 8854,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -41021,7 +40742,7 @@
       22
     ],
     "hex": "#161716",
-    "pixel_count": 1574,
+    "pixel_count": 1533,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -41048,7 +40769,7 @@
       108
     ],
     "hex": "#5B606C",
-    "pixel_count": 2034,
+    "pixel_count": 2023,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -41105,7 +40826,7 @@
       25
     ],
     "hex": "#191A19",
-    "pixel_count": 1869,
+    "pixel_count": 1829,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -41593,7 +41314,7 @@
       165
     ],
     "hex": "#AEACA5",
-    "pixel_count": 2470,
+    "pixel_count": 2462,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -41620,7 +41341,7 @@
       174
     ],
     "hex": "#8F97AE",
-    "pixel_count": 2971,
+    "pixel_count": 3407,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -41647,7 +41368,7 @@
       142
     ],
     "hex": "#C8658E",
-    "pixel_count": 3667,
+    "pixel_count": 4269,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -41669,12 +41390,12 @@
     "neon": true,
     "finish": [],
     "rgb": [
-      147,
-      141,
-      111
+      156,
+      148,
+      117
     ],
-    "hex": "#938D6F",
-    "pixel_count": 972,
+    "hex": "#9C9475",
+    "pixel_count": 1452,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -41723,13 +41444,14 @@
     "neon": true,
     "finish": [],
     "rgb": [
-      152,
-      117,
-      147
+      192,
+      163,
+      158
     ],
-    "hex": "#987593",
-    "pixel_count": 3106,
-    "confidence": "measured_dominant_hue"
+    "hex": "#C0A39E",
+    "pixel_count": 3489,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#987593"
   },
   {
     "slug": "pla-uv-color-change-red",
@@ -41750,12 +41472,12 @@
     "neon": true,
     "finish": [],
     "rgb": [
-      221,
-      124,
-      119
+      219,
+      131,
+      124
     ],
-    "hex": "#DD7C77",
-    "pixel_count": 3203,
+    "hex": "#DB837C",
+    "pixel_count": 4211,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -41777,13 +41499,14 @@
     "neon": true,
     "finish": [],
     "rgb": [
-      234,
-      218,
-      204
+      231,
+      192,
+      87
     ],
-    "hex": "#EADACC",
-    "pixel_count": 799,
-    "confidence": "measured_dominant_hue"
+    "hex": "#E7C057",
+    "pixel_count": 2036,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#EADACC"
   },
   {
     "slug": "pla-veri-peri",
@@ -41809,7 +41532,7 @@
       183
     ],
     "hex": "#6A52B7",
-    "pixel_count": 9530,
+    "pixel_count": 9199,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42327,12 +42050,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      192,
-      136,
-      41
+      198,
+      140,
+      42
     ],
-    "hex": "#C08829",
-    "pixel_count": 10087,
+    "hex": "#C68C2A",
+    "pixel_count": 3366,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42390,114 +42113,6 @@
     "confidence": "measured_dominant_hue"
   },
   {
-    "slug": "polylite-luminous-pla-blue",
-    "brand": "Polymaker",
-    "material": "PLA",
-    "color_name": "PolyLite Luminous Blue",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/polymaker/polylite-luminous-pla-blue",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/31349_3acd5444.128x128.png",
-    "local_image": "3djake-polylite-luminous-pla-blue.png",
-    "availability": "PreOrder",
-    "stock": "Na objednávku",
-    "title": "Polymaker PolyLite Luminous PLA Blue, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      48,
-      165,
-      211
-    ],
-    "hex": "#30A5D3",
-    "pixel_count": 3498,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "polylite-luminous-pla-green",
-    "brand": "Polymaker",
-    "material": "PLA",
-    "color_name": "PolyLite Luminous Green",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/polymaker/polylite-luminous-pla-green",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/31346_7d2fb65a.128x128.png",
-    "local_image": "3djake-polylite-luminous-pla-green.png",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "Polymaker PolyLite Luminous PLA Green, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      142,
-      225,
-      80
-    ],
-    "hex": "#8EE150",
-    "pixel_count": 4333,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "polylite-luminous-pla-orange",
-    "brand": "Polymaker",
-    "material": "PLA",
-    "color_name": "PolyLite Luminous Orange",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/polymaker/polylite-luminous-pla-orange",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/31343_2f05e6a0.128x128.png",
-    "local_image": "3djake-polylite-luminous-pla-orange.png",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "Polymaker PolyLite Luminous PLA Orange, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      43,
-      54,
-      57
-    ],
-    "hex": "#2B3639",
-    "pixel_count": 732,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "polylite-luminous-pla-yellow",
-    "brand": "Polymaker",
-    "material": "PLA",
-    "color_name": "PolyLite Luminous Yellow",
-    "shop": "3DJake",
-    "url": "https://www.3djake.cz/polymaker/polylite-luminous-pla-yellow",
-    "image_url": "https://3d.nice-cdn.com/upload/image/product/large/default/31352_9ebd201c.128x128.png",
-    "local_image": "3djake-polylite-luminous-pla-yellow.png",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "Polymaker PolyLite Luminous PLA Yellow, 1,75 mm / 1000 g",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      219,
-      222,
-      67
-    ],
-    "hex": "#DBDE43",
-    "pixel_count": 3251,
-    "confidence": "measured_dominant_hue"
-  },
-  {
     "slug": "polylite-petg-black",
     "brand": "Polymaker",
     "material": "PETG",
@@ -42517,11 +42132,11 @@
     "finish": [],
     "rgb": [
       49,
-      50,
+      49,
       48
     ],
-    "hex": "#313230",
-    "pixel_count": 1737,
+    "hex": "#313130",
+    "pixel_count": 1665,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42548,7 +42163,7 @@
       122
     ],
     "hex": "#14357A",
-    "pixel_count": 3446,
+    "pixel_count": 3537,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42575,7 +42190,7 @@
       71
     ],
     "hex": "#213247",
-    "pixel_count": 3000,
+    "pixel_count": 3215,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42602,7 +42217,7 @@
       56
     ],
     "hex": "#2F4838",
-    "pixel_count": 3585,
+    "pixel_count": 3953,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42625,11 +42240,11 @@
     "finish": [],
     "rgb": [
       78,
-      85,
+      86,
       86
     ],
-    "hex": "#4E5556",
-    "pixel_count": 2165,
+    "hex": "#4E5656",
+    "pixel_count": 2121,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42656,7 +42271,7 @@
       89
     ],
     "hex": "#474959",
-    "pixel_count": 2753,
+    "pixel_count": 2945,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42683,7 +42298,7 @@
       195
     ],
     "hex": "#056EC3",
-    "pixel_count": 10347,
+    "pixel_count": 3946,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42737,7 +42352,7 @@
       102
     ],
     "hex": "#119E66",
-    "pixel_count": 3712,
+    "pixel_count": 4083,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42764,7 +42379,7 @@
       175
     ],
     "hex": "#A6ADAF",
-    "pixel_count": 2165,
+    "pixel_count": 2155,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42791,7 +42406,7 @@
       15
     ],
     "hex": "#D2D40F",
-    "pixel_count": 10599,
+    "pixel_count": 4020,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42818,7 +42433,7 @@
       92
     ],
     "hex": "#C6125C",
-    "pixel_count": 10826,
+    "pixel_count": 4048,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42867,12 +42482,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      198,
-      24,
-      22
+      195,
+      26,
+      24
     ],
-    "hex": "#C61816",
-    "pixel_count": 3080,
+    "hex": "#C31A18",
+    "pixel_count": 3632,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42899,7 +42514,7 @@
       124
     ],
     "hex": "#7C7D7C",
-    "pixel_count": 2213,
+    "pixel_count": 2205,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42926,7 +42541,7 @@
       190
     ],
     "hex": "#32AFBE",
-    "pixel_count": 3582,
+    "pixel_count": 3741,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -42953,7 +42568,7 @@
       174
     ],
     "hex": "#734CAE",
-    "pixel_count": 3421,
+    "pixel_count": 3623,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43003,13 +42618,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      182,
-      123,
-      27
+      230,
+      183,
+      16
     ],
-    "hex": "#B67B1B",
-    "pixel_count": 11127,
-    "confidence": "measured_dominant_hue"
+    "hex": "#E6B710",
+    "pixel_count": 3748,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#B67B1B"
   },
   {
     "slug": "polylite-pla-azure-blue",
@@ -43035,7 +42651,7 @@
       235
     ],
     "hex": "#0B98EB",
-    "pixel_count": 11412,
+    "pixel_count": 3467,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43089,7 +42705,7 @@
       49
     ],
     "hex": "#343531",
-    "pixel_count": 1974,
+    "pixel_count": 1852,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43116,7 +42732,7 @@
       133
     ],
     "hex": "#0F3F85",
-    "pixel_count": 3356,
+    "pixel_count": 3513,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43166,13 +42782,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      238,
-      191,
-      130
+      250,
+      236,
+      201
     ],
-    "hex": "#EEBF82",
-    "pixel_count": 11518,
-    "confidence": "measured_dominant_hue"
+    "hex": "#FAECC9",
+    "pixel_count": 2381,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#EEBF82"
   },
   {
     "slug": "polylite-pla-dark-grey-green",
@@ -43194,11 +42811,11 @@
     "finish": [],
     "rgb": [
       77,
-      77,
-      69
+      78,
+      71
     ],
-    "hex": "#4D4D45",
-    "pixel_count": 2140,
+    "hex": "#4D4E47",
+    "pixel_count": 2071,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43227,7 +42844,7 @@
       51
     ],
     "hex": "#252533",
-    "pixel_count": 2232,
+    "pixel_count": 2345,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43251,12 +42868,12 @@
       "glitter"
     ],
     "rgb": [
-      82,
-      43,
-      35
+      86,
+      48,
+      40
     ],
-    "hex": "#522B23",
-    "pixel_count": 1291,
+    "hex": "#563028",
+    "pixel_count": 1570,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43283,7 +42900,7 @@
       89
     ],
     "hex": "#1B8E59",
-    "pixel_count": 3538,
+    "pixel_count": 3775,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43306,11 +42923,11 @@
     "finish": [],
     "rgb": [
       157,
-      160,
+      161,
       158
     ],
-    "hex": "#9DA09E",
-    "pixel_count": 2669,
+    "hex": "#9DA19E",
+    "pixel_count": 2652,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43337,7 +42954,7 @@
       52
     ],
     "hex": "#648B34",
-    "pixel_count": 2837,
+    "pixel_count": 2999,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43364,7 +42981,7 @@
       90
     ],
     "hex": "#DA285A",
-    "pixel_count": 10761,
+    "pixel_count": 4104,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43467,13 +43084,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      111,
-      99,
-      39
+      109,
+      92,
+      36
     ],
-    "hex": "#6F6327",
-    "pixel_count": 964,
-    "confidence": "measured_dominant_hue"
+    "hex": "#6D5C24",
+    "pixel_count": 2605,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#6F6327"
   },
   {
     "slug": "polylite-pla-pro-black",
@@ -43499,7 +43117,7 @@
       49
     ],
     "hex": "#333231",
-    "pixel_count": 2274,
+    "pixel_count": 2117,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43526,7 +43144,7 @@
       132
     ],
     "hex": "#0E3F84",
-    "pixel_count": 3262,
+    "pixel_count": 3399,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43548,12 +43166,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      188,
-      180,
-      137
+      196,
+      183,
+      140
     ],
-    "hex": "#BCB489",
-    "pixel_count": 2668,
+    "hex": "#C4B78C",
+    "pixel_count": 3495,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43580,7 +43198,7 @@
       103
     ],
     "hex": "#1F9A67",
-    "pixel_count": 3581,
+    "pixel_count": 3763,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43603,11 +43221,11 @@
     "finish": [],
     "rgb": [
       156,
-      158,
+      159,
       157
     ],
-    "hex": "#9C9E9D",
-    "pixel_count": 2666,
+    "hex": "#9C9F9D",
+    "pixel_count": 2641,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43661,7 +43279,7 @@
       190
     ],
     "hex": "#8C6BBE",
-    "pixel_count": 3950,
+    "pixel_count": 4149,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43688,7 +43306,7 @@
       171
     ],
     "hex": "#A7AAAB",
-    "pixel_count": 2350,
+    "pixel_count": 2340,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43715,7 +43333,7 @@
       209
     ],
     "hex": "#5DCDD1",
-    "pixel_count": 3882,
+    "pixel_count": 4026,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43765,13 +43383,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      170,
-      109,
-      15
+      233,
+      180,
+      8
     ],
-    "hex": "#AA6D0F",
-    "pixel_count": 9802,
-    "confidence": "measured_dominant_hue"
+    "hex": "#E9B408",
+    "pixel_count": 4399,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#AA6D0F"
   },
   {
     "slug": "polylite-pla-red",
@@ -43792,12 +43411,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      233,
-      40,
-      29
+      229,
+      43,
+      31
     ],
-    "hex": "#E9281D",
-    "pixel_count": 3287,
+    "hex": "#E52B1F",
+    "pixel_count": 3781,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43826,7 +43445,7 @@
       58
     ],
     "hex": "#2B2C3A",
-    "pixel_count": 2513,
+    "pixel_count": 2656,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43850,13 +43469,14 @@
       "glitter"
     ],
     "rgb": [
-      151,
-      148,
-      112
+      183,
+      170,
+      118
     ],
-    "hex": "#979470",
-    "pixel_count": 3288,
-    "confidence": "measured_dominant_hue"
+    "hex": "#B7AA76",
+    "pixel_count": 3928,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#979470"
   },
   {
     "slug": "polylite-pla-starlight-comet",
@@ -43879,13 +43499,14 @@
       "glitter"
     ],
     "rgb": [
-      82,
-      129,
-      113
+      181,
+      166,
+      120
     ],
-    "hex": "#528171",
-    "pixel_count": 3121,
-    "confidence": "measured_dominant_hue"
+    "hex": "#B5A678",
+    "pixel_count": 3504,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#528171"
   },
   {
     "slug": "polylite-pla-starlight-jupiter",
@@ -43908,12 +43529,12 @@
       "glitter"
     ],
     "rgb": [
-      157,
-      119,
-      60
+      158,
+      121,
+      59
     ],
-    "hex": "#9D773C",
-    "pixel_count": 5304,
+    "hex": "#9E793B",
+    "pixel_count": 1382,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -43937,13 +43558,14 @@
       "glitter"
     ],
     "rgb": [
-      145,
-      153,
-      178
+      178,
+      169,
+      150
     ],
-    "hex": "#9199B2",
-    "pixel_count": 2828,
-    "confidence": "measured_dominant_hue"
+    "hex": "#B2A996",
+    "pixel_count": 3000,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#9199B2"
   },
   {
     "slug": "polylite-pla-starlight-meteor",
@@ -43966,13 +43588,14 @@
       "glitter"
     ],
     "rgb": [
-      92,
-      89,
-      59
+      138,
+      131,
+      91
     ],
-    "hex": "#5C593B",
-    "pixel_count": 2659,
-    "confidence": "measured_dominant_hue"
+    "hex": "#8A835B",
+    "pixel_count": 3147,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#5C593B"
   },
   {
     "slug": "polylite-pla-starlight-nebula",
@@ -43995,13 +43618,14 @@
       "glitter"
     ],
     "rgb": [
-      94,
-      90,
-      69
+      174,
+      164,
+      112
     ],
-    "hex": "#5E5A45",
-    "pixel_count": 2570,
-    "confidence": "measured_dominant_hue"
+    "hex": "#AEA470",
+    "pixel_count": 2909,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#5E5A45"
   },
   {
     "slug": "polylite-pla-starlight-neptune",
@@ -44029,7 +43653,7 @@
       155
     ],
     "hex": "#1A689B",
-    "pixel_count": 5645,
+    "pixel_count": 3262,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44056,7 +43680,7 @@
       145
     ],
     "hex": "#9C9891",
-    "pixel_count": 2349,
+    "pixel_count": 2337,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44083,7 +43707,7 @@
       108
     ],
     "hex": "#3FBB6C",
-    "pixel_count": 3669,
+    "pixel_count": 3936,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44133,13 +43757,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      171,
-      116,
-      37
+      232,
+      178,
+      16
     ],
-    "hex": "#AB7425",
-    "pixel_count": 11139,
-    "confidence": "measured_dominant_hue"
+    "hex": "#E8B210",
+    "pixel_count": 4215,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#AB7425"
   },
   {
     "slug": "polymax-petg-black",
@@ -44165,7 +43790,7 @@
       49
     ],
     "hex": "#373131",
-    "pixel_count": 837,
+    "pixel_count": 788,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44220,7 +43845,7 @@
       65
     ],
     "hex": "#433E41",
-    "pixel_count": 1059,
+    "pixel_count": 1022,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44247,7 +43872,7 @@
       123
     ],
     "hex": "#293D7B",
-    "pixel_count": 2926,
+    "pixel_count": 3111,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44274,7 +43899,7 @@
       110
     ],
     "hex": "#4A9C6E",
-    "pixel_count": 3171,
+    "pixel_count": 3301,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44301,7 +43926,7 @@
       156
     ],
     "hex": "#9C989C",
-    "pixel_count": 1947,
+    "pixel_count": 1933,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44350,12 +43975,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      231,
-      42,
-      32
+      225,
+      46,
+      36
     ],
-    "hex": "#E72A20",
-    "pixel_count": 2763,
+    "hex": "#E12E24",
+    "pixel_count": 3364,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44382,7 +44007,7 @@
       198
     ],
     "hex": "#73C2C6",
-    "pixel_count": 2839,
+    "pixel_count": 2956,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44409,7 +44034,7 @@
       164
     ],
     "hex": "#674AA4",
-    "pixel_count": 2897,
+    "pixel_count": 3147,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44459,12 +44084,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      233,
-      176,
-      31
+      236,
+      178,
+      29
     ],
-    "hex": "#E9B01F",
-    "pixel_count": 10675,
+    "hex": "#ECB21D",
+    "pixel_count": 2917,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44491,7 +44116,7 @@
       157
     ],
     "hex": "#9AA19D",
-    "pixel_count": 2391,
+    "pixel_count": 2389,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44518,7 +44143,7 @@
       45
     ],
     "hex": "#2C2D2D",
-    "pixel_count": 4612,
+    "pixel_count": 4513,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44545,7 +44170,7 @@
       136
     ],
     "hex": "#354788",
-    "pixel_count": 9969,
+    "pixel_count": 6387,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44572,7 +44197,7 @@
       131
     ],
     "hex": "#798083",
-    "pixel_count": 5195,
+    "pixel_count": 5184,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44599,7 +44224,7 @@
       38
     ],
     "hex": "#D11F26",
-    "pixel_count": 10478,
+    "pixel_count": 6865,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44649,12 +44274,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      214,
-      55,
-      39
+      210,
+      62,
+      42
     ],
-    "hex": "#D63727",
-    "pixel_count": 2464,
+    "hex": "#D23E2A",
+    "pixel_count": 3224,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44704,13 +44329,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      227,
-      183,
-      136
+      101,
+      186,
+      190
     ],
-    "hex": "#E3B788",
-    "pixel_count": 10217,
-    "confidence": "measured_dominant_hue"
+    "hex": "#65BABE",
+    "pixel_count": 2762,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#E3B788"
   },
   {
     "slug": "polyterra-pla-army-red",
@@ -44731,13 +44357,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      233,
-      191,
-      144
+      195,
+      40,
+      30
     ],
-    "hex": "#E9BF90",
-    "pixel_count": 11409,
-    "confidence": "measured_dominant_hue"
+    "hex": "#C3281E",
+    "pixel_count": 2652,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#E9BF90"
   },
   {
     "slug": "polyterra-pla-blue",
@@ -44758,13 +44385,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      159,
-      107,
-      64
+      16,
+      105,
+      175
     ],
-    "hex": "#9F6B40",
-    "pixel_count": 10926,
-    "confidence": "measured_dominant_hue"
+    "hex": "#1069AF",
+    "pixel_count": 5956,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#9F6B40"
   },
   {
     "slug": "polyterra-pla-candy",
@@ -44785,13 +44413,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      199,
-      154,
-      101
+      142,
+      76,
+      50
     ],
-    "hex": "#C79A65",
-    "pixel_count": 12379,
-    "confidence": "measured_dominant_hue"
+    "hex": "#8E4C32",
+    "pixel_count": 2471,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#C79A65"
   },
   {
     "slug": "polyterra-pla-charcoal-black",
@@ -44817,7 +44446,7 @@
       38
     ],
     "hex": "#272626",
-    "pixel_count": 1197,
+    "pixel_count": 1150,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44899,7 +44528,7 @@
       35
     ],
     "hex": "#202423",
-    "pixel_count": 1209,
+    "pixel_count": 1194,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44921,13 +44550,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      233,
-      191,
-      145
+      90,
+      173,
+      104
     ],
-    "hex": "#E9BF91",
-    "pixel_count": 10311,
-    "confidence": "measured_dominant_hue"
+    "hex": "#5AAD68",
+    "pixel_count": 2871,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#E9BF91"
   },
   {
     "slug": "polyterra-pla-fossil-grey",
@@ -44948,12 +44578,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      155,
-      160,
+      156,
+      161,
       159
     ],
-    "hex": "#9BA09F",
-    "pixel_count": 1504,
+    "hex": "#9CA19F",
+    "pixel_count": 1498,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -44976,11 +44606,11 @@
     "finish": [],
     "rgb": [
       154,
-      102,
-      58
+      101,
+      57
     ],
-    "hex": "#9A663A",
-    "pixel_count": 11222,
+    "hex": "#9A6539",
+    "pixel_count": 7861,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -45002,13 +44632,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      200,
-      160,
-      109
+      207,
+      69,
+      54
     ],
-    "hex": "#C8A06D",
-    "pixel_count": 12608,
-    "confidence": "measured_dominant_hue"
+    "hex": "#CF4536",
+    "pixel_count": 2769,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#C8A06D"
   },
   {
     "slug": "polyterra-pla-lavender-purple",
@@ -45029,13 +44660,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      233,
-      191,
-      146
+      148,
+      111,
+      196
     ],
-    "hex": "#E9BF92",
-    "pixel_count": 10885,
-    "confidence": "measured_dominant_hue"
+    "hex": "#946FC4",
+    "pixel_count": 3247,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#E9BF92"
   },
   {
     "slug": "polyterra-pla-lime-green",
@@ -45056,12 +44688,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      219,
+      220,
       212,
       42
     ],
-    "hex": "#DBD42A",
-    "pixel_count": 11213,
+    "hex": "#DCD42A",
+    "pixel_count": 3412,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -45083,13 +44715,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      195,
-      156,
-      104
+      145,
+      119,
+      161
     ],
-    "hex": "#C39C68",
-    "pixel_count": 11379,
-    "confidence": "measured_dominant_hue"
+    "hex": "#9177A1",
+    "pixel_count": 2444,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#C39C68"
   },
   {
     "slug": "polyterra-pla-orange",
@@ -45164,13 +44797,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      169,
-      139,
-      86
+      158,
+      127,
+      222
     ],
-    "hex": "#A98B56",
-    "pixel_count": 7011,
-    "confidence": "measured_dominant_hue"
+    "hex": "#9E7FDE",
+    "pixel_count": 3172,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#A98B56"
   },
   {
     "slug": "polyterra-pla-red",
@@ -45191,13 +44825,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      189,
-      141,
-      102
+      232,
+      57,
+      54
     ],
-    "hex": "#BD8D66",
-    "pixel_count": 12140,
-    "confidence": "measured_dominant_hue"
+    "hex": "#E83936",
+    "pixel_count": 3931,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#BD8D66"
   },
   {
     "slug": "polyterra-pla-sakura-pink",
@@ -45218,13 +44853,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      167,
-      129,
-      88
+      161,
+      96,
+      80
     ],
-    "hex": "#A78158",
-    "pixel_count": 4904,
-    "confidence": "measured_dominant_hue"
+    "hex": "#A16050",
+    "pixel_count": 2969,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#A78158"
   },
   {
     "slug": "polyterra-pla-sapphire-blue",
@@ -45250,7 +44886,7 @@
       169
     ],
     "hex": "#0962A9",
-    "pixel_count": 10501,
+    "pixel_count": 2987,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -45272,13 +44908,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      172,
-      114,
-      37
+      237,
+      187,
+      43
     ],
-    "hex": "#AC7225",
-    "pixel_count": 11231,
-    "confidence": "measured_dominant_hue"
+    "hex": "#EDBB2B",
+    "pixel_count": 3191,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#AC7225"
   },
   {
     "slug": "polyterra-pla-sunrise-orange",
@@ -45331,7 +44968,7 @@
       165
     ],
     "hex": "#43A9A5",
-    "pixel_count": 7119,
+    "pixel_count": 3929,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -45353,13 +44990,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      193,
-      144,
-      46
+      215,
+      169,
+      43
     ],
-    "hex": "#C1902E",
-    "pixel_count": 12331,
-    "confidence": "measured_dominant_hue"
+    "hex": "#D7A92B",
+    "pixel_count": 3118,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#C1902E"
   },
   {
     "slug": "pw100-pla-water-washable-resin-red",
@@ -48926,13 +48564,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      209,
-      178,
-      8
+      177,
+      157,
+      54
     ],
-    "hex": "#D1B208",
-    "pixel_count": 10849,
-    "confidence": "measured_dominant_hue"
+    "hex": "#B19D36",
+    "pixel_count": 2928,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#D1B208"
   },
   {
     "slug": "vibers-pla-pastel-orange",
@@ -48980,13 +48619,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      210,
-      178,
-      8
+      175,
+      144,
+      36
     ],
-    "hex": "#D2B208",
-    "pixel_count": 10938,
-    "confidence": "measured_dominant_hue"
+    "hex": "#AF9024",
+    "pixel_count": 3099,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#D2B208"
   },
   {
     "slug": "vibers-pla-white",
@@ -59629,60 +59269,6 @@
     "confidence": "measured_dominant_hue"
   },
   {
-    "slug": "pla-extrafill-luminous-green",
-    "brand": "Fillamentum",
-    "material": "PLA",
-    "color_name": "Extrafill Luminous Green",
-    "shop": "Fillamentum",
-    "url": "https://fillamentum.shop/products/pla-extrafill-luminous-green",
-    "image_url": "https://cdn.shopify.com/s/files/1/0677/6533/products/PLA_Extrafill_Luminous_Green_1_75.jpg",
-    "local_image": "fillamentum-pla-extrafill-luminous-green.jpg",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "PLA Extrafill \"Luminous Green\"",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      137,
-      232,
-      175
-    ],
-    "hex": "#89E8AF",
-    "pixel_count": 364173,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "pla-extrafill-luminous-green-1kg",
-    "brand": "Fillamentum",
-    "material": "PLA",
-    "color_name": "Extrafill Luminous Green",
-    "shop": "Fillamentum",
-    "url": "https://fillamentum.shop/products/pla-extrafill-luminous-green-1kg",
-    "image_url": "https://cdn.shopify.com/s/files/1/0677/6533/files/PLA_Fillamentum_LUMINOUSGREEN_1KG_98503c0f-c520-45e0-aae2-40effbef6564.jpg",
-    "local_image": "fillamentum-pla-extrafill-luminous-green-1kg.jpg",
-    "availability": "OutOfStock",
-    "stock": "Vyprodáno",
-    "title": "PLA Extrafill \"Luminous Green\" | 1 KG | 1.75 mm",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      1,
-      160,
-      45
-    ],
-    "hex": "#01A02D",
-    "pixel_count": 425859,
-    "confidence": "measured_dominant_hue"
-  },
-  {
     "slug": "pla-extrafill-marrakesh-red",
     "brand": "Fillamentum",
     "material": "PLA",
@@ -65379,33 +64965,6 @@
     "confidence": "measured_dominant_hue"
   },
   {
-    "slug": "filamentree-petg-cervena-luminous-red-1kg",
-    "brand": "Filamentree",
-    "material": "PETG",
-    "color_name": "Červená (Luminous Red)",
-    "shop": "Hubacek3D",
-    "url": "https://www.hubacek3d.cz/p/filamentree-petg-cervena-luminous-red-1kg",
-    "image_url": "https://printbase.s36.cdn-upgates.com/_cache/a/0/a08aa4d862417862bb6b4369fb2729b2-petg-luminous-red-1kg-foto-1.jpg",
-    "local_image": "hubacek3d-filamentree-petg-cervena-luminous-red-1kg.jpg",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "Filamentree PETG - Červená (Luminous Red) - 1kg",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      197,
-      92,
-      81
-    ],
-    "hex": "#C55C51",
-    "pixel_count": 468632,
-    "confidence": "measured_dominant_hue"
-  },
-  {
     "slug": "filamentree-petg-fialova-heather-violet-1kg",
     "brand": "Filamentree",
     "material": "PETG",
@@ -65646,33 +65205,6 @@
     ],
     "hex": "#537146",
     "pixel_count": 454382,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "filamentree-petg-zelena-luminous-green-1kg",
-    "brand": "Filamentree",
-    "material": "PETG",
-    "color_name": "Zelená (Luminous Green)",
-    "shop": "Hubacek3D",
-    "url": "https://www.hubacek3d.cz/p/filamentree-petg-zelena-luminous-green-1kg",
-    "image_url": "https://printbase.s36.cdn-upgates.com/_cache/1/3/13a91d169bad17892b8e431259532d7a-petg-luminous-green-1kg-foto-1.jpg",
-    "local_image": "hubacek3d-filamentree-petg-zelena-luminous-green-1kg.jpg",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "Filamentree PETG - Zelená (Luminous Green) - 1kg",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      44,
-      84,
-      54
-    ],
-    "hex": "#2C5436",
-    "pixel_count": 429075,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -66351,33 +65883,6 @@
     ],
     "hex": "#C1CEB2",
     "pixel_count": 236917,
-    "confidence": "measured_dominant_hue"
-  },
-  {
-    "slug": "filamentree-pla-plus-zelena-luminous-green-1kg",
-    "brand": "Filamentree",
-    "material": "PLA+",
-    "color_name": "Plus Zelená (Luminous Green)",
-    "shop": "Hubacek3D",
-    "url": "https://www.hubacek3d.cz/p/filamentree-pla-plus-zelena-luminous-green-1kg",
-    "image_url": "https://printbase.s36.cdn-upgates.com/_cache/1/c/1c721d1c5e5e7752721fa31feefebc1e-pla-plus-luminous-green-1kg-hlavny.jpg",
-    "local_image": "hubacek3d-filamentree-pla-plus-zelena-luminous-green-1kg.jpg",
-    "availability": "InStock",
-    "stock": "Skladem",
-    "title": "Filamentree PLA plus - Zelená (Luminous Green) - 1kg",
-    "last_ok": "2026-10-26",
-    "regions": [
-      "eu"
-    ],
-    "neon": false,
-    "finish": [],
-    "rgb": [
-      40,
-      197,
-      53
-    ],
-    "hex": "#28C535",
-    "pixel_count": 237891,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -70701,7 +70206,7 @@
       26
     ],
     "hex": "#4B4D1A",
-    "pixel_count": 1411931,
+    "pixel_count": 1429618,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -70728,7 +70233,7 @@
       56
     ],
     "hex": "#363438",
-    "pixel_count": 821724,
+    "pixel_count": 815753,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -70755,7 +70260,7 @@
       120
     ],
     "hex": "#012F78",
-    "pixel_count": 4159201,
+    "pixel_count": 1574938,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -70778,11 +70283,11 @@
     "finish": [],
     "rgb": [
       53,
-      54,
-      49
+      55,
+      50
     ],
-    "hex": "#353631",
-    "pixel_count": 99289,
+    "hex": "#353732",
+    "pixel_count": 97131,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -70809,7 +70314,7 @@
       79
     ],
     "hex": "#4C4B4F",
-    "pixel_count": 1360954,
+    "pixel_count": 1356642,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -70836,7 +70341,7 @@
       69
     ],
     "hex": "#343345",
-    "pixel_count": 120774,
+    "pixel_count": 123890,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -70863,7 +70368,7 @@
       69
     ],
     "hex": "#1A7845",
-    "pixel_count": 1530499,
+    "pixel_count": 1543030,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -70890,7 +70395,7 @@
       131
     ],
     "hex": "#7A7D83",
-    "pixel_count": 1304391,
+    "pixel_count": 1302472,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -70912,12 +70417,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      42,
+      41,
       40,
       40
     ],
-    "hex": "#2A2828",
-    "pixel_count": 948407,
+    "hex": "#292828",
+    "pixel_count": 930165,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -70998,7 +70503,7 @@
       179
     ],
     "hex": "#11A5B3",
-    "pixel_count": 4067121,
+    "pixel_count": 1623323,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71025,7 +70530,7 @@
       193
     ],
     "hex": "#0280C1",
-    "pixel_count": 4097917,
+    "pixel_count": 1629204,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71052,7 +70557,7 @@
       11
     ],
     "hex": "#6CD90B",
-    "pixel_count": 4001465,
+    "pixel_count": 1499962,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71079,7 +70584,7 @@
       118
     ],
     "hex": "#E41876",
-    "pixel_count": 4146535,
+    "pixel_count": 1568393,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71106,7 +70611,7 @@
       157
     ],
     "hex": "#5B3C9D",
-    "pixel_count": 1616430,
+    "pixel_count": 1638661,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71128,12 +70633,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      203,
-      27,
+      205,
+      25,
       20
     ],
-    "hex": "#CB1B14",
-    "pixel_count": 4308382,
+    "hex": "#CD1914",
+    "pixel_count": 1632759,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71183,12 +70688,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      241,
-      197,
+      242,
+      198,
       1
     ],
-    "hex": "#F1C501",
-    "pixel_count": 4346124,
+    "hex": "#F2C601",
+    "pixel_count": 1721076,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71217,7 +70722,7 @@
       182
     ],
     "hex": "#4BB6B6",
-    "pixel_count": 246582,
+    "pixel_count": 296380,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71275,7 +70780,7 @@
       86
     ],
     "hex": "#1A3556",
-    "pixel_count": 375839,
+    "pixel_count": 300160,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71329,11 +70834,11 @@
     ],
     "rgb": [
       255,
-      117,
-      119
+      119,
+      118
     ],
-    "hex": "#FF7577",
-    "pixel_count": 245679,
+    "hex": "#FF7776",
+    "pixel_count": 295585,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71357,12 +70862,12 @@
       "matt"
     ],
     "rgb": [
-      206,
-      199,
-      58
+      204,
+      198,
+      55
     ],
-    "hex": "#CEC73A",
-    "pixel_count": 379288,
+    "hex": "#CCC637",
+    "pixel_count": 297040,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71387,11 +70892,11 @@
     ],
     "rgb": [
       255,
-      117,
-      119
+      119,
+      118
     ],
-    "hex": "#FF7577",
-    "pixel_count": 246253,
+    "hex": "#FF7776",
+    "pixel_count": 296062,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71415,12 +70920,12 @@
       "matt"
     ],
     "rgb": [
-      171,
-      44,
+      172,
+      43,
       29
     ],
-    "hex": "#AB2C1D",
-    "pixel_count": 379410,
+    "hex": "#AC2B1D",
+    "pixel_count": 298485,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71449,7 +70954,7 @@
       106
     ],
     "hex": "#5E666A",
-    "pixel_count": 61593,
+    "pixel_count": 61575,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71478,7 +70983,7 @@
       37
     ],
     "hex": "#222625",
-    "pixel_count": 56568,
+    "pixel_count": 56373,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71566,7 +71071,7 @@
       159
     ],
     "hex": "#65569F",
-    "pixel_count": 246805,
+    "pixel_count": 296680,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71590,13 +71095,14 @@
       "matt"
     ],
     "rgb": [
-      203,
-      115,
-      89
+      236,
+      105,
+      117
     ],
-    "hex": "#CB7359",
-    "pixel_count": 3793818,
-    "confidence": "measured_dominant_hue"
+    "hex": "#EC6975",
+    "pixel_count": 3324763,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#CB7359"
   },
   {
     "slug": "matte-pla-matte-emerald-green",
@@ -71624,7 +71130,7 @@
       84
     ],
     "hex": "#197A54",
-    "pixel_count": 3666650,
+    "pixel_count": 2962407,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71653,7 +71159,7 @@
       96
     ],
     "hex": "#30AE60",
-    "pixel_count": 379168,
+    "pixel_count": 296486,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71711,7 +71217,7 @@
       40
     ],
     "hex": "#36D628",
-    "pixel_count": 3698563,
+    "pixel_count": 3060834,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71740,7 +71246,7 @@
       40
     ],
     "hex": "#CB2F28",
-    "pixel_count": 379440,
+    "pixel_count": 296950,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71769,7 +71275,7 @@
       191
     ],
     "hex": "#8371BF",
-    "pixel_count": 246786,
+    "pixel_count": 296668,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71798,7 +71304,7 @@
       53
     ],
     "hex": "#D1DF35",
-    "pixel_count": 379324,
+    "pixel_count": 298443,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71822,13 +71328,14 @@
       "matt"
     ],
     "rgb": [
-      191,
-      151,
-      91
+      253,
+      121,
+      182
     ],
-    "hex": "#BF975B",
-    "pixel_count": 3635584,
-    "confidence": "measured_dominant_hue"
+    "hex": "#FD79B6",
+    "pixel_count": 3024139,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#BF975B"
   },
   {
     "slug": "matte-pla-matte-muted-blue",
@@ -71856,7 +71363,7 @@
       185
     ],
     "hex": "#709DB9",
-    "pixel_count": 248536,
+    "pixel_count": 298331,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71881,11 +71388,11 @@
     ],
     "rgb": [
       255,
-      117,
-      119
+      119,
+      118
     ],
-    "hex": "#FF7577",
-    "pixel_count": 246499,
+    "hex": "#FF7776",
+    "pixel_count": 288491,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71909,12 +71416,12 @@
       "matt"
     ],
     "rgb": [
-      239,
+      238,
       118,
-      124
+      123
     ],
-    "hex": "#EF767C",
-    "pixel_count": 2616866,
+    "hex": "#EE767B",
+    "pixel_count": 3009464,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71938,12 +71445,12 @@
       "matt"
     ],
     "rgb": [
-      164,
-      156,
+      167,
+      159,
       81
     ],
-    "hex": "#A49C51",
-    "pixel_count": 2508187,
+    "hex": "#A79F51",
+    "pixel_count": 3037173,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71968,11 +71475,11 @@
     ],
     "rgb": [
       255,
-      117,
-      119
+      119,
+      118
     ],
-    "hex": "#FF7577",
-    "pixel_count": 248406,
+    "hex": "#FF7776",
+    "pixel_count": 298263,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -71996,13 +71503,14 @@
       "matt"
     ],
     "rgb": [
-      208,
-      121,
-      88
+      225,
+      118,
+      97
     ],
-    "hex": "#D07958",
-    "pixel_count": 379177,
-    "confidence": "measured_dominant_hue"
+    "hex": "#E17661",
+    "pixel_count": 297614,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#D07958"
   },
   {
     "slug": "matte-pla-matte-muted-teal",
@@ -72030,7 +71538,7 @@
       143
     ],
     "hex": "#288E8F",
-    "pixel_count": 3568705,
+    "pixel_count": 2913432,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72113,12 +71621,12 @@
       "matt"
     ],
     "rgb": [
-      215,
+      217,
       207,
-      111
+      110
     ],
-    "hex": "#D7CF6F",
-    "pixel_count": 245604,
+    "hex": "#D9CF6E",
+    "pixel_count": 295815,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72172,11 +71680,11 @@
     ],
     "rgb": [
       255,
-      117,
-      119
+      119,
+      118
     ],
-    "hex": "#FF7577",
-    "pixel_count": 246729,
+    "hex": "#FF7776",
+    "pixel_count": 296709,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72200,13 +71708,14 @@
       "matt"
     ],
     "rgb": [
-      230,
-      136,
-      105
+      239,
+      133,
+      121
     ],
-    "hex": "#E68869",
-    "pixel_count": 3805269,
-    "confidence": "measured_dominant_hue"
+    "hex": "#EF8579",
+    "pixel_count": 3074530,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#E68869"
   },
   {
     "slug": "matte-pla-matte-pastel-ice",
@@ -72230,11 +71739,11 @@
     ],
     "rgb": [
       255,
-      117,
-      119
+      119,
+      118
     ],
-    "hex": "#FF7577",
-    "pixel_count": 246978,
+    "hex": "#FF7776",
+    "pixel_count": 296823,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72259,11 +71768,11 @@
     ],
     "rgb": [
       255,
-      117,
-      119
+      119,
+      118
     ],
-    "hex": "#FF7577",
-    "pixel_count": 246368,
+    "hex": "#FF7776",
+    "pixel_count": 296238,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72287,13 +71796,14 @@
       "matt"
     ],
     "rgb": [
-      214,
-      149,
-      99
+      255,
+      119,
+      118
     ],
-    "hex": "#D69563",
-    "pixel_count": 378011,
-    "confidence": "measured_dominant_hue"
+    "hex": "#FF7776",
+    "pixel_count": 224838,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#D69563"
   },
   {
     "slug": "matte-pla-matte-pastel-peanut",
@@ -72346,11 +71856,11 @@
     ],
     "rgb": [
       255,
-      117,
-      119
+      119,
+      118
     ],
-    "hex": "#FF7577",
-    "pixel_count": 246440,
+    "hex": "#FF7776",
+    "pixel_count": 296334,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72379,7 +71889,7 @@
       110
     ],
     "hex": "#DF676E",
-    "pixel_count": 379224,
+    "pixel_count": 297654,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72408,7 +71918,7 @@
       230
     ],
     "hex": "#568AE6",
-    "pixel_count": 3622687,
+    "pixel_count": 3093537,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72432,13 +71942,14 @@
       "matt"
     ],
     "rgb": [
-      203,
-      140,
-      93
+      255,
+      118,
+      118
     ],
-    "hex": "#CB8C5D",
-    "pixel_count": 378843,
-    "confidence": "measured_dominant_hue"
+    "hex": "#FF7676",
+    "pixel_count": 297276,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#CB8C5D"
   },
   {
     "slug": "matte-pla-matte-sapphire-blue",
@@ -72466,7 +71977,7 @@
       206
     ],
     "hex": "#186ECE",
-    "pixel_count": 379132,
+    "pixel_count": 296630,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72490,12 +72001,12 @@
       "matt"
     ],
     "rgb": [
-      226,
-      215,
-      87
+      228,
+      214,
+      91
     ],
-    "hex": "#E2D757",
-    "pixel_count": 245347,
+    "hex": "#E4D65B",
+    "pixel_count": 296019,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72524,7 +72035,7 @@
       135
     ],
     "hex": "#42C487",
-    "pixel_count": 3579024,
+    "pixel_count": 2961537,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72553,7 +72064,7 @@
       253
     ],
     "hex": "#51D0FD",
-    "pixel_count": 3192604,
+    "pixel_count": 2719401,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72607,11 +72118,11 @@
     ],
     "rgb": [
       253,
-      229,
+      230,
       64
     ],
-    "hex": "#FDE540",
-    "pixel_count": 3819661,
+    "hex": "#FDE640",
+    "pixel_count": 3262045,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72635,13 +72146,14 @@
       "matt"
     ],
     "rgb": [
-      185,
-      123,
-      89
+      181,
+      98,
+      105
     ],
-    "hex": "#B97B59",
-    "pixel_count": 3802980,
-    "confidence": "measured_dominant_hue"
+    "hex": "#B56269",
+    "pixel_count": 3053734,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#B97B59"
   },
   {
     "slug": "matte-pla-matte-wood-brown",
@@ -72698,7 +72210,7 @@
       96
     ],
     "hex": "#243F60",
-    "pixel_count": 231418,
+    "pixel_count": 272629,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72785,7 +72297,7 @@
       168
     ],
     "hex": "#FF98A8",
-    "pixel_count": 2566776,
+    "pixel_count": 2714402,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72814,7 +72326,7 @@
       182
     ],
     "hex": "#ADB3B6",
-    "pixel_count": 588637,
+    "pixel_count": 588463,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72841,7 +72353,7 @@
       76
     ],
     "hex": "#21E44C",
-    "pixel_count": 3635387,
+    "pixel_count": 3016016,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72868,7 +72380,7 @@
       141
     ],
     "hex": "#FE408D",
-    "pixel_count": 3652406,
+    "pixel_count": 3021577,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72922,7 +72434,7 @@
       119
     ],
     "hex": "#D36577",
-    "pixel_count": 3495493,
+    "pixel_count": 2929082,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72944,12 +72456,12 @@
     "neon": true,
     "finish": [],
     "rgb": [
-      254,
-      117,
-      88
+      255,
+      115,
+      86
     ],
-    "hex": "#FE7558",
-    "pixel_count": 3710581,
+    "hex": "#FF7356",
+    "pixel_count": 3128616,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -72971,12 +72483,12 @@
     "neon": true,
     "finish": [],
     "rgb": [
-      232,
+      231,
       216,
-      58
+      56
     ],
-    "hex": "#E8D83A",
-    "pixel_count": 3706422,
+    "hex": "#E7D838",
+    "pixel_count": 3081566,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73003,7 +72515,7 @@
       209
     ],
     "hex": "#40B5D1",
-    "pixel_count": 3552877,
+    "pixel_count": 2753163,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73030,7 +72542,7 @@
       254
     ],
     "hex": "#038FFE",
-    "pixel_count": 3759344,
+    "pixel_count": 3023618,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73084,7 +72596,7 @@
       40
     ],
     "hex": "#272828",
-    "pixel_count": 781821,
+    "pixel_count": 771363,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73111,7 +72623,7 @@
       176
     ],
     "hex": "#1B54B0",
-    "pixel_count": 3606916,
+    "pixel_count": 3032752,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73188,13 +72700,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      216,
-      160,
-      111
+      243,
+      131,
+      135
     ],
-    "hex": "#D8A06F",
-    "pixel_count": 3834546,
-    "confidence": "measured_dominant_hue"
+    "hex": "#F38387",
+    "pixel_count": 2206326,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#D8A06F"
   },
   {
     "slug": "panchroma-pla-dark-grey",
@@ -73216,11 +72729,11 @@
     "finish": [],
     "rgb": [
       64,
-      65,
+      66,
       67
     ],
-    "hex": "#404143",
-    "pixel_count": 584632,
+    "hex": "#404243",
+    "pixel_count": 581785,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73274,7 +72787,7 @@
       65
     ],
     "hex": "#02B841",
-    "pixel_count": 3609880,
+    "pixel_count": 2926220,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73301,7 +72814,7 @@
       181
     ],
     "hex": "#ACB0B5",
-    "pixel_count": 846149,
+    "pixel_count": 845825,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73328,7 +72841,7 @@
       51
     ],
     "hex": "#5E9633",
-    "pixel_count": 2553666,
+    "pixel_count": 2708044,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73350,12 +72863,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      249,
-      244,
-      78
+      250,
+      245,
+      76
     ],
-    "hex": "#F9F44E",
-    "pixel_count": 3839919,
+    "hex": "#FAF54C",
+    "pixel_count": 2990868,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73382,7 +72895,7 @@
       46
     ],
     "hex": "#E6EE2E",
-    "pixel_count": 3798440,
+    "pixel_count": 3058269,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73404,12 +72917,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      206,
-      124,
+      208,
+      122,
       97
     ],
-    "hex": "#CE7C61",
-    "pixel_count": 3864025,
+    "hex": "#D07A61",
+    "pixel_count": 3296021,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73485,13 +72998,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      206,
-      132,
-      99
+      214,
+      121,
+      103
     ],
-    "hex": "#CE8463",
-    "pixel_count": 3777950,
-    "confidence": "measured_dominant_hue"
+    "hex": "#D67967",
+    "pixel_count": 3132447,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#CE8463"
   },
   {
     "slug": "panchroma-pla-polymaker-teal",
@@ -73517,7 +73031,7 @@
       159
     ],
     "hex": "#2AB69F",
-    "pixel_count": 3561540,
+    "pixel_count": 2791017,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73544,7 +73058,7 @@
       220
     ],
     "hex": "#A07EDC",
-    "pixel_count": 2727079,
+    "pixel_count": 3015597,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73566,12 +73080,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      211,
-      65,
-      51
+      212,
+      66,
+      52
     ],
-    "hex": "#D34133",
-    "pixel_count": 3845362,
+    "hex": "#D44234",
+    "pixel_count": 3130051,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73595,10 +73109,10 @@
     "rgb": [
       142,
       146,
-      149
+      150
     ],
-    "hex": "#8E9295",
-    "pixel_count": 833819,
+    "hex": "#8E9296",
+    "pixel_count": 833415,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73625,7 +73139,7 @@
       182
     ],
     "hex": "#428EB6",
-    "pixel_count": 3491251,
+    "pixel_count": 2888056,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73702,12 +73216,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      204,
-      50,
-      39
+      206,
+      49,
+      40
     ],
-    "hex": "#CC3227",
-    "pixel_count": 3783764,
+    "hex": "#CE3128",
+    "pixel_count": 2966248,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73730,11 +73244,11 @@
     "finish": [],
     "rgb": [
       254,
-      223,
-      77
+      225,
+      75
     ],
-    "hex": "#FEDF4D",
-    "pixel_count": 3824865,
+    "hex": "#FEE14B",
+    "pixel_count": 3034353,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73788,7 +73302,7 @@
       36
     ],
     "hex": "#232424",
-    "pixel_count": 835142,
+    "pixel_count": 821928,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73815,7 +73329,7 @@
       139
     ],
     "hex": "#0D388B",
-    "pixel_count": 3360837,
+    "pixel_count": 960440,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73842,7 +73356,7 @@
       70
     ],
     "hex": "#142C46",
-    "pixel_count": 878127,
+    "pixel_count": 883639,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73869,7 +73383,7 @@
       63
     ],
     "hex": "#3A503F",
-    "pixel_count": 889042,
+    "pixel_count": 897630,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73891,12 +73405,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      47,
       48,
-      50
+      49,
+      51
     ],
-    "hex": "#2F3032",
-    "pixel_count": 854235,
+    "hex": "#303133",
+    "pixel_count": 846339,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73923,7 +73437,7 @@
       83
     ],
     "hex": "#4D4553",
-    "pixel_count": 768949,
+    "pixel_count": 777913,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73950,7 +73464,7 @@
       243
     ],
     "hex": "#0196F3",
-    "pixel_count": 3211165,
+    "pixel_count": 1011532,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -73974,12 +73488,12 @@
       "glitter"
     ],
     "rgb": [
-      36,
-      36,
+      35,
+      35,
       35
     ],
-    "hex": "#242423",
-    "pixel_count": 569654,
+    "hex": "#232323",
+    "pixel_count": 523186,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74008,7 +73522,7 @@
       104
     ],
     "hex": "#203068",
-    "pixel_count": 540734,
+    "pixel_count": 543479,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74032,12 +73546,12 @@
       "glitter"
     ],
     "rgb": [
-      54,
-      53,
-      53
+      56,
+      56,
+      56
     ],
-    "hex": "#363535",
-    "pixel_count": 544978,
+    "hex": "#383838",
+    "pixel_count": 514604,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74061,12 +73575,12 @@
       "glitter"
     ],
     "rgb": [
-      138,
-      37,
-      25
+      143,
+      33,
+      21
     ],
-    "hex": "#8A2519",
-    "pixel_count": 2122986,
+    "hex": "#8F2115",
+    "pixel_count": 608909,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74093,7 +73607,7 @@
       56
     ],
     "hex": "#02C138",
-    "pixel_count": 3344747,
+    "pixel_count": 945852,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74120,7 +73634,7 @@
       169
     ],
     "hex": "#9DA5A9",
-    "pixel_count": 625873,
+    "pixel_count": 625710,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74147,7 +73661,7 @@
       44
     ],
     "hex": "#EDFD2C",
-    "pixel_count": 3532779,
+    "pixel_count": 1000189,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74174,7 +73688,7 @@
       100
     ],
     "hex": "#E53964",
-    "pixel_count": 1136293,
+    "pixel_count": 1269741,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74223,13 +73737,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      202,
-      163,
-      128
+      175,
+      89,
+      67
     ],
-    "hex": "#CAA380",
-    "pixel_count": 3614719,
-    "confidence": "measured_dominant_hue"
+    "hex": "#AF5943",
+    "pixel_count": 1201503,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#CAA380"
   },
   {
     "slug": "petg-purple",
@@ -74255,7 +73770,7 @@
       213
     ],
     "hex": "#9468D5",
-    "pixel_count": 1079344,
+    "pixel_count": 1195340,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74277,12 +73792,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      199,
-      47,
-      25
+      203,
+      46,
+      26
     ],
-    "hex": "#C72F19",
-    "pixel_count": 3583198,
+    "hex": "#CB2E1A",
+    "pixel_count": 1188574,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74309,7 +73824,7 @@
       134
     ],
     "hex": "#7F8386",
-    "pixel_count": 605898,
+    "pixel_count": 605771,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74336,7 +73851,7 @@
       168
     ],
     "hex": "#0CB3A8",
-    "pixel_count": 3373559,
+    "pixel_count": 999474,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74387,11 +73902,11 @@
     "finish": [],
     "rgb": [
       255,
-      232,
-      55
+      226,
+      51
     ],
-    "hex": "#FFE837",
-    "pixel_count": 739855,
+    "hex": "#FFE233",
+    "pixel_count": 1181984,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74418,7 +73933,7 @@
       209
     ],
     "hex": "#10ADD1",
-    "pixel_count": 603973,
+    "pixel_count": 609525,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74445,7 +73960,7 @@
       214
     ],
     "hex": "#0064D6",
-    "pixel_count": 1885623,
+    "pixel_count": 743664,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74499,7 +74014,7 @@
       22
     ],
     "hex": "#161516",
-    "pixel_count": 54072,
+    "pixel_count": 53493,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74526,7 +74041,7 @@
       136
     ],
     "hex": "#013A88",
-    "pixel_count": 1785284,
+    "pixel_count": 639819,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74603,13 +74118,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      227,
-      183,
-      136
+      174,
+      116,
+      59
     ],
-    "hex": "#E3B788",
-    "pixel_count": 1854354,
-    "confidence": "measured_dominant_hue"
+    "hex": "#AE743B",
+    "pixel_count": 234318,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#E3B788"
   },
   {
     "slug": "polylite-pla-dark-gray-green",
@@ -74635,7 +74151,7 @@
       52
     ],
     "hex": "#383A34",
-    "pixel_count": 88511,
+    "pixel_count": 86605,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74662,7 +74178,7 @@
       62
     ],
     "hex": "#363C3E",
-    "pixel_count": 89613,
+    "pixel_count": 89288,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74689,7 +74205,7 @@
       77
     ],
     "hex": "#0C914D",
-    "pixel_count": 631069,
+    "pixel_count": 639515,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74716,7 +74232,7 @@
       146
     ],
     "hex": "#888A92",
-    "pixel_count": 589423,
+    "pixel_count": 588713,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74743,7 +74259,7 @@
       29
     ],
     "hex": "#40671D",
-    "pixel_count": 605105,
+    "pixel_count": 608921,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74765,12 +74281,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      240,
-      204,
-      21
+      241,
+      205,
+      24
     ],
-    "hex": "#F0CC15",
-    "pixel_count": 1891298,
+    "hex": "#F1CD18",
+    "pixel_count": 714162,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74797,7 +74313,7 @@
       1
     ],
     "hex": "#D5D701",
-    "pixel_count": 1910859,
+    "pixel_count": 685321,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74824,7 +74340,7 @@
       94
     ],
     "hex": "#E7235E",
-    "pixel_count": 1863351,
+    "pixel_count": 679169,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74927,13 +74443,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      226,
-      182,
-      138
+      233,
+      141,
+      164
     ],
-    "hex": "#E2B68A",
-    "pixel_count": 1836785,
-    "confidence": "measured_dominant_hue"
+    "hex": "#E98DA4",
+    "pixel_count": 667015,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#E2B68A"
   },
   {
     "slug": "polylite-pla-polymaker-teal",
@@ -74959,7 +74476,7 @@
       169
     ],
     "hex": "#09A4A9",
-    "pixel_count": 1816811,
+    "pixel_count": 672930,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -74986,7 +74503,7 @@
       172
     ],
     "hex": "#6645AC",
-    "pixel_count": 600485,
+    "pixel_count": 623298,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75008,12 +74525,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      234,
+      235,
       58,
       36
     ],
-    "hex": "#EA3A24",
-    "pixel_count": 1897339,
+    "hex": "#EB3A24",
+    "pixel_count": 676426,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75040,7 +74557,7 @@
       100
     ],
     "hex": "#646164",
-    "pixel_count": 438410,
+    "pixel_count": 436176,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75067,7 +74584,7 @@
       134
     ],
     "hex": "#2E5F86",
-    "pixel_count": 615734,
+    "pixel_count": 618748,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75122,7 +74639,7 @@
       25
     ],
     "hex": "#CE0919",
-    "pixel_count": 1848836,
+    "pixel_count": 626921,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75144,12 +74661,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      240,
-      171,
+      241,
+      173,
       1
     ],
-    "hex": "#F0AB01",
-    "pixel_count": 1856877,
+    "hex": "#F1AD01",
+    "pixel_count": 685784,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75198,12 +74715,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      103,
-      95,
-      53
+      100,
+      92,
+      51
     ],
-    "hex": "#675F35",
-    "pixel_count": 792307,
+    "hex": "#645C33",
+    "pixel_count": 929227,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75230,7 +74747,7 @@
       40
     ],
     "hex": "#282828",
-    "pixel_count": 989322,
+    "pixel_count": 951395,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75257,7 +74774,7 @@
       99
     ],
     "hex": "#1F3063",
-    "pixel_count": 930758,
+    "pixel_count": 934856,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75284,7 +74801,7 @@
       57
     ],
     "hex": "#263B39",
-    "pixel_count": 724394,
+    "pixel_count": 726922,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75361,12 +74878,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      53,
-      53,
-      51
+      54,
+      54,
+      52
     ],
-    "hex": "#353533",
-    "pixel_count": 986723,
+    "hex": "#363634",
+    "pixel_count": 964774,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75393,7 +74910,7 @@
       58
     ],
     "hex": "#33303A",
-    "pixel_count": 777410,
+    "pixel_count": 781034,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75420,7 +74937,7 @@
       67
     ],
     "hex": "#2FB743",
-    "pixel_count": 866686,
+    "pixel_count": 871851,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75447,7 +74964,7 @@
       153
     ],
     "hex": "#939799",
-    "pixel_count": 804377,
+    "pixel_count": 804105,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75474,7 +74991,7 @@
       225
     ],
     "hex": "#B6D7E1",
-    "pixel_count": 1013561,
+    "pixel_count": 1017072,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75501,7 +75018,7 @@
       170
     ],
     "hex": "#B6DEAA",
-    "pixel_count": 997712,
+    "pixel_count": 1002320,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75523,12 +75040,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      223,
-      104,
-      103
+      219,
+      100,
+      98
     ],
-    "hex": "#DF6867",
-    "pixel_count": 917514,
+    "hex": "#DB6462",
+    "pixel_count": 1075935,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75550,13 +75067,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      241,
-      236,
-      158
+      173,
+      127,
+      54
     ],
-    "hex": "#F1EC9E",
-    "pixel_count": 939982,
-    "confidence": "measured_dominant_hue"
+    "hex": "#AD7F36",
+    "pixel_count": 1146217,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#F1EC9E"
   },
   {
     "slug": "polymaker-pla-pro-magenta",
@@ -75582,7 +75100,7 @@
       135
     ],
     "hex": "#F75A87",
-    "pixel_count": 1099203,
+    "pixel_count": 1261227,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75608,10 +75126,10 @@
     "rgb": [
       40,
       40,
-      40
+      41
     ],
-    "hex": "#282828",
-    "pixel_count": 962103,
+    "hex": "#282829",
+    "pixel_count": 929728,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75640,7 +75158,7 @@
       71
     ],
     "hex": "#2B3447",
-    "pixel_count": 696936,
+    "pixel_count": 700227,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75698,7 +75216,7 @@
       123
     ],
     "hex": "#26747B",
-    "pixel_count": 956468,
+    "pixel_count": 959086,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75727,7 +75245,7 @@
       40
     ],
     "hex": "#8B3028",
-    "pixel_count": 985672,
+    "pixel_count": 1028692,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75785,7 +75303,7 @@
       57
     ],
     "hex": "#3A4B39",
-    "pixel_count": 870788,
+    "pixel_count": 874257,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75814,7 +75332,7 @@
       99
     ],
     "hex": "#6D2A63",
-    "pixel_count": 835990,
+    "pixel_count": 841276,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75843,7 +75361,7 @@
       172
     ],
     "hex": "#A6A9AC",
-    "pixel_count": 723687,
+    "pixel_count": 723377,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75892,13 +75410,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      186,
-      150,
-      116
+      237,
+      175,
+      191
     ],
-    "hex": "#BA9674",
-    "pixel_count": 3489702,
-    "confidence": "measured_dominant_hue"
+    "hex": "#EDAFBF",
+    "pixel_count": 1163873,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#BA9674"
   },
   {
     "slug": "polymaker-pla-pro-polymaker-teal",
@@ -75924,7 +75443,7 @@
       212
     ],
     "hex": "#92D7D4",
-    "pixel_count": 1176731,
+    "pixel_count": 1211372,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75951,7 +75470,7 @@
       179
     ],
     "hex": "#7766B3",
-    "pixel_count": 956763,
+    "pixel_count": 968038,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -75973,12 +75492,12 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      223,
-      61,
-      45
+      227,
+      60,
+      47
     ],
-    "hex": "#DF3D2D",
-    "pixel_count": 3477930,
+    "hex": "#E33C2F",
+    "pixel_count": 1148455,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -76028,13 +75547,14 @@
     "neon": false,
     "finish": [],
     "rgb": [
-      195,
-      134,
-      35
+      249,
+      200,
+      42
     ],
-    "hex": "#C38623",
-    "pixel_count": 3458988,
-    "confidence": "measured_dominant_hue"
+    "hex": "#F9C82A",
+    "pixel_count": 1188563,
+    "confidence": "measured_dominant_hue",
+    "previous_hex": "#C38623"
   },
   {
     "slug": "satin-pla-satin-black",
@@ -76062,7 +75582,7 @@
       42
     ],
     "hex": "#272D2A",
-    "pixel_count": 57850,
+    "pixel_count": 57678,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -76091,7 +75611,7 @@
       217
     ],
     "hex": "#2788D9",
-    "pixel_count": 379713,
+    "pixel_count": 302696,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -76120,7 +75640,7 @@
       63
     ],
     "hex": "#29923F",
-    "pixel_count": 248016,
+    "pixel_count": 297992,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -76149,7 +75669,7 @@
       168
     ],
     "hex": "#8E9DA8",
-    "pixel_count": 72427,
+    "pixel_count": 72426,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -76207,7 +75727,7 @@
       163
     ],
     "hex": "#3DA7A3",
-    "pixel_count": 246574,
+    "pixel_count": 296369,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -76232,11 +75752,11 @@
     ],
     "rgb": [
       255,
-      117,
-      119
+      119,
+      118
     ],
-    "hex": "#FF7577",
-    "pixel_count": 247061,
+    "hex": "#FF7776",
+    "pixel_count": 296931,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -76265,7 +75785,7 @@
       27
     ],
     "hex": "#CC281B",
-    "pixel_count": 379541,
+    "pixel_count": 297684,
     "confidence": "measured_dominant_hue"
   },
   {
@@ -76319,12 +75839,12 @@
       "satin"
     ],
     "rgb": [
-      229,
-      213,
-      92
+      228,
+      214,
+      86
     ],
-    "hex": "#E5D55C",
-    "pixel_count": 379463,
+    "hex": "#E4D656",
+    "pixel_count": 296420,
     "confidence": "measured_dominant_hue"
   },
   {

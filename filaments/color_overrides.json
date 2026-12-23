@@ -316,5 +316,25 @@
   "aurapol-pla-3d-filament-antique-pink-1-kg-1-75-mm": {
     "hex": "#ACA07E",
     "note": "Hex = median of a box sampled by hand on the review page."
+  },
+  "pla-beige-4": {
+    "hex": "#D4BD95",
+    "note": "Hex = median of a box sampled by hand on the review page."
+  },
+  "pla-pink-9": {
+    "hex": "#EF9DAA",
+    "note": "Hex = median of a box sampled by hand on the review page."
+  },
+  "panchroma-pla-starlight-nebula": {
+    "hex": "#A586A3",
+    "note": "Hex = median of a box sampled by hand on the review page."
+  },
+  "panchroma-pla-starlight-twilight": {
+    "hex": "#5583A1",
+    "note": "Hex = median of a box sampled by hand on the review page."
+  },
+  "petg-matte-alabaster-white": {
+    "hex": "#F2E1CB",
+    "note": "Hex = median of a box sampled by hand on the review page."
   }
 }

@@ -76,7 +76,7 @@ _NEUTRAL_WORDS = {   # matched on the diacritics-folded colour name, first class
 # Colour names that legitimately sit in the kraft-cardboard band (diacritics-folded, lowercase).
 _KRAFT_LIKE_NAMES = (r"bez|beige|sand|pisk|tan\b|taupe|khaki|linen|cream|krem|smetan|ivory|slonov|hned|brown|"
                      r"karamel|caramel|coffee|kav|telov|body|nude|skin|wood|drev|bronz|copper|med\b|medov|"
-                     r"terra|cihl|clay|toffee|biscuit|almond|mandl|honey|desert|dune|poust|camel|mocha|balsa|"
+                     r"terracott|\bterra\b|cihl|clay|toffee|biscuit|almond|mandl|honey|desert|dune|poust|camel|mocha|balsa|"
                      r"latte|cappuccino|cork|kork|oak|dub|gold|zlat|mustard|horcic|ochre|okr|peach|broskv|"
                      r"apricot|merunk|salmon|losos|rose|pink|ruz|blush")
 
@@ -156,11 +156,14 @@ def filament_rgb(path, *,
 
     # `drop_hue_band` (per-brand hint): [hue_lo, hue_hi, sat_lo, sat_hi] of a coloured spool
     # or stand that is in every photo of the brand (SUNLU: blue-grey spool), any brightness.
+    # A band may carry a value range ([.., v_lo, v_hi]); several bands may be given as a list of lists.
+    is_prop = np.zeros_like(v, dtype=bool)
     if drop_hue_band:
-        h_lo, h_hi, s_lo, s_hi = drop_hue_band
-        is_prop = (h_deg >= h_lo) & (h_deg <= h_hi) & (s >= s_lo) & (s <= s_hi)
-    else:
-        is_prop = np.zeros_like(v, dtype=bool)
+        bands = drop_hue_band if isinstance(drop_hue_band[0], (list, tuple)) else [drop_hue_band]
+        for band in bands:
+            h_lo, h_hi, s_lo, s_hi = band[:4]
+            v_lo, v_hi = band[4:6] if len(band) >= 6 else (0.0, 1.0)
+            is_prop |= (h_deg >= h_lo) & (h_deg <= h_hi) & (s >= s_lo) & (s <= s_hi) & (v >= v_lo) & (v <= v_hi)
 
     cls = neutral_class(name) if name else None
     if cls:

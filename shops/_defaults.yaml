@@ -18,6 +18,8 @@ exclude_finishes:
   silk:        '\bsilk\w*|\bhedvab\w*'
   stone:       '\bmarble\w*|\bmramor\w*'
   # foaming lightweight filament for RC aircraft (3DLabPrint Poly Light, Rosa3D LW-PLA Aero); PolyLite is spelled differently
+  # glow-in-the-dark / luminescent spools ("Luminous", "Glow"): photographed as plain white or grey, but not a paint colour
+  luminous:    '\bluminous\w*|\bluminesc\w*|\bglow\w*|\bphosphor\w*|\bsvitici\b|\bsvit\w*\s+ve\s+tme\b'
   lightweight: '\blw[- ]?pla\b|\bpoly[- ]?light\b|\blight[- ]?weight\b|\bfoaming\b'
 
 # Effects the shop itself declares in the product's parameter table (shoplib.product_attrs, upgates
@@ -96,6 +98,15 @@ measure_hints:
   # Blue-grey (lavender-looking) SUNLU spool with a navy hub, hue ~220°, next to pale
   # marble windings: drop that band or every SUNLU colour measures as the spool (#767C93).
   'sunlu': {drop_hue_band: [205, 240, 0.05, 1.0]}
+  # Polymaker (PolyTerra, Panchroma, PolyLite ...) photos show the spool's kraft-cardboard flange next to a small
+  # winding: drop light kraft (s < 0.6) and its dark shaded brown, unless the colour itself is a kraft-band one.
+  'polymaker': {drop_hue_band: [[18, 45, 0.18, 0.6], [12, 40, 0.5, 1.0, 0.0, 0.55]], unless_name: 'brown|beige|sand|tan\b|copper|bronze|gold|wood|camel|caramel|coffee|latte|cappuccino|desert|dune|khaki|taupe|cork|oak|mocha|clay|terracott|orange|olive|ochre|mustard|nude|skin|body|biscuit|toffee|honey|sunrise|chocolate|cinnamon|walnut|peanut|amber'}
+  # eSUN: cardboard spool (same fix); the white flange of the plastic spools needs no hint (white is dropped as background).
+  'esun': {drop_hue_band: [[18, 45, 0.18, 0.6], [12, 40, 0.5, 1.0, 0.0, 0.55]], unless_name: 'brown|beige|sand|tan\b|copper|bronze|gold|wood|camel|caramel|coffee|latte|cappuccino|desert|dune|khaki|taupe|cork|oak|mocha|clay|terracott|orange|olive|ochre|mustard|nude|skin|body|biscuit|toffee|honey|sunrise|chocolate|cinnamon|walnut|peanut|amber'}
+  # colorFabb: a lime/yellow label on the cardboard spool outvotes pastel windings.
+  'colorfabb': {drop_hue_band: [[48, 70, 0.7, 1.0], [18, 45, 0.18, 0.6]], unless_name: 'yellow|lime|gold|mustard|sprout|moss|olive|apple|banana|lemon|sulphur|brown|beige|sand|tan\b|copper|bronze|orange|wood'}
+  # Geeetech HS PLA: saturated orange spool flanges on every colour.
+  'geeetech': {drop_hue_band: [20, 40, 0.7, 1.0], unless_name: 'orange|yellow|gold|amber|brown|copper|bronze|wood|skin|beige|sand|cream|caramel'}
 
 # One brand sold by several shops under different (often translated) names: keep the preferred
 # shop's record and drop the other shops' twins (same brand + material, measured colour within
