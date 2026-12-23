@@ -1,0 +1,14 @@
+{
+  "name": "datsun",
+  "display": "Datsun Z",
+  "years": [1977, 1976, 1975, 1974, 1973, 1972, 1971, 1970],
+  "pages_per_year": {
+    "1970": 2, "1971": 2, "1972": 2, "1973": 6,
+    "1974": 17, "1975": 20, "1976": 10, "1977": 2
+  },
+  "card_source_url": "https://www.autocolorlibrary.com/pages/{year}-datsun",
+  "card_image_url_pattern": "https://cdn.shopify.com/s/files/1/0271/7931/9375/files/{year}-datsun-pg{page:02d}.jpg",
+  "notes": [
+    "Work in progress: cards cover the whole Datsun range; only the S30 Z chips (240Z 1970-73, 260Z 1974, 280Z 1975-77) will be picked by hand in card_layout.json. 1974 pg03 does not exist upstream. 1978 has no card page."
+  ]
+}
