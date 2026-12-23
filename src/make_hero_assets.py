@@ -99,9 +99,9 @@ def wand_region(rgb, seed, tol):
     lab_, _ = ndimage.label(((rgb - rgb[y, x]) ** 2).sum(axis=2) <= tol * tol)
     return lab_ == lab_[y, x] if lab_[y, x] else np.zeros(rgb.shape[:2], bool)
 
-def load_marks(car, size, zone_ids=()):
+def load_marks(car, size, zone_ids=(), marks_path=None, wand_img=None):
     """{kind: soft 0..1 mask} from hero_marks.json (polygons or wand clicks in photo pixels); empty masks without a file."""
-    path = config.car_dir(car) / "hero_marks.json"
+    path = marks_path or (config.car_dir(car) / "hero_marks.json")
     marks = json.loads(path.read_text(encoding="utf-8")).get("marks", []) if path.exists() else []
     rgb = None
     out = {}
@@ -114,7 +114,7 @@ def load_marks(car, size, zone_ids=()):
                 continue
             if mk.get("shape") == "wand":
                 if rgb is None:
-                    rgb = np.array(Image.open(config.car_sources(car) / "hero.jpg").convert("RGB")).astype(int)
+                    rgb = np.array(Image.open(wand_img or (config.car_sources(car) / "hero.jpg")).convert("RGB")).astype(int)
                 region |= wand_region(rgb, mk["seed"], mk.get("tol", 30))
             elif len(mk.get("points", [])) >= 3:
                 d.polygon([tuple(pt) for pt in mk["points"]], fill=255)
@@ -124,11 +124,15 @@ def load_marks(car, size, zone_ids=()):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--car", default=config.DEFAULT_CAR)
+    ap.add_argument("--variant", default="",
+                    help="process an alternate photo: reads hero_<v>_assets.json + sources/hero_<v>.jpg, "
+                         "writes sources/hero_<v>_neutral.jpg + hero_<v>_mask.png (default: the main hero)")
     args = ap.parse_args()
     src_dir = config.car_sources(args.car)
-    cfg = json.loads((config.car_dir(args.car) / "hero_assets.json").read_text(encoding="utf-8"))
+    v = f"_{args.variant}" if args.variant else ""
+    cfg = json.loads((config.car_dir(args.car) / f"hero{v}_assets.json").read_text(encoding="utf-8"))
 
-    src = Image.open(src_dir / "hero.jpg").convert("RGB")
+    src = Image.open(src_dir / f"hero{v}.jpg").convert("RGB")
     k = src.size[0] / cfg["ref_width"]
     lab = to_lab(np.array(src).astype(float))
     chroma = np.hypot(lab[..., 1], lab[..., 2])
@@ -142,12 +146,13 @@ def main():
     glass = shape_mask(src.size, cfg.get("glass"), k, 1.2)
     never = shape_mask(src.size, cfg.get("never_paint"), k, 1.2)
     zones = cfg.get("zones") or {}
-    marks = load_marks(args.car, src.size, tuple(zones))
+    marks = load_marks(args.car, src.size, tuple(zones),
+                       marks_path=config.car_dir(args.car) / f"hero{v}_marks.json", wand_img=src_dir / f"hero{v}.jpg")
     keep = np.maximum(keep, marks["keep"])
 
     weight = smooth(chroma, c_lo, c_hi) * band
     if cfg.get("mask") == "keep" and cfg.get("grow", 10) != "all":
-        mk = np.array(Image.open(src_dir / "hero_mask.png").convert("RGB")).astype(float).max(axis=2) / 255
+        mk = np.array(Image.open(src_dir / f"hero{v}_mask.png").convert("RGB")).astype(float).max(axis=2) / 255
         near = Image.fromarray((mk > 0.05).astype("uint8") * 255).filter(ImageFilter.MaxFilter(int(cfg.get("grow", 10) * k) // 2 * 2 + 1))
         weight *= np.array(near).astype(float) / 255
     weight = np.maximum(np.maximum(weight, glass), marks["neutralise"])   # glass and interior lose all colour
@@ -155,8 +160,8 @@ def main():
     neutral = lab.copy()
     neutral[..., 1] *= 1 - weight
     neutral[..., 2] *= 1 - weight
-    Image.fromarray(to_rgb(neutral).astype("uint8")).save(src_dir / "hero_neutral.jpg", quality=95)
-    print(f"[{args.car}] neutralised {(weight > 0.5).mean():.1%} of the photo → hero_neutral.jpg")
+    Image.fromarray(to_rgb(neutral).astype("uint8")).save(src_dir / f"hero{v}_neutral.jpg", quality=95)
+    print(f"[{args.car}] neutralised {(weight > 0.5).mean():.1%} of the photo → hero{v}_neutral.jpg")
 
     if cfg.get("mask") == "chroma":
         m_lo, m_hi = cfg.get("mask_chroma", [7, 22])
@@ -197,8 +202,18 @@ def main():
             out[..., z["channel"]] = (zone_a * 255).astype("uint8")
         out[..., 0] = (body_a * 255).astype("uint8")
         out[..., 1] = (roof_a * 255).astype("uint8")
-        Image.fromarray(out).save(src_dir / "hero_mask.png")
-        print(f"[{args.car}] body mask from chroma → hero_mask.png")
+        Image.fromarray(out).save(src_dir / f"hero{v}_mask.png")
+        print(f"[{args.car}] body mask from chroma → hero{v}_mask.png")
+        if cfg.get("roof_neutral_lift"):
+            # lighten the roof in the neutral/greyed photo so a darker two-tone roof doesn't read as a dark grey slab
+            # before a colour is picked. The recolour only uses the shading around the zone mean, so an even lift of the
+            # roof leaves the recoloured roof as it was; a soft knee keeps highlights from clipping.
+            rc = out[..., 1] / 255.0
+            lifted = np.clip(neutral[..., 0] + cfg["roof_neutral_lift"], 0, 100)
+            lifted = np.where(lifted > 92, 92 + (lifted - 92) * 0.35, lifted)
+            neutral[..., 0] = neutral[..., 0] * (1 - rc) + lifted * rc
+            Image.fromarray(to_rgb(neutral).astype("uint8")).save(src_dir / f"hero{v}_neutral.jpg", quality=95)
+            print(f"[{args.car}] roof neutral lifted by {cfg['roof_neutral_lift']} L* → hero{v}_neutral.jpg")
         if cfg.get("lift"):
             # lighten the grey that is left of the old paint (the greyed "?" state of the preview). The recolour only uses the
             # shading around the body mean, so an even lift leaves the recoloured car as it was; a soft knee keeps the
@@ -207,8 +222,8 @@ def main():
             lifted = neutral[..., 0] + cfg["lift"]
             lifted = np.where(lifted > 92, 92 + (lifted - 92) * 0.35, lifted)
             neutral[..., 0] = neutral[..., 0] * (1 - cov) + lifted * cov
-            Image.fromarray(to_rgb(neutral).astype("uint8")).save(src_dir / "hero_neutral.jpg", quality=95)
-            print(f"[{args.car}] painted grey lifted by {cfg['lift']} L* → hero_neutral.jpg")
+            Image.fromarray(to_rgb(neutral).astype("uint8")).save(src_dir / f"hero{v}_neutral.jpg", quality=95)
+            print(f"[{args.car}] painted grey lifted by {cfg['lift']} L* → hero{v}_neutral.jpg")
 
 if __name__ == "__main__":
     main()
